@@ -66,3 +66,22 @@
 - Decision: Establish each painting full-frame, use near-front-facing push-ins and wall-parallel tracking; do not orbit flat image planes or cross the artwork plane.
 - Source: Visual fidelity and camera-readability design rule.
 - Status: PROPOSED; owner review pending.
+
+
+## D-012 — Owner selected cinematic hidden transitions (B)
+- Date: 2026-12-23
+- Decision: Use cinematic occlusion hidden cuts at motivated doorframes, wall edges, columns or foreground walls.
+- Source: Owner explicit selection and stated goal to substantially reduce unnecessary modeling.
+- Status: CONFIRMED.
+
+## D-013 — Reduce unseen spatial geometry
+- Date: 2026-12-23
+- Decision: Do not model full return corridors or unshown connecting areas where a motivated full-frame occlusion cut can move the camera to the next composition. Keep only visible surfaces on both sides, local occluders and lobby cues needed for orientation.
+- Source: AI implementation of owner-selected transition style B.
+- Status: PROPOSED; pending Gate P review.
+
+## D-014 — Hidden-cut continuity rules
+- Date: 2026-12-23
+- Decision: Hide edits only at 100% frame occlusion; match screen direction, camera height, focal intent, motion speed and exposure. The post-cut reveal must provide coherent spatial orientation.
+- Source: AI camera continuity specification.
+- Status: PROPOSED; pending Gate P review.
