@@ -1,0 +1,216 @@
+{
+  "baseline_id": "STB-v0.1",
+  "status": "REVIEW_READY",
+  "transitions": [
+    {
+      "transition_id": "T01",
+      "from_shot": "S01",
+      "to_shot": "S02",
+      "type": "入口空間揭示",
+      "narrative_purpose": "相機穿越入口，揭示主展廳",
+      "geometry_proxy": "入口門廊／遮擋牆角",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T02",
+      "from_shot": "S02",
+      "to_shot": "S03",
+      "type": "構圖匹配剪接",
+      "narrative_purpose": "主展廳畫面中的作品矩形切入人物畫全幅",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T03",
+      "from_shot": "S03",
+      "to_shot": "S04",
+      "type": "沿牆平移",
+      "narrative_purpose": "同一展牆連續觀看兩幅人物作品",
+      "geometry_proxy": "鏡頭經過的連續牆面與地面",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T04",
+      "from_shot": "S04",
+      "to_shot": "S05",
+      "type": "牆角擦鏡",
+      "narrative_purpose": "牆邊短暫遮擋後揭示自然展區",
+      "geometry_proxy": "必要牆角代理幾何",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T05",
+      "from_shot": "S05",
+      "to_shot": "S06",
+      "type": "主體匹配剪接",
+      "narrative_purpose": "動物主體位置／視線方向匹配",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T06",
+      "from_shot": "S06",
+      "to_shot": "S07",
+      "type": "色調匹配",
+      "narrative_purpose": "由冷色極地轉向海岸暖光",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T07",
+      "from_shot": "S07",
+      "to_shot": "S08",
+      "type": "沿牆滑行",
+      "narrative_purpose": "沿展牆移動到湖畔畫作",
+      "geometry_proxy": "必要展牆與地面",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T08",
+      "from_shot": "S08",
+      "to_shot": "S09",
+      "type": "色彩匹配",
+      "narrative_purpose": "花卉與夕陽色彩延續",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T09",
+      "from_shot": "S09",
+      "to_shot": "S10",
+      "type": "展區轉角揭示",
+      "narrative_purpose": "經轉角進入海洋展區",
+      "geometry_proxy": "必要轉角／通道幾何",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T10",
+      "from_shot": "S10",
+      "to_shot": "S11",
+      "type": "形態匹配／疊化",
+      "narrative_purpose": "魚群形態轉水母形態",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T11",
+      "from_shot": "S11",
+      "to_shot": "S12",
+      "type": "動勢剪接",
+      "narrative_purpose": "向上形態轉為鯨魚躍升方向",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T12",
+      "from_shot": "S12",
+      "to_shot": "S13",
+      "type": "色彩匹配",
+      "narrative_purpose": "海水藍與水花切至夕陽海浪",
+      "geometry_proxy": "無",
+      "geometry_required": false,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T13",
+      "from_shot": "S13",
+      "to_shot": "S14",
+      "type": "連續牆面追蹤",
+      "narrative_purpose": "沿牆展示四幅海浪系列作品",
+      "geometry_proxy": "連續展示牆與必要地面",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "transition_id": "T14",
+      "from_shot": "S14",
+      "to_shot": "S15",
+      "type": "拉遠揭示",
+      "narrative_purpose": "由作品細節拉遠至主展廳總景",
+      "geometry_proxy": "總景可見的必要展廳幾何",
+      "geometry_required": true,
+      "qa_conditions": [
+        "轉場前後主體可辨識",
+        "相機移動方向合理",
+        "不新增未被引用的建築幾何"
+      ],
+      "status": "PROPOSED"
+    }
+  ]
+}
