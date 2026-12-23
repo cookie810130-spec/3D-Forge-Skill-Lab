@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.3",
+  "baseline_id": "STB-v0.4",
   "status": "PROPOSED",
   "scene_count": 1,
   "public_spaces": [
@@ -80,7 +80,7 @@
     "layout_text": "                 [ROOM C]\n                    |\n[ROOM A] ---- [CENTRAL LOBBY] ---- [ROOM B]\n                    |\n                [ENTRANCE]\n\nTopology only; not to scale."
   },
   "camera_circulation": {
-    "principle": "HUB_AND_SPOKE_RETURN_TO_LOBBY",
+    "principle": "VISIBLE_HUB_WITH_OCCLUSION_CUTS",
     "route": [
       "SP_ENTRY",
       "SP_LOBBY",
@@ -92,10 +92,12 @@
       "SP_LOBBY"
     ],
     "rules": [
-      "每間展室由中央大廳進入。",
-      "離開展室時沿同一出口或核准的室內回程路線回到大廳。",
-      "大廳是跨展間轉場的可見空間節點。",
-      "禁止沒有空間交代的跨展間瞬間跳切。"
+      "中央大廳作為可辨識的策展樞紐，三間展室仍各自直接面向大廳。",
+      "進出展間以門框、牆角或前景牆遮擋進行隱藏剪接；不需要建模完整回程走廊。",
+      "跨展間剪接後可在大廳可見區域或下一間展室門口接續，維持大廳作為空間定位線索。",
+      "相機方向、移動速度、鏡頭高度、畫面亮度與遮擋狀態需在剪接前後匹配。",
+      "只建相機實際可見的門框、遮擋面、大廳局部與展室入鏡牆面；不因拓樸連通而建不可見空間。"
     ]
-  }
+  },
+  "visitor_camera_route_note": "Narrative route remains Entrance → Lobby → A → Lobby cue → B → Lobby cue → C → Lobby closing; camera does not need to physically traverse every unseen connector."
 }
