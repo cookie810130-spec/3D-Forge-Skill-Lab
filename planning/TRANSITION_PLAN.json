@@ -1,227 +1,307 @@
 {
-  "baseline_id": "STB-v0.2",
+  "baseline_id": "STB-v0.3",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
-  "design_rule": "Three exhibition rooms branch from the central lobby; camera returns to the lobby between room chapters. One integrated spatial scene.",
+  "spatial_rule": "One physical museum scene. The camera physically enters and exits each exhibition room via the central lobby; no unexplained teleport cuts between rooms.",
   "transitions": [
     {
       "transition_id": "T01",
       "from_shot": "S01",
       "to_shot": "S02",
       "type": "入口穿越／空間揭示",
-      "narrative_purpose": "由入口進入中央大廳，建立第一個空間揭示",
       "geometry_required": true,
-      "geometry_proxy": [
+      "movement_sequence": "沿入口中心軸直線Dolly-in，跨越門檻後減速；小幅Crane-up揭示大廳。",
+      "visual_continuity": "必須連續看到入口門框、門檻及大廳；不可瞬間跳入大廳。",
+      "required_geometry": [
         "入口門廊",
-        "入口與大廳間的必要邊界"
+        "門檻",
+        "入口至大廳的連續地面"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "相機通道連續",
-        "大廳揭示構圖清晰"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T02",
       "from_shot": "S02",
       "to_shot": "S03",
-      "type": "大廳分流／展間入口揭示",
-      "narrative_purpose": "由中央大廳轉入人物與生命展間A",
+      "type": "大廳轉向／Room A入場",
       "geometry_required": true,
-      "geometry_proxy": [
-        "大廳至A展間的門洞與短連接動線"
+      "movement_sequence": "大廳中央停穩→Pan至A入口→Dolly-through穿越門洞→在Room A內轉向展示牆。",
+      "visual_continuity": "看見由大廳轉向A門洞並穿越；門框可形成自然擦鏡。",
+      "required_geometry": [
+        "大廳可見區域",
+        "Room A門洞",
+        "短連接地面"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "入口位置可辨識",
-        "轉入展間時作品不被遮擋"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T03",
       "from_shot": "S03",
       "to_shot": "S04",
-      "type": "同室沿牆平移",
-      "narrative_purpose": "在展間A中連續觀看兩幅人物肖像",
+      "type": "Room A同牆橫移",
       "geometry_required": true,
-      "geometry_proxy": [
-        "A展間必要展示牆"
+      "movement_sequence": "與展示牆平行Lateral-track，由ART_01移向ART_04；作品前各自減速停留。",
+      "visual_continuity": "全畫建立後才推近；移動時維持牆面連續。",
+      "required_geometry": [
+        "Room A展示牆",
+        "牆前相機通道"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "兩幅作品均完整可見",
-        "相機不穿牆"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T04",
       "from_shot": "S04",
       "to_shot": "S05",
-      "type": "主體匹配剪接",
-      "narrative_purpose": "由人物肖像轉至動物生命主題",
+      "type": "人物至動物主體匹配",
       "geometry_required": false,
-      "geometry_proxy": [],
+      "movement_sequence": "可採短切或Match-cut；若採連續鏡頭，使用Room A內小幅Pan／短距離滑行。",
+      "visual_continuity": "不可為了剪接新增牆或隔間。",
+      "required_geometry": [],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "剪接前後主體辨識清楚"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T05",
       "from_shot": "S05",
       "to_shot": "S06",
-      "type": "同室視線方向匹配",
-      "narrative_purpose": "連續介紹貓頭鷹與企鵝作品",
-      "geometry_required": false,
-      "geometry_proxy": [],
-      "qa_conditions": [
-        "完整畫作均有停留",
-        "特寫不遮斷作品脈絡"
+      "type": "Room A內部位置移動",
+      "geometry_required": true,
+      "movement_sequence": "沿Room A觀看路徑移至ART_05；到位後正面停留，再推近細節並拉回。",
+      "visual_continuity": "保持與作品表面近乎正視；不可環繞平面作品。",
+      "required_geometry": [
+        "Room A必要展示牆段",
+        "牆前通道"
       ],
-      "status": "PROPOSED"
+      "status": "PROPOSED",
+      "timecode": "PENDING",
+      "qa_conditions": [
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T06",
       "from_shot": "S06",
       "to_shot": "S07",
-      "type": "退回大廳／進入下一展間",
-      "narrative_purpose": "由A展間回到中央大廳，再進入風景與海岸展間B",
+      "type": "Room A返回大廳再進Room B",
       "geometry_required": true,
-      "geometry_proxy": [
-        "A展間出口",
-        "回大廳路段",
-        "B展間入口"
+      "movement_sequence": "拉回ART_05全幅→轉向A出口→沿回程通道退出→穿越門洞回大廳→大廳內轉向B入口→穿越B門檻並揭示ART_02。",
+      "visual_continuity": "此為跨展間關鍵轉場；不可直接跳切假裝走過大廳。門框隱藏剪接需匹配位置、方向、速度。",
+      "required_geometry": [
+        "Room A出口門洞",
+        "A至大廳地面",
+        "大廳轉向空間",
+        "Room B入口門洞"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "路線連續",
-        "不穿越牆面",
-        "大廳方向感清楚"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T07",
       "from_shot": "S07",
       "to_shot": "S08",
-      "type": "同室沿牆滑行",
-      "narrative_purpose": "沿B展間展示牆連續觀看燈塔與湖畔作品",
+      "type": "Room B同牆橫移",
       "geometry_required": true,
-      "geometry_proxy": [
-        "B展間展示牆與必要地面"
+      "movement_sequence": "沿Room B展示牆平行Lateral-track，由ART_02移向ART_15。",
+      "visual_continuity": "每件作品完整停留；鏡頭不斜切穿牆。",
+      "required_geometry": [
+        "Room B展示牆",
+        "牆前通道"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "作品比例正確",
-        "牆面路徑連續"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T08",
       "from_shot": "S08",
       "to_shot": "S09",
-      "type": "景觀色彩匹配",
-      "narrative_purpose": "由湖畔花屋延伸至山城花園與熱帶海灣",
-      "geometry_required": false,
-      "geometry_proxy": [],
-      "qa_conditions": [
-        "兩幅作品分別完整呈現"
+      "type": "Room B沿牆移動",
+      "geometry_required": true,
+      "movement_sequence": "沿牆從ART_15移向ART_07，再接續至ART_13；作品邊緣可用短暫構圖匹配。",
+      "visual_continuity": "ART_07與ART_13各有獨立全幅停留與細節段落。",
+      "required_geometry": [
+        "Room B必要展示牆段",
+        "牆前通道"
       ],
-      "status": "PROPOSED"
+      "status": "PROPOSED",
+      "timecode": "PENDING",
+      "qa_conditions": [
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T09",
       "from_shot": "S09",
       "to_shot": "S13",
-      "type": "同室沿牆延續",
-      "narrative_purpose": "繼續展示風景與海岸展間中的日落海浪作品",
+      "type": "Room B展示牆延續",
       "geometry_required": true,
-      "geometry_proxy": [
-        "B展間剩餘展示牆段"
+      "movement_sequence": "繼續沿Room B牆面平行滑行至ART_06，先全幅停留再推近。",
+      "visual_continuity": "如需轉過牆角，須在平面規劃標記牆角與轉彎空間；尺寸未知。",
+      "required_geometry": [
+        "Room B後續展示牆段",
+        "如有轉角需必要牆角代理"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "日落海浪完整出現",
-        "相機運動平順"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T10",
       "from_shot": "S13",
       "to_shot": "S10",
-      "type": "退回大廳／進入下一展間",
-      "narrative_purpose": "由B展間回中央大廳，再進入海洋生態與浪潮展間C",
+      "type": "Room B返回大廳再進Room C",
       "geometry_required": true,
-      "geometry_proxy": [
-        "B展間出口",
-        "回大廳路段",
-        "C展間入口"
+      "movement_sequence": "拉回ART_06全幅→轉向B出口→退出B→沿連接動線回大廳→大廳內轉向C入口→穿越門檻進入C並揭示ART_03。",
+      "visual_continuity": "必須交代完整回大廳路徑；不可直接從B畫作切到C畫作。",
+      "required_geometry": [
+        "Room B出口門洞",
+        "B至大廳地面",
+        "大廳轉向空間",
+        "Room C入口門洞"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "通道連續",
-        "展間入口清楚",
-        "不產生不必要建築"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T11",
       "from_shot": "S10",
       "to_shot": "S11",
-      "type": "海洋形態匹配",
-      "narrative_purpose": "由珊瑚魚群轉至水母作品",
-      "geometry_required": false,
-      "geometry_proxy": [],
-      "qa_conditions": [
-        "魚群與水母均可辨識"
+      "type": "Room C同室轉移",
+      "geometry_required": true,
+      "movement_sequence": "沿Room C展示牆平行滑行，由ART_03到ART_10；正面停留並推近水母細節。",
+      "visual_continuity": "不可對平面畫作環繞；保持觀看面完整。",
+      "required_geometry": [
+        "Room C展示牆",
+        "牆前通道"
       ],
-      "status": "PROPOSED"
+      "status": "PROPOSED",
+      "timecode": "PENDING",
+      "qa_conditions": [
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T12",
       "from_shot": "S11",
       "to_shot": "S12",
-      "type": "動勢剪接",
-      "narrative_purpose": "由水母漂浮感轉至鯨魚躍升動勢",
-      "geometry_required": false,
-      "geometry_proxy": [],
-      "qa_conditions": [
-        "剪接方向自然"
+      "type": "Room C同室轉移",
+      "geometry_required": true,
+      "movement_sequence": "沿牆滑行至ART_09；可用海洋形態匹配輔助，但空間位置保持連續。",
+      "visual_continuity": "先全幅建立，再推近鯨魚主體；不可穿過畫布。",
+      "required_geometry": [
+        "Room C必要展示牆段",
+        "牆前通道"
       ],
-      "status": "PROPOSED"
+      "status": "PROPOSED",
+      "timecode": "PENDING",
+      "qa_conditions": [
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T13",
       "from_shot": "S12",
       "to_shot": "S14",
-      "type": "同室沿牆連續追蹤",
-      "narrative_purpose": "由鯨魚作品移向三幅海浪及礁石作品",
+      "type": "Room C海浪系列連續追蹤",
       "geometry_required": true,
-      "geometry_proxy": [
-        "C展間連續展示牆與必要地面"
+      "movement_sequence": "沿展示路徑前進，依序停在ART_11、ART_12、ART_14；每幅全幅→細節→全幅。",
+      "visual_continuity": "三幅不得只以遠景掠過；可在畫作邊緣藏剪。",
+      "required_geometry": [
+        "Room C連續展示牆",
+        "牆前通道",
+        "作品間必要間距"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "ART_11、ART_12、ART_14逐一完整停留",
-        "不漏作品"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     },
     {
       "transition_id": "T14",
       "from_shot": "S14",
       "to_shot": "S15",
-      "type": "退出展間／拉遠揭示",
-      "narrative_purpose": "由C展間回到大廳，拉遠呈現整個展覽",
+      "type": "Room C退出／大廳結尾揭示",
       "geometry_required": true,
-      "geometry_proxy": [
-        "C展間出口",
-        "大廳可見範圍",
-        "必要相機路徑"
+      "movement_sequence": "由ART_14拉回全幅→轉向C出口→穿越門洞回大廳→抵達大廳中心→Dolly-out＋Crane-up形成結尾總覽。",
+      "visual_continuity": "清楚感受到從展間回到大廳；最後辨識大廳與三個展間入口。",
+      "required_geometry": [
+        "Room C出口門洞",
+        "C至大廳地面",
+        "大廳總覽可見結構"
       ],
+      "status": "PROPOSED",
+      "timecode": "PENDING",
       "qa_conditions": [
-        "出口路徑連續",
-        "大廳總覽中能讀出展覽空間"
-      ],
-      "status": "PROPOSED"
+        "路徑連續、不穿牆",
+        "轉場前後相機朝向與速度合理",
+        "門洞及房間入口在需要時可見",
+        "作品主體不被門框或牆面遮擋"
+      ]
     }
   ]
 }
