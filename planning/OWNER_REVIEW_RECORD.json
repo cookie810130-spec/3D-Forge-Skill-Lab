@@ -1,10 +1,36 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "date": "2026-12-23",
   "status": "PENDING_OWNER_REVIEW",
   "gate_p": "PENDING_OWNER_REVIEW",
-  "shot_transition_baseline": "STB-v0.1",
+  "shot_transition_baseline": "STB-v0.2",
+  "owner_confirmed_constraints": [
+    "Exactly three exhibition rooms"
+  ],
+  "proposed_room_assignment": {
+    "ROOM_A": [
+      "ART_01",
+      "ART_04",
+      "ART_05",
+      "ART_08"
+    ],
+    "ROOM_B": [
+      "ART_02",
+      "ART_06",
+      "ART_07",
+      "ART_13",
+      "ART_15"
+    ],
+    "ROOM_C": [
+      "ART_03",
+      "ART_09",
+      "ART_10",
+      "ART_11",
+      "ART_12",
+      "ART_14"
+    ]
+  },
   "approved_scope": null,
   "owner_feedback": [],
-  "approval_rule": "Only explicit approval of this exact review package to enter whitebox phase changes Gate P to APPROVED."
+  "approval_rule": "Only explicit approval of this exact package/version to enter whitebox phase changes Gate P to APPROVED."
 }
