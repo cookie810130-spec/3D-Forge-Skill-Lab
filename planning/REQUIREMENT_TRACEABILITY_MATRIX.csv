@@ -1,0 +1,11 @@
+requirement_id,requirement,artifact,acceptance,status
+R01,展示全部15幅,assets/ARTWORK_MANIFEST.json,15個ID均出現在鏡頭清單,CONFIRMED
+R02,現代美術館,planning/ARCHITECTURE_REVIEW_PACK.md,業主核准空間概念,PROPOSED
+R03,帶出每幅畫主體,planning/SHOT_MANIFEST.json,每幅至少有完整畫面,PROPOSED
+R04,帶出畫作細節,planning/SHOT_MANIFEST.json,特寫清楚且不過度裁切,PROPOSED
+R05,保持原始比例,assets/ARTWORK_MANIFEST.json,禁止拉伸與變形,CONFIRMED
+R06,先鏡頭後白模,planning/SHOT_MANIFEST.json,Gate P通過,PROCESS_CONFIRMED
+R07,最小必要白模,planning/WHITEBOX_SCOPE.json,每個幾何都引用鏡頭或轉場,PROPOSED
+R08,可恢復專案狀態,PROJECT_STATE.json,新工作階段可從入口恢復,PROCESS_CONFIRMED
+R09,作品授權,assets/ARTWORK_MANIFEST.json,權利來源確認,UNKNOWN
+R10,影片規格,planning/ARCHITECTURE_REVIEW_PACK.md,片長比例FPS等獲確認,UNKNOWN
