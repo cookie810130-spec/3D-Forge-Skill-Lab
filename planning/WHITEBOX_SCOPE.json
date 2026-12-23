@@ -134,32 +134,32 @@
   ],
   "geometry_components": [
     {
-      "geometry_id": "G_ENTRY",
-      "semantic_name": "入口門廊、門檻及入鏡立面",
+      "geometry_id": "G_ENTRY_VISIBLE",
+      "semantic_name": "入口及可見門廊短段",
       "required_by": [
         "S01",
         "T01"
       ],
       "detail_level": "LOW_POLYGON_PROXY",
-      "geometry_reason": "支援入口穿越與空間揭示"
+      "geometry_reason": "只支援開場進入大廳的可見鏡頭。"
     },
     {
-      "geometry_id": "G_LOBBY",
-      "semantic_name": "中央大廳入鏡地面、牆面及三個展間入口可見範圍",
+      "geometry_id": "G_LOBBY_VISIBLE",
+      "semantic_name": "中央大廳結尾／轉向鏡頭可見的地面、牆面與三個展間門洞",
       "required_by": [
         "S02",
+        "S15",
         "T02",
         "T06",
         "T10",
-        "T14",
-        "S15"
+        "T14"
       ],
       "detail_level": "LOW_POLYGON_PROXY",
-      "geometry_reason": "作為視覺中心、跨展間分流／返回節點及結尾總覽"
+      "geometry_reason": "只建廣角構圖真正看得到的樞紐部分。"
     },
     {
-      "geometry_id": "G_ROOM_A",
-      "semantic_name": "Room A必要牆面、地面、出入口及作品展示面",
+      "geometry_id": "G_ROOM_A_VISIBLE",
+      "semantic_name": "Room A入鏡展示牆、畫作位置、局部地面及門框",
       "required_by": [
         "S03",
         "S04",
@@ -172,11 +172,11 @@
         "T06"
       ],
       "detail_level": "LOW_POLYGON_PROXY",
-      "geometry_reason": "支援四幅作品觀看與回程"
+      "geometry_reason": "支援4幅作品與局部進出鏡頭。"
     },
     {
-      "geometry_id": "G_ROOM_B",
-      "semantic_name": "Room B必要牆面、地面、出入口及作品展示面",
+      "geometry_id": "G_ROOM_B_VISIBLE",
+      "semantic_name": "Room B入鏡展示牆、畫作位置、局部地面及門框",
       "required_by": [
         "S07",
         "S08",
@@ -189,11 +189,11 @@
         "T10"
       ],
       "detail_level": "LOW_POLYGON_PROXY",
-      "geometry_reason": "支援五幅作品展示及回大廳動線"
+      "geometry_reason": "支援5幅作品與局部進出鏡頭。"
     },
     {
-      "geometry_id": "G_ROOM_C",
-      "semantic_name": "Room C必要牆面、地面、出入口及作品展示面",
+      "geometry_id": "G_ROOM_C_VISIBLE",
+      "semantic_name": "Room C入鏡展示牆、畫作位置、局部地面及門框",
       "required_by": [
         "S10",
         "S11",
@@ -206,24 +206,23 @@
         "T14"
       ],
       "detail_level": "LOW_POLYGON_PROXY",
-      "geometry_reason": "支援六幅作品展示及回大廳動線"
+      "geometry_reason": "支援6幅作品與局部進出鏡頭。"
     },
     {
-      "geometry_id": "G_CONNECTORS",
-      "semantic_name": "入口、大廳與三間展室間相機實際經過的門洞、短通道及必要轉角",
+      "geometry_id": "G_OCCLUDERS",
+      "semantic_name": "門框側面、牆角、柱面或前景牆等隱藏剪接遮擋幾何",
       "required_by": [
-        "T01",
         "T02",
         "T06",
         "T10",
         "T14"
       ],
-      "detail_level": "LOW_POLYGON_PROXY",
-      "geometry_reason": "維持物理空間連續性與門檻穿越"
+      "detail_level": "SIMPLE_OCCLUSION_PROXY",
+      "geometry_reason": "在畫面完全遮擋時隱藏剪接，只保留剪接兩側可見表面。"
     },
     {
       "geometry_id": "G_ARTWORK_PLANES",
-      "semantic_name": "15幅原始比例油畫圖像代理面",
+      "semantic_name": "15幅油畫原始比例圖像代理面",
       "required_by": [
         "S03",
         "S04",
@@ -239,7 +238,7 @@
         "S14"
       ],
       "detail_level": "IMAGE_PLANE_PROXY",
-      "geometry_reason": "驗證完整畫面、特寫構圖與可見性"
+      "geometry_reason": "完整作品與細節鏡頭的畫面驗證。"
     }
   ],
   "explicit_exclusions": [
@@ -247,14 +246,24 @@
     "不影響鏡頭的展牆背面和施工細節",
     "未被鏡頭引用的家具、群眾與裝飾",
     "畫作內部物件的立體重建",
-    "最終PBR材質、複雜燈光與昂貴特效"
+    "最終PBR材質、複雜燈光與昂貴特效",
+    "遮擋剪接後不入鏡的長走廊及連通空間",
+    "不影響剪接前後畫面的門框背面及牆體內部"
   ],
-  "approval_note": "DRAFT only. Gate P approval is required before generation. One integrated whitebox scene; no invented dimensions or coordinates.",
-  "baseline_id": "STB-v0.3",
+  "approval_note": "DRAFT only. Gate P approval is required before generation. One integrated scene; build only visible camera-side geometry and occluders. Hidden-cut connectors are not modeled unless a shot or QA explicitly requires them.",
+  "baseline_id": "STB-v0.4",
   "camera_path_dependencies": [
-    "入口→大廳",
-    "大廳→A→大廳",
-    "大廳→B→大廳",
-    "大廳→C→大廳"
+    "入口到大廳的短可見路徑",
+    "大廳內可見轉向／門洞揭示區",
+    "各展間內展示牆前的短距離可見移動",
+    "門框／牆角遮擋點與剪接後揭示位置"
+  ],
+  "transition_strategy": "CINEMATIC_OCCLUSION_HIDDEN_CUTS",
+  "removed_geometry": [
+    "Room A回大廳的完整隱藏走廊",
+    "Room B回大廳的完整隱藏走廊",
+    "Room C回大廳的完整隱藏走廊",
+    "連接展間之間但不入鏡的長通道",
+    "遮擋後不可見的牆體延伸、背面及後勤空間"
   ]
 }
