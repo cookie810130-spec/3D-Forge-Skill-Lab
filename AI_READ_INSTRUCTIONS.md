@@ -4,7 +4,7 @@
 1. Read this file and README.md.
 2. Read PROJECT_CONTEXT.md, PROJECT_STATE.json, DECISION_LOG.md.
 3. Read planning/ARCHITECTURE_REVIEW_PACK.md and planning/EXHIBITION_ROOM_MANIFEST.json.
-4. Read planning/SPATIAL_MOVEMENT_PLAN.json, CAMERA_CONCEPT.json, CAMERA_REQUIREMENTS.json.
+4. Read planning/SPATIAL_MOVEMENT_PLAN.json, OCCLUSION_TRANSITION_SPEC.json, CAMERA_CONCEPT.json, CAMERA_REQUIREMENTS.json.
 5. Read planning/SHOT_MANIFEST.json, TRANSITION_PLAN.json, WHITEBOX_SCOPE.json and other current planning files.
 6. Verify branch and commit; compare state with repository.
 7. Preserve CONFIRMED / PROPOSED / ASSUMED / UNKNOWN / BLOCKED distinctions.
