@@ -3,16 +3,16 @@
   "skill_version": "0.4.0",
   "updated_at": "2026-12-23",
   "current_phase": "ARCHITECTURE_REVIEW",
-  "current_stage": "PHASE_5_SPATIAL_MOVEMENT_REVIEW",
+  "current_stage": "PHASE_5_OCCLUSION_TRANSITION_REVIEW",
   "working_mode": "PLAN",
   "gate_status": {
     "gate_p": "PENDING_OWNER_REVIEW",
     "gate_a": "NOT_STARTED"
   },
-  "shot_transition_baseline_id": "STB-v0.3",
+  "shot_transition_baseline_id": "STB-v0.4",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "3ead6b396365cd927b54cf3ce173873cd27b6c7d",
+  "last_verified_commit": "PENDING_READBACK",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -24,16 +24,18 @@
     "Three-room artwork grouping and central-lobby circulation concept prepared",
     "Detailed hub-and-spoke spatial circulation proposal prepared",
     "Physical room-entry and return transitions specified",
-    "Artwork camera rules and movement QA criteria defined"
+    "Artwork camera rules and movement QA criteria defined",
+    "Owner selected cinematic occlusion hidden-cut style B",
+    "STB-v0.4 transition and reduced-geometry proposal prepared"
   ],
   "pending_items": [
-    "Owner review of STB-v0.3 spatial layout and movement transitions",
-    "Approve/revise shot and transition baseline",
-    "Confirm video delivery specifications and artwork crop permissions",
+    "Owner review of STB-v0.4 hidden-cut transition and reduced whitebox scope",
+    "Confirm room grouping and camera transition details",
+    "Confirm delivery specifications and artwork crop rights",
     "Only after Gate P, authorize whitebox and environment checks"
   ],
   "blockers": [],
-  "next_action": "Owner reviews the spatial movement proposal and confirms the lobby-return transition method; Gate P remains pending.",
+  "next_action": "Owner reviews the v0.4 cinematic hidden-cut and reduced whitebox architecture package; Gate P remains pending.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
@@ -54,6 +56,7 @@
     "planning/OWNER_REVIEW_RECORD.json",
     "planning/SPATIAL_MOVEMENT_PLAN.json",
     "planning/CAMERA_CONCEPT.json",
-    "planning/CAMERA_REQUIREMENTS.json"
+    "planning/CAMERA_REQUIREMENTS.json",
+    "planning/OCCLUSION_TRANSITION_SPEC.json"
   ]
 }
