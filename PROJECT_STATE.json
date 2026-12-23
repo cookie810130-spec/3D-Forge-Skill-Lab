@@ -1,0 +1,45 @@
+{
+  "project_id": "beyond-the-canvas-gallery-20261223",
+  "skill_version": "0.4.0",
+  "updated_at": "2026-12-23",
+  "current_phase": "ARCHITECTURE_REVIEW",
+  "current_stage": "PHASE_5_OWNER_REVIEW_PACKAGE",
+  "working_mode": "PLAN",
+  "gate_status": {
+    "gate_p": "PENDING_OWNER_REVIEW",
+    "gate_a": "NOT_STARTED"
+  },
+  "shot_transition_baseline_id": "STB-v0.1",
+  "shot_transition_baseline_status": "REVIEW_READY",
+  "active_branch": "main",
+  "last_verified_commit": "PENDING_READBACK",
+  "approved_baseline": null,
+  "completed_items": [
+    "Repository empty state verified",
+    "15 source images validated and hashed",
+    "Artwork manifest prepared",
+    "Shot and transition proposal prepared",
+    "Architecture review package prepared"
+  ],
+  "pending_items": [
+    "Owner review",
+    "Approve or revise shot/transition baseline",
+    "Confirm video delivery specifications",
+    "Confirm artwork rights and crop permission",
+    "Verify Blender/tools when authorized"
+  ],
+  "blockers": [],
+  "next_action": "Owner reviews architecture package and explicitly approves Gate P or requests changes.",
+  "authoritative_files": [
+    "README.md",
+    "AI_READ_INSTRUCTIONS.md",
+    "PROJECT_CONTEXT.md",
+    "PROJECT_STATE.json",
+    "DECISION_LOG.md",
+    "assets/ARTWORK_MANIFEST.json",
+    "planning/ARCHITECTURE_REVIEW_PACK.md",
+    "planning/SHOT_MANIFEST.json",
+    "planning/TRANSITION_PLAN.json",
+    "planning/WHITEBOX_SCOPE.json"
+  ]
+}
