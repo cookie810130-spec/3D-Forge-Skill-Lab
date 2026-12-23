@@ -20,12 +20,13 @@
       "from": "入口外側",
       "to": "中央大廳",
       "continuity": "PHYSICAL_CONTINUOUS_SHORT",
-      "method": "慢速Dolly-in穿越入口門檻，短距離推入大廳並Crane-up揭示空間",
+      "transition_id": "T01",
+      "method": "慢速Dolly-in穿越入口門檻，短距離推入大廳並Crane-up揭示空間。",
       "required_geometry": [
         "入口可見立面",
         "門框",
         "門檻",
-        "大廳入口側地面"
+        "大廳入口側可見地面"
       ],
       "omit": [
         "入口後不可見的長通道"
@@ -36,76 +37,66 @@
       "from": "中央大廳",
       "to": "Room A",
       "continuity": "OCCLUSION_HIDDEN_CUT",
-      "method": "大廳內Pan至A門洞，短推近至門框完全遮擋；隱藏剪接至A展間內側同方向鏡頭，移開遮擋揭示作品牆",
+      "transition_id": "T02",
+      "method": "大廳內Pan至A門洞，短推近至門框完全遮擋；隱藏剪接至A展間內側同方向鏡頭，移開遮擋揭示作品牆。",
       "required_geometry": [
         "大廳可見區域",
-        "A入口門框近側／內側遮擋面",
+        "A入口近側／內側門框遮擋面",
         "A展間第一段展示牆"
       ],
       "omit": [
-        "大廳至A展間不可見的長連接走廊"
+        "大廳至A不可見的長連接走廊"
       ]
     },
     {
       "id": "MOVE_03",
       "from": "Room A",
-      "to": "中央大廳／Room B",
+      "to": "Room B via lobby visual cue",
       "continuity": "OCCLUSION_HIDDEN_CUT",
-      "method": "沿A展間展示牆拍完作品，靠近出口門框或前景牆，完全遮擋時切至大廳靠近B入口的匹配機位；移開遮擋揭示大廳與B入口",
+      "transition_id": "T06",
+      "method": "沿A展示牆完成作品後靠近出口，門框全遮擋時切至大廳靠B入口的匹配機位；移開遮擋短暫揭示大廳，再Pan至B入口並短推進。",
       "required_geometry": [
-        "A展間最後入鏡牆段",
-        "A出口可見門框遮擋面",
-        "大廳靠B入口的可見牆面／地面",
-        "B入口揭示面"
+        "A最後入鏡牆段",
+        "A出口門框遮擋面",
+        "大廳靠B入口的可見視角",
+        "B入口門框"
       ],
       "omit": [
-        "A至大廳的完整回程走廊",
-        "大廳內不入鏡的移動路段"
+        "A到大廳的完整回程走廊",
+        "大廳內未入鏡的移動路段"
       ]
     },
     {
       "id": "MOVE_04",
       "from": "Room B",
-      "to": "中央大廳／Room C",
+      "to": "Room C via lobby visual cue",
       "continuity": "OCCLUSION_HIDDEN_CUT",
-      "method": "B展間最後畫作與門框作擦鏡；全遮擋剪接至大廳靠C入口的對應遮擋面，向外滑開並Pan至C入口",
+      "transition_id": "T10",
+      "method": "B展間最後作品後靠近出口牆角，完全遮擋時切至大廳靠C入口的匹配機位；滑開遮擋揭示大廳方向線索，再Pan至C入口。",
       "required_geometry": [
-        "B展間最後入鏡牆段",
-        "B出口門框遮擋面",
-        "大廳靠C入口的可見區域",
+        "B最後入鏡牆段",
+        "B出口遮擋面",
+        "大廳靠C入口的可見視角",
         "C入口門框"
       ],
       "omit": [
-        "B至C的完整回程走廊與不可見轉角"
+        "B到大廳及C的完整不可見連接走廊"
       ]
     },
     {
       "id": "MOVE_05",
-      "from": "中央大廳／Room C",
-      "to": "Room C展品",
-      "continuity": "OCCLUSION_HIDDEN_CUT",
-      "method": "由大廳對準C門框，以門框遮擋作剪接，切至C展間內側並揭示海洋生態作品",
-      "required_geometry": [
-        "大廳靠C入口的可見面",
-        "C門框遮擋面",
-        "Room C第一段展示牆"
-      ],
-      "omit": [
-        "不入鏡的長門廊"
-      ]
-    },
-    {
-      "id": "MOVE_06",
       "from": "Room C",
       "to": "中央大廳結尾",
       "continuity": "OCCLUSION_HIDDEN_CUT",
-      "method": "ART_14全幅後轉向C出口，門框完全遮擋時切至大廳結尾廣角機位，再Dolly-out＋Crane-up",
+      "transition_id": "T14",
+      "method": "ART_14回到全幅後移向C出口，門框完全遮擋時切至大廳結尾廣角機位；移開遮擋後Dolly-out＋Crane-up。",
       "required_geometry": [
-        "C出口近側門框／遮擋面",
-        "大廳結尾廣角可見地面、牆面及三個入口"
+        "C出口近側遮擋面",
+        "大廳結尾廣角可見地面／牆面",
+        "三個展間入口"
       ],
       "omit": [
-        "C至大廳完整回程通道"
+        "C到大廳完整回程通道"
       ]
     }
   ],
@@ -145,6 +136,13 @@
       "未被遮擋便直接跳位置",
       "以黑畫面硬切掩蓋不合理位置跳躍而仍宣稱連續運鏡",
       "為未拍到的空間建造完整幾何"
+    ],
+    "cut_points": [
+      "T02",
+      "T06",
+      "T10",
+      "T14"
     ]
-  }
+  },
+  "camera_route_note": "Camera movement is a narrative route, not a mandate to physically model every meter. T02/T06/T10/T14 use full-frame occlusion cuts; only short visible approach/reveal geometry is required."
 }
