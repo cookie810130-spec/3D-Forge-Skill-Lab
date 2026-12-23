@@ -10,3 +10,7 @@ R08,先整體審查再白模,planning/OWNER_REVIEW_RECORD.json,Gate P通過,PROC
 R09,最小必要白模,planning/WHITEBOX_SCOPE.json,每項幾何引用鏡頭或轉場,PROPOSED
 R10,作品使用權,assets/ARTWORK_MANIFEST.json,權利來源確認,UNKNOWN
 R11,影片交付規格,planning/ARCHITECTURE_REVIEW_PACK.md,片長比例FPS等獲確認,UNKNOWN
+R12,電影式隱藏轉場,planning/OCCLUSION_TRANSITION_SPEC.json,所有隱藏剪接均於100%全畫面遮擋時發生,OWNER_CONFIRMED_STYLE
+R13,剪接前後運動匹配,planning/CAMERA_REQUIREMENTS.json,方向速度鏡頭高度焦段意圖與曝光匹配,PROPOSED
+R14,避免不入鏡長走廊建模,planning/WHITEBOX_SCOPE.json,所有幾何均有鏡頭轉場或QA依賴,PROPOSED
+R15,跨展間保持空間可讀性,planning/TRANSITION_PLAN.json,T06/T10剪接後有大廳或入口方向線索,PROPOSED
