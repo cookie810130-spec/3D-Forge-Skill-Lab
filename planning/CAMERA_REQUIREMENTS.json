@@ -1,0 +1,56 @@
+{
+  "baseline_id": "STB-v0.3",
+  "status": "DRAFT",
+  "semantic_anchors": [
+    "MUSEUM_APPROACH",
+    "SP_ENTRY_THRESHOLD",
+    "SP_LOBBY_CENTER",
+    "ROOM_A_DOORWAY",
+    "ROOM_A_DISPLAY_WALL",
+    "ROOM_A_EXIT",
+    "ROOM_B_DOORWAY",
+    "ROOM_B_DISPLAY_WALL",
+    "ROOM_B_EXIT",
+    "ROOM_C_DOORWAY",
+    "ROOM_C_DISPLAY_WALL",
+    "ROOM_C_EXIT"
+  ],
+  "constraints": [
+    {
+      "id": "CR01",
+      "rule": "Cross each real doorway when entering or exiting a room",
+      "verification": "Walkthrough shows threshold crossing"
+    },
+    {
+      "id": "CR02",
+      "rule": "Return through central lobby between Room A, B and C",
+      "verification": "Continuous route segments are present in camera walkthrough"
+    },
+    {
+      "id": "CR03",
+      "rule": "Keep camera parallel to artwork wall during lateral tracking",
+      "verification": "Artwork edges do not skew or clip unexpectedly"
+    },
+    {
+      "id": "CR04",
+      "rule": "Keep artwork detail views near front-on",
+      "verification": "Review perspective distortion and image readability"
+    },
+    {
+      "id": "CR05",
+      "rule": "Never move camera through artwork image plane",
+      "verification": "Camera-to-artwork plane clearance check and human review"
+    },
+    {
+      "id": "CR06",
+      "rule": "Show each painting full-frame before its detail insert",
+      "verification": "Shot beat checklist across all 15 artwork IDs"
+    },
+    {
+      "id": "CR07",
+      "rule": "Lobby closing view reveals all three room entrances",
+      "verification": "Human visual composition review"
+    }
+  ],
+  "clearance_and_dimensions": "UNKNOWN; derive only after approved spatial plan."
+}
