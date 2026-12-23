@@ -47,3 +47,22 @@
 - Decision: The three exhibition rooms branch from the central lobby; camera route returns through the lobby between exhibition chapters.
 - Source: Architecture proposal.
 - Status: PROPOSED; owner review pending.
+
+
+## D-009 — Hub-and-spoke circulation
+- Date: 2026-12-23
+- Decision: Route camera from entrance to central lobby, then Room A → lobby → Room B → lobby → Room C → lobby closing.
+- Source: AI spatial movement proposal.
+- Status: PROPOSED; owner review pending.
+
+## D-010 — Physical room transition method
+- Date: 2026-12-23
+- Decision: Room-to-room changes show physical exit through a room threshold, travel back into the central lobby, reorient, and enter the next room. Hidden cuts only at natural occlusions with matched camera position, direction and speed.
+- Source: AI camera/transition design proposal.
+- Status: PROPOSED; owner review pending.
+
+## D-011 — Artwork camera language
+- Date: 2026-12-23
+- Decision: Establish each painting full-frame, use near-front-facing push-ins and wall-parallel tracking; do not orbit flat image planes or cross the artwork plane.
+- Source: Visual fidelity and camera-readability design rule.
+- Status: PROPOSED; owner review pending.
