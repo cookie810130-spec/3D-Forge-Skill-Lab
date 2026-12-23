@@ -1,11 +1,12 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "date": "2026-12-23",
   "status": "PENDING_OWNER_REVIEW",
   "gate_p": "PENDING_OWNER_REVIEW",
-  "shot_transition_baseline": "STB-v0.3",
+  "shot_transition_baseline": "STB-v0.4",
   "owner_confirmed_constraints": [
-    "Exactly three exhibition rooms"
+    "Exactly three exhibition rooms",
+    "Transition style B: cinematic occlusion hidden cuts"
   ],
   "proposed_camera_route": [
     "SP_ENTRY",
@@ -17,8 +18,9 @@
     "SP_ROOM_C",
     "SP_LOBBY"
   ],
-  "proposed_transition_method": "Physical threshold crossing and visible return to central lobby between all room chapters; no unexplained teleport cuts.",
+  "proposed_transition_method": "Use motivated full-frame occlusion at doorframes/wall edges/columns; match movement direction, speed, camera height, focal intent and exposure; avoid modeling unseen return corridors.",
   "approved_scope": null,
   "owner_feedback": [],
-  "approval_rule": "Only explicit approval of this exact v0.3.0 architecture package to enter whitebox phase changes Gate P to APPROVED."
+  "approval_rule": "Owner's selection of transition style B confirms the style only. Gate P remains pending until the owner explicitly approves the complete v0.4.0 architecture package and whitebox scope.",
+  "proposed_whitebox_reduction": "One integrated scene, camera-visible room/lobby surfaces, artwork planes and local occluders only; no unseen long connectors."
 }
