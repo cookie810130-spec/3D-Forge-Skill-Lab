@@ -10,6 +10,8 @@
 3. `PROJECT_STATE.json`
 4. `DECISION_LOG.md`
 5. `planning/EXHIBITION_ROOM_MANIFEST.json`
-6. `planning/SHOT_MANIFEST.json`、`planning/TRANSITION_PLAN.json`、`planning/WHITEBOX_SCOPE.json`
+6. `planning/SPATIAL_MOVEMENT_PLAN.json`
+7. `planning/CAMERA_CONCEPT.json`
+8. `planning/SHOT_MANIFEST.json`、`planning/TRANSITION_PLAN.json`、`planning/WHITEBOX_SCOPE.json`
 
-目前架構：1個入口、1個中央大廳、3間主題展室及必要連接動線；整合為1個白模場景。Gate P 尚未核准；禁止生成白模、正式場景或相機動畫。
+目前設計基準：`STB-v0.3`。空間結構為入口、中央大廳、三間主題展室及必要連接動線，整合為一個白模場景。Gate P 尚未核准；禁止生成白模、正式場景或相機動畫。
