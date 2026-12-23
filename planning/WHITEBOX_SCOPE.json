@@ -135,30 +135,31 @@
   "geometry_components": [
     {
       "geometry_id": "G_ENTRY",
-      "semantic_name": "入口門廊及可見立面",
+      "semantic_name": "入口門廊、門檻及入鏡立面",
       "required_by": [
         "S01",
         "T01"
       ],
-      "detail_level": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY",
+      "geometry_reason": "支援入口穿越與空間揭示"
     },
     {
       "geometry_id": "G_LOBBY",
-      "semantic_name": "中央大廳必要牆面、地面、局部天花及可見分流門洞",
+      "semantic_name": "中央大廳入鏡地面、牆面及三個展間入口可見範圍",
       "required_by": [
         "S02",
-        "S15",
-        "T01",
         "T02",
         "T06",
         "T10",
-        "T14"
+        "T14",
+        "S15"
       ],
-      "detail_level": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY",
+      "geometry_reason": "作為視覺中心、跨展間分流／返回節點及結尾總覽"
     },
     {
       "geometry_id": "G_ROOM_A",
-      "semantic_name": "人物與生命展間A之牆面、地面、出入口",
+      "semantic_name": "Room A必要牆面、地面、出入口及作品展示面",
       "required_by": [
         "S03",
         "S04",
@@ -166,13 +167,16 @@
         "S06",
         "T02",
         "T03",
+        "T04",
+        "T05",
         "T06"
       ],
-      "detail_level": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY",
+      "geometry_reason": "支援四幅作品觀看與回程"
     },
     {
       "geometry_id": "G_ROOM_B",
-      "semantic_name": "風景與海岸展間B之牆面、地面、出入口",
+      "semantic_name": "Room B必要牆面、地面、出入口及作品展示面",
       "required_by": [
         "S07",
         "S08",
@@ -180,28 +184,33 @@
         "S13",
         "T06",
         "T07",
+        "T08",
         "T09",
         "T10"
       ],
-      "detail_level": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY",
+      "geometry_reason": "支援五幅作品展示及回大廳動線"
     },
     {
       "geometry_id": "G_ROOM_C",
-      "semantic_name": "海洋生態與浪潮展間C之牆面、地面、出入口",
+      "semantic_name": "Room C必要牆面、地面、出入口及作品展示面",
       "required_by": [
         "S10",
         "S11",
         "S12",
         "S14",
         "T10",
+        "T11",
+        "T12",
         "T13",
         "T14"
       ],
-      "detail_level": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY",
+      "geometry_reason": "支援六幅作品展示及回大廳動線"
     },
     {
       "geometry_id": "G_CONNECTORS",
-      "semantic_name": "相機實際會經過的短通道、門洞與必要轉角",
+      "semantic_name": "入口、大廳與三間展室間相機實際經過的門洞、短通道及必要轉角",
       "required_by": [
         "T01",
         "T02",
@@ -209,7 +218,8 @@
         "T10",
         "T14"
       ],
-      "detail_level": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY",
+      "geometry_reason": "維持物理空間連續性與門檻穿越"
     },
     {
       "geometry_id": "G_ARTWORK_PLANES",
@@ -228,7 +238,8 @@
         "S12",
         "S14"
       ],
-      "detail_level": "IMAGE_PLANE_PROXY"
+      "detail_level": "IMAGE_PLANE_PROXY",
+      "geometry_reason": "驗證完整畫面、特寫構圖與可見性"
     }
   ],
   "explicit_exclusions": [
@@ -238,5 +249,12 @@
     "畫作內部物件的立體重建",
     "最終PBR材質、複雜燈光與昂貴特效"
   ],
-  "approval_note": "This is DRAFT only. Do not generate a whitebox before explicit Gate P approval. The seven geometry components are logical dependencies in one integrated scene, not seven separate blockout scenes."
+  "approval_note": "DRAFT only. Gate P approval is required before generation. One integrated whitebox scene; no invented dimensions or coordinates.",
+  "baseline_id": "STB-v0.3",
+  "camera_path_dependencies": [
+    "入口→大廳",
+    "大廳→A→大廳",
+    "大廳→B→大廳",
+    "大廳→C→大廳"
+  ]
 }
