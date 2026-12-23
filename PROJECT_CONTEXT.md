@@ -6,7 +6,7 @@
 - Phase/stage: ARCHITECTURE_REVIEW / PHASE_5_OWNER_REVIEW_PACKAGE
 - Working mode: PLAN
 - Gate P: PENDING_OWNER_REVIEW
-- Camera/transition baseline: STB-v0.2 / REVIEW_READY (proposed only)
+- Camera/transition baseline: STB-v0.3 / REVIEW_READY (proposed only)
 - Active branch: feature/three-gallery-architecture-v0.2
 
 ## Goal
@@ -39,3 +39,6 @@ Gate P remains PENDING_OWNER_REVIEW. No whitebox, .blend scene, camera animation
 
 ## Recovery
 Read AI_READ_INSTRUCTIONS.md, README.md, this file, PROJECT_STATE.json, DECISION_LOG.md, then the room/shot/transition/whitebox manifests and architecture review pack. Resume at architecture review; do not restart Phase 0.
+
+## Spatial circulation and camera movement
+Hub-and-spoke route: Entrance → Central Lobby → Room A → Lobby → Room B → Lobby → Room C → Lobby closing. Camera physically crosses each room threshold and returns to the lobby between rooms. No unexplained teleport cuts. Artwork details use front-facing push-ins and wall-parallel lateral tracking; no orbit around flat artwork planes. See planning/SPATIAL_MOVEMENT_PLAN.json, CAMERA_CONCEPT.json and CAMERA_REQUIREMENTS.json.
