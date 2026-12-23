@@ -206,13 +206,10 @@
       "from_shot": "S08",
       "to_shot": "S09",
       "type": "Room B沿牆移動",
-      "geometry_required": true,
+      "geometry_required": false,
       "movement_sequence": "以畫作主體／色彩匹配構圖剪接；不要求攝影機實際走完整展牆距離。",
       "visual_continuity": "ART_07與ART_13各有獨立全幅停留與細節段落。",
-      "required_geometry": [
-        "Room B必要展示牆段",
-        "牆前通道"
-      ],
+      "required_geometry": [],
       "status": "PROPOSED",
       "timecode": "PENDING",
       "qa_conditions": [
@@ -224,7 +221,8 @@
         "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
       ],
       "transition_style": "EDITORIAL_MATCH_CUT",
-      "modeling_rule": "不為純剪輯新增空間幾何。"
+      "modeling_rule": "Pure editorial color/composition match cut; no transition geometry required.",
+      "geometry_proxy": []
     },
     {
       "transition_id": "T09",
