@@ -1,0 +1,130 @@
+{
+  "baseline_id": "STB-v0.3",
+  "status": "REVIEW_READY",
+  "approval_status": "PENDING_OWNER_REVIEW",
+  "layout_topology": "HUB_AND_SPOKE",
+  "conceptual_layout_not_to_scale": "                 [ROOM C]\n                    |\n[ROOM A] ---- [CENTRAL LOBBY] ---- [ROOM B]\n                    |\n                [ENTRANCE]",
+  "route": [
+    "SP_ENTRY",
+    "SP_LOBBY",
+    "SP_ROOM_A",
+    "SP_LOBBY",
+    "SP_ROOM_B",
+    "SP_LOBBY",
+    "SP_ROOM_C",
+    "SP_LOBBY"
+  ],
+  "movement_segments": [
+    {
+      "id": "MOVE_01",
+      "from": "入口外側",
+      "to": "中央大廳",
+      "method": "Forward dolly through entry threshold + slight crane-up",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "由外部進入美術館。",
+      "required_geometry": [
+        "entry portal",
+        "threshold",
+        "entry-to-lobby floor"
+      ]
+    },
+    {
+      "id": "MOVE_02",
+      "from": "中央大廳",
+      "to": "Room A",
+      "method": "Lobby pause → pan to A doorway → forward dolly through doorway",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "建立大廳與第一展間的空間關係。",
+      "required_geometry": [
+        "lobby turning zone",
+        "Room A doorway",
+        "short connector"
+      ]
+    },
+    {
+      "id": "MOVE_03",
+      "from": "Room A",
+      "to": "中央大廳",
+      "method": "Pull back from final artwork → turn to exit → track along return aisle → cross threshold",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "離開人物與生命展間。",
+      "required_geometry": [
+        "Room A return aisle",
+        "Room A exit portal",
+        "connector to lobby"
+      ]
+    },
+    {
+      "id": "MOVE_04",
+      "from": "中央大廳",
+      "to": "Room B",
+      "method": "Pan from lobby center to B doorway → dolly through threshold",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "進入風景與海岸展間。",
+      "required_geometry": [
+        "lobby turning zone",
+        "Room B doorway",
+        "short connector"
+      ]
+    },
+    {
+      "id": "MOVE_05",
+      "from": "Room B",
+      "to": "中央大廳",
+      "method": "Pull back → orient to B exit → return along room aisle → cross threshold",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "離開風景與海岸展間。",
+      "required_geometry": [
+        "Room B return aisle",
+        "Room B exit portal",
+        "connector to lobby"
+      ]
+    },
+    {
+      "id": "MOVE_06",
+      "from": "中央大廳",
+      "to": "Room C",
+      "method": "Pan from lobby center to C doorway → forward dolly through threshold",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "進入海洋生態與浪潮展間。",
+      "required_geometry": [
+        "lobby turning zone",
+        "Room C doorway",
+        "short connector"
+      ]
+    },
+    {
+      "id": "MOVE_07",
+      "from": "Room C",
+      "to": "中央大廳",
+      "method": "Pull back from final wave painting → turn to exit → track through threshold → settle at lobby center",
+      "continuity": "PHYSICAL_CONTINUOUS",
+      "purpose": "回到大廳建立結尾空間。",
+      "required_geometry": [
+        "Room C return aisle",
+        "Room C exit portal",
+        "connector to lobby"
+      ]
+    },
+    {
+      "id": "MOVE_08",
+      "from": "中央大廳中心",
+      "to": "大廳總覽構圖",
+      "method": "Slow dolly-out + crane-up; final editorial fade only after composed hold",
+      "continuity": "PHYSICAL_CAMERA_MOVE_THEN_EDIT",
+      "purpose": "以完整空間總覽結束。",
+      "required_geometry": [
+        "lobby visible floor/walls/room entrances"
+      ]
+    }
+  ],
+  "within_room_rules": [
+    "作品先完整呈現，再靠近細節；特寫後回到全幅。",
+    "沿牆平行移動，不斜向穿越展示牆。",
+    "鏡頭對畫面盡量保持正視；不對平面畫作環繞。",
+    "只有鏡頭會經過的牆角、轉彎區及通道才納入白模。",
+    "退出路線需在鏡頭走位中可理解，門洞不是傳送點。"
+  ],
+  "hidden_cut_policy": "可在門框／牆邊自然遮擋時藏剪，但剪接前後相機位置、朝向、方向及速度需匹配；不可藉此取消空間路線需求。",
+  "dimensions": "UNKNOWN; no XYZ or room dimensions before Gate P and spatial derivation."
+}
