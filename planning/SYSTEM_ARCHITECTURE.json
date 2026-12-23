@@ -1,0 +1,37 @@
+{
+  "modules": [
+    {
+      "module": "ASSET_INTAKE",
+      "status": "CONFIRMED"
+    },
+    {
+      "module": "ARTWORK_REGISTRY",
+      "status": "CONFIRMED"
+    },
+    {
+      "module": "SHOT_TRANSITION_REGISTRY",
+      "status": "PROPOSED"
+    },
+    {
+      "module": "SPATIAL_SCOPE",
+      "status": "PROPOSED"
+    },
+    {
+      "module": "TOOL_REGISTRY",
+      "status": "UNKNOWN"
+    },
+    {
+      "module": "BLENDER_ADAPTER",
+      "status": "NOT_TESTED"
+    },
+    {
+      "module": "CAMERA_QA",
+      "status": "NOT_TESTED"
+    },
+    {
+      "module": "RENDER_DELIVERY",
+      "status": "NOT_TESTED"
+    }
+  ],
+  "gate_p": "PENDING_OWNER_REVIEW"
+}
