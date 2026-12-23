@@ -9,12 +9,20 @@
       "status": "CONFIRMED"
     },
     {
+      "module": "THREE_ROOM_CURATOR",
+      "status": "PROPOSED",
+      "input": "15 artwork manifest",
+      "output": "Room A/B/C assignment"
+    },
+    {
       "module": "SHOT_TRANSITION_REGISTRY",
       "status": "PROPOSED"
     },
     {
       "module": "SPATIAL_SCOPE",
-      "status": "PROPOSED"
+      "status": "PROPOSED",
+      "input": "three-room layout + approved shots",
+      "output": "one integrated camera-driven whitebox"
     },
     {
       "module": "TOOL_REGISTRY",
@@ -33,5 +41,19 @@
       "status": "NOT_TESTED"
     }
   ],
+  "museum_spatial_program": {
+    "scene_count": 1,
+    "public_spaces": [
+      "ENTRY",
+      "CENTRAL_LOBBY"
+    ],
+    "exhibition_rooms": [
+      "ROOM_A",
+      "ROOM_B",
+      "ROOM_C"
+    ],
+    "circulation": "Central lobby branches to each room; camera returns to lobby between room chapters.",
+    "whitebox_status": "DRAFT"
+  },
   "gate_p": "PENDING_OWNER_REVIEW"
 }
