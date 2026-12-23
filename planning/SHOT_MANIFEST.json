@@ -1,0 +1,232 @@
+{
+  "baseline_id": "STB-v0.1",
+  "status": "REVIEW_READY",
+  "approval_status": "PENDING_OWNER_REVIEW",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "order": 1,
+      "section": "OPENING",
+      "subject": "入口／美術館外觀",
+      "semantic_start": "MUSEUM_APPROACH",
+      "semantic_target": "MUSEUM_ENTRY",
+      "camera_movement": "慢速推進",
+      "framing_and_intent": "建立建築尺度與入口吸引力",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": []
+    },
+    {
+      "shot_id": "S02",
+      "order": 2,
+      "section": "REVEAL",
+      "subject": "主展廳",
+      "semantic_start": "MUSEUM_ENTRY",
+      "semantic_target": "MAIN_GALLERY",
+      "camera_movement": "向前滑行＋輕微升鏡",
+      "framing_and_intent": "由入口揭示展覽整體空間",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": []
+    },
+    {
+      "shot_id": "S03",
+      "order": 3,
+      "section": "PORTRAIT",
+      "subject": "ART_01 女性肖像",
+      "semantic_start": "PORTRAIT_ZONE",
+      "semantic_target": "ART_01",
+      "camera_movement": "緩慢推近＋局部特寫",
+      "framing_and_intent": "全畫→人物上半身→面部與服飾筆觸",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_01"
+      ]
+    },
+    {
+      "shot_id": "S04",
+      "order": 4,
+      "section": "PORTRAIT",
+      "subject": "ART_04 男性畫家肖像",
+      "semantic_start": "ART_01",
+      "semantic_target": "ART_04",
+      "camera_movement": "沿牆平移＋推近",
+      "framing_and_intent": "全畫→臉部、手部與畫具細節",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_04"
+      ]
+    },
+    {
+      "shot_id": "S05",
+      "order": 5,
+      "section": "LIVING_SUBJECTS",
+      "subject": "ART_08 貓頭鷹",
+      "semantic_start": "NATURE_ZONE",
+      "semantic_target": "ART_08",
+      "camera_movement": "輕微弧線＋特寫",
+      "framing_and_intent": "全畫→眼睛→羽毛細節",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_08"
+      ]
+    },
+    {
+      "shot_id": "S06",
+      "order": 6,
+      "section": "LIVING_SUBJECTS",
+      "subject": "ART_05 企鵝",
+      "semantic_start": "ART_05",
+      "semantic_target": "ART_05",
+      "camera_movement": "緩慢推近",
+      "framing_and_intent": "企鵝全身→羽毛與極地環境",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_05"
+      ]
+    },
+    {
+      "shot_id": "S07",
+      "order": 7,
+      "section": "COASTAL",
+      "subject": "ART_02 燈塔海岸",
+      "semantic_start": "COASTAL_ZONE",
+      "semantic_target": "ART_02",
+      "camera_movement": "橫向滑行＋推近",
+      "framing_and_intent": "燈塔、岩岸與浪花分層揭示",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_02"
+      ]
+    },
+    {
+      "shot_id": "S08",
+      "order": 8,
+      "section": "COASTAL",
+      "subject": "ART_15 湖畔花屋",
+      "semantic_start": "ART_15",
+      "semantic_target": "ART_15",
+      "camera_movement": "緩慢推進＋水平搖鏡",
+      "framing_and_intent": "花卉前景→屋舍→湖面黃昏",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_15"
+      ]
+    },
+    {
+      "shot_id": "S09",
+      "order": 9,
+      "section": "COASTAL",
+      "subject": "ART_07 山城花園",
+      "semantic_start": "ART_07",
+      "semantic_target": "ART_07",
+      "camera_movement": "斜向推近",
+      "framing_and_intent": "花朵→石階→遠景建築",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_07"
+      ]
+    },
+    {
+      "shot_id": "S10",
+      "order": 10,
+      "section": "OCEAN",
+      "subject": "ART_03 海底珊瑚魚群",
+      "semantic_start": "OCEAN_ZONE",
+      "semantic_target": "ART_03",
+      "camera_movement": "緩慢推近＋平移",
+      "framing_and_intent": "珊瑚前景、魚群中景、光束遠景",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_03"
+      ]
+    },
+    {
+      "shot_id": "S11",
+      "order": 11,
+      "section": "OCEAN",
+      "subject": "ART_10 水母",
+      "semantic_start": "ART_10",
+      "semantic_target": "ART_10",
+      "camera_movement": "小幅環繞",
+      "framing_and_intent": "全畫→傘體紋理→觸手細節",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_10"
+      ]
+    },
+    {
+      "shot_id": "S12",
+      "order": 12,
+      "section": "OCEAN",
+      "subject": "ART_09 鯨魚",
+      "semantic_start": "ART_09",
+      "semantic_target": "ART_09",
+      "camera_movement": "由低向高仰拍＋推近",
+      "framing_and_intent": "海面→鯨魚主體→水花",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_09"
+      ]
+    },
+    {
+      "shot_id": "S13",
+      "order": 13,
+      "section": "OCEAN",
+      "subject": "ART_06 日落海浪",
+      "semantic_start": "ART_06",
+      "semantic_target": "ART_06",
+      "camera_movement": "橫向滑行＋局部特寫",
+      "framing_and_intent": "夕陽光帶與浪尖筆觸",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_06"
+      ]
+    },
+    {
+      "shot_id": "S14",
+      "order": 14,
+      "section": "OCEAN",
+      "subject": "ART_11、12、13、14 海浪組畫",
+      "semantic_start": "ART_11",
+      "semantic_target": "ART_14",
+      "camera_movement": "沿牆連續平移＋個別停留",
+      "framing_and_intent": "四幅畫依序全幅呈現，再穿插浪花細節",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_11"
+      ]
+    },
+    {
+      "shot_id": "S15",
+      "order": 15,
+      "section": "CLOSING",
+      "subject": "15幅作品與主展廳總覽",
+      "semantic_start": "OCEAN_ZONE",
+      "semantic_target": "MAIN_GALLERY_OVERVIEW",
+      "camera_movement": "緩慢拉遠＋升鏡",
+      "framing_and_intent": "由海浪組畫回到美術館總景",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": []
+    }
+  ],
+  "notes": [
+    "鏡頭內容依素材縮圖辨識，並非正式作品標題。",
+    "所有時長待定，不得推算為已鎖定片長。",
+    "藝術品需保留原始長寬比；細節鏡頭先使用來源圖像裁切，不將畫中物件立體化。",
+    "ART_11–14可連續運鏡，但每幅作品都必須有可辨識的完整呈現。"
+  ]
+}
