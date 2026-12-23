@@ -1,81 +1,220 @@
 {
   "status": "DRAFT",
   "strategy": "CAMERA_DRIVEN_PARTIAL_GEOMETRY",
-  "include": [
+  "scene_count": 1,
+  "space_program": [
     {
-      "geometry_id": "G_ENTRY",
-      "semantic_name": "入口門廊與可見立面",
-      "classes": [
-        "G1_CAMERA_VISIBLE",
-        "G2_CAMERA_PATH_AND_CONTINUITY",
-        "G4_TRANSITION_DEPENDENCY"
+      "space_id": "SP_ENTRY",
+      "name": "美術館入口",
+      "space_type": "PUBLIC_ENTRY",
+      "linked_shots": [
+        "S01"
       ],
-      "shots": [
-        "S01",
-        "S02"
-      ],
-      "transitions": [
+      "linked_transitions": [
         "T01"
       ],
-      "dimension_status": "UNKNOWN",
-      "detail": "LOW_POLYGON_PROXY"
+      "dimension_status": "UNKNOWN"
     },
     {
-      "geometry_id": "G_MAIN",
-      "semantic_name": "主展廳入鏡牆面、地面、局部天花",
-      "classes": [
-        "G1_CAMERA_VISIBLE",
-        "G2_CAMERA_PATH_AND_CONTINUITY"
-      ],
-      "shots": [
+      "space_id": "SP_LOBBY",
+      "name": "中央大廳",
+      "space_type": "PUBLIC_CENTRAL_HALL",
+      "linked_shots": [
         "S02",
         "S15"
       ],
-      "transitions": [
+      "linked_transitions": [
+        "T01",
+        "T02",
+        "T06",
+        "T10",
         "T14"
       ],
-      "dimension_status": "UNKNOWN",
-      "detail": "LOW_POLYGON_PROXY"
+      "dimension_status": "UNKNOWN"
     },
     {
-      "geometry_id": "G_EXHIBITION_WALLS",
-      "semantic_name": "鏡頭實際經過或作品所在的展牆區段",
-      "classes": [
-        "G1_CAMERA_VISIBLE",
-        "G2_CAMERA_PATH_AND_CONTINUITY",
-        "G4_TRANSITION_DEPENDENCY"
+      "space_id": "SP_ROOM_A",
+      "name": "人物與生命展間",
+      "space_type": "EXHIBITION_ROOM",
+      "artworks": [
+        "ART_01",
+        "ART_04",
+        "ART_05",
+        "ART_08"
       ],
-      "shots": [
+      "linked_shots": [
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "linked_transitions": [
+        "T02",
+        "T03",
+        "T06"
+      ],
+      "dimension_status": "UNKNOWN"
+    },
+    {
+      "space_id": "SP_ROOM_B",
+      "name": "風景與海岸展間",
+      "space_type": "EXHIBITION_ROOM",
+      "artworks": [
+        "ART_02",
+        "ART_06",
+        "ART_07",
+        "ART_13",
+        "ART_15"
+      ],
+      "linked_shots": [
+        "S07",
+        "S08",
+        "S09",
+        "S13"
+      ],
+      "linked_transitions": [
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "dimension_status": "UNKNOWN"
+    },
+    {
+      "space_id": "SP_ROOM_C",
+      "name": "海洋生態與浪潮展間",
+      "space_type": "EXHIBITION_ROOM",
+      "artworks": [
+        "ART_03",
+        "ART_09",
+        "ART_10",
+        "ART_11",
+        "ART_12",
+        "ART_14"
+      ],
+      "linked_shots": [
+        "S10",
+        "S11",
+        "S12",
+        "S14"
+      ],
+      "linked_transitions": [
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14"
+      ],
+      "dimension_status": "UNKNOWN"
+    },
+    {
+      "space_id": "SP_CONNECTORS",
+      "name": "入口、大廳與三間展室間的必要連接動線",
+      "space_type": "CIRCULATION_CONNECTORS",
+      "linked_shots": [
+        "S01",
+        "S02",
+        "S06",
+        "S07",
+        "S13",
+        "S10",
+        "S14",
+        "S15"
+      ],
+      "linked_transitions": [
+        "T01",
+        "T02",
+        "T06",
+        "T10",
+        "T14"
+      ],
+      "dimension_status": "UNKNOWN"
+    }
+  ],
+  "geometry_components": [
+    {
+      "geometry_id": "G_ENTRY",
+      "semantic_name": "入口門廊及可見立面",
+      "required_by": [
+        "S01",
+        "T01"
+      ],
+      "detail_level": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_LOBBY",
+      "semantic_name": "中央大廳必要牆面、地面、局部天花及可見分流門洞",
+      "required_by": [
+        "S02",
+        "S15",
+        "T01",
+        "T02",
+        "T06",
+        "T10",
+        "T14"
+      ],
+      "detail_level": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_ROOM_A",
+      "semantic_name": "人物與生命展間A之牆面、地面、出入口",
+      "required_by": [
         "S03",
         "S04",
         "S05",
         "S06",
+        "T02",
+        "T03",
+        "T06"
+      ],
+      "detail_level": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_ROOM_B",
+      "semantic_name": "風景與海岸展間B之牆面、地面、出入口",
+      "required_by": [
         "S07",
         "S08",
         "S09",
+        "S13",
+        "T06",
+        "T07",
+        "T09",
+        "T10"
+      ],
+      "detail_level": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_ROOM_C",
+      "semantic_name": "海洋生態與浪潮展間C之牆面、地面、出入口",
+      "required_by": [
         "S10",
         "S11",
         "S12",
-        "S13",
-        "S14"
+        "S14",
+        "T10",
+        "T13",
+        "T14"
       ],
-      "transitions": [
-        "T03",
-        "T04",
-        "T07",
-        "T09",
-        "T13"
+      "detail_level": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_CONNECTORS",
+      "semantic_name": "相機實際會經過的短通道、門洞與必要轉角",
+      "required_by": [
+        "T01",
+        "T02",
+        "T06",
+        "T10",
+        "T14"
       ],
-      "dimension_status": "UNKNOWN",
-      "detail": "LOW_POLYGON_PROXY"
+      "detail_level": "LOW_POLYGON_PROXY"
     },
     {
       "geometry_id": "G_ARTWORK_PLANES",
-      "semantic_name": "ART_01至ART_15原始比例圖像代理面",
-      "classes": [
-        "G1_CAMERA_VISIBLE"
-      ],
-      "shots": [
+      "semantic_name": "15幅原始比例油畫圖像代理面",
+      "required_by": [
         "S03",
         "S04",
         "S05",
@@ -83,23 +222,21 @@
         "S07",
         "S08",
         "S09",
+        "S13",
         "S10",
         "S11",
         "S12",
-        "S13",
         "S14"
       ],
-      "transitions": [],
-      "dimension_status": "IMAGE_RATIO_KNOWN_PHYSICAL_SIZE_UNKNOWN",
-      "detail": "IMAGE_PLANE_PROXY"
+      "detail_level": "IMAGE_PLANE_PROXY"
     }
   ],
   "explicit_exclusions": [
-    "鏡頭不會看到的建築背面、樓層及後勤空間",
-    "不影響鏡頭的施工細節及展牆背面",
-    "未被分鏡引用的家具、群眾與裝飾",
-    "畫作內部物件的3D重建",
+    "不入鏡的建築背面、樓層及後勤空間",
+    "不影響鏡頭的展牆背面和施工細節",
+    "未被鏡頭引用的家具、群眾與裝飾",
+    "畫作內部物件的立體重建",
     "最終PBR材質、複雜燈光與昂貴特效"
   ],
-  "approval_note": "Gate P 核准前不得生成任何白模；未知尺寸不得填造。"
+  "approval_note": "This is DRAFT only. Do not generate a whitebox before explicit Gate P approval. The seven geometry components are logical dependencies in one integrated scene, not seven separate blockout scenes."
 }
