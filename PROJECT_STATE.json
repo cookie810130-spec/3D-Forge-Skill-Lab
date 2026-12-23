@@ -12,7 +12,7 @@
   "shot_transition_baseline_id": "STB-v0.3",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "PENDING_READBACK",
+  "last_verified_commit": "3ead6b396365cd927b54cf3ce173873cd27b6c7d",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -27,13 +27,13 @@
     "Artwork camera rules and movement QA criteria defined"
   ],
   "pending_items": [
-    "Owner review of spatial movement method",
-    "Approve/revise STB-v0.3 camera and transition baseline",
+    "Owner review of STB-v0.3 spatial layout and movement transitions",
+    "Approve/revise shot and transition baseline",
     "Confirm video delivery specifications and artwork crop permissions",
     "Only after Gate P, authorize whitebox and environment checks"
   ],
   "blockers": [],
-  "next_action": "Owner reviews spatial circulation, room transition method and camera movement baseline STB-v0.3.",
+  "next_action": "Owner reviews the spatial movement proposal and confirms the lobby-return transition method; Gate P remains pending.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
