@@ -1,19 +1,23 @@
 {
-  "baseline_id": "STB-v0.1",
+  "baseline_id": "STB-v0.2",
   "status": "REVIEW_READY",
+  "approval_status": "PENDING_OWNER_REVIEW",
+  "design_rule": "Three exhibition rooms branch from the central lobby; camera returns to the lobby between room chapters. One integrated spatial scene.",
   "transitions": [
     {
       "transition_id": "T01",
       "from_shot": "S01",
       "to_shot": "S02",
-      "type": "入口空間揭示",
-      "narrative_purpose": "相機穿越入口，揭示主展廳",
-      "geometry_proxy": "入口門廊／遮擋牆角",
+      "type": "入口穿越／空間揭示",
+      "narrative_purpose": "由入口進入中央大廳，建立第一個空間揭示",
       "geometry_required": true,
+      "geometry_proxy": [
+        "入口門廊",
+        "入口與大廳間的必要邊界"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "相機通道連續",
+        "大廳揭示構圖清晰"
       ],
       "status": "PROPOSED"
     },
@@ -21,14 +25,15 @@
       "transition_id": "T02",
       "from_shot": "S02",
       "to_shot": "S03",
-      "type": "構圖匹配剪接",
-      "narrative_purpose": "主展廳畫面中的作品矩形切入人物畫全幅",
-      "geometry_proxy": "無",
-      "geometry_required": false,
+      "type": "大廳分流／展間入口揭示",
+      "narrative_purpose": "由中央大廳轉入人物與生命展間A",
+      "geometry_required": true,
+      "geometry_proxy": [
+        "大廳至A展間的門洞與短連接動線"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "入口位置可辨識",
+        "轉入展間時作品不被遮擋"
       ],
       "status": "PROPOSED"
     },
@@ -36,14 +41,15 @@
       "transition_id": "T03",
       "from_shot": "S03",
       "to_shot": "S04",
-      "type": "沿牆平移",
-      "narrative_purpose": "同一展牆連續觀看兩幅人物作品",
-      "geometry_proxy": "鏡頭經過的連續牆面與地面",
+      "type": "同室沿牆平移",
+      "narrative_purpose": "在展間A中連續觀看兩幅人物肖像",
       "geometry_required": true,
+      "geometry_proxy": [
+        "A展間必要展示牆"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "兩幅作品均完整可見",
+        "相機不穿牆"
       ],
       "status": "PROPOSED"
     },
@@ -51,14 +57,12 @@
       "transition_id": "T04",
       "from_shot": "S04",
       "to_shot": "S05",
-      "type": "牆角擦鏡",
-      "narrative_purpose": "牆邊短暫遮擋後揭示自然展區",
-      "geometry_proxy": "必要牆角代理幾何",
-      "geometry_required": true,
+      "type": "主體匹配剪接",
+      "narrative_purpose": "由人物肖像轉至動物生命主題",
+      "geometry_required": false,
+      "geometry_proxy": [],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "剪接前後主體辨識清楚"
       ],
       "status": "PROPOSED"
     },
@@ -66,14 +70,13 @@
       "transition_id": "T05",
       "from_shot": "S05",
       "to_shot": "S06",
-      "type": "主體匹配剪接",
-      "narrative_purpose": "動物主體位置／視線方向匹配",
-      "geometry_proxy": "無",
+      "type": "同室視線方向匹配",
+      "narrative_purpose": "連續介紹貓頭鷹與企鵝作品",
       "geometry_required": false,
+      "geometry_proxy": [],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "完整畫作均有停留",
+        "特寫不遮斷作品脈絡"
       ],
       "status": "PROPOSED"
     },
@@ -81,14 +84,18 @@
       "transition_id": "T06",
       "from_shot": "S06",
       "to_shot": "S07",
-      "type": "色調匹配",
-      "narrative_purpose": "由冷色極地轉向海岸暖光",
-      "geometry_proxy": "無",
-      "geometry_required": false,
+      "type": "退回大廳／進入下一展間",
+      "narrative_purpose": "由A展間回到中央大廳，再進入風景與海岸展間B",
+      "geometry_required": true,
+      "geometry_proxy": [
+        "A展間出口",
+        "回大廳路段",
+        "B展間入口"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "路線連續",
+        "不穿越牆面",
+        "大廳方向感清楚"
       ],
       "status": "PROPOSED"
     },
@@ -96,14 +103,15 @@
       "transition_id": "T07",
       "from_shot": "S07",
       "to_shot": "S08",
-      "type": "沿牆滑行",
-      "narrative_purpose": "沿展牆移動到湖畔畫作",
-      "geometry_proxy": "必要展牆與地面",
+      "type": "同室沿牆滑行",
+      "narrative_purpose": "沿B展間展示牆連續觀看燈塔與湖畔作品",
       "geometry_required": true,
+      "geometry_proxy": [
+        "B展間展示牆與必要地面"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "作品比例正確",
+        "牆面路徑連續"
       ],
       "status": "PROPOSED"
     },
@@ -111,89 +119,89 @@
       "transition_id": "T08",
       "from_shot": "S08",
       "to_shot": "S09",
-      "type": "色彩匹配",
-      "narrative_purpose": "花卉與夕陽色彩延續",
-      "geometry_proxy": "無",
+      "type": "景觀色彩匹配",
+      "narrative_purpose": "由湖畔花屋延伸至山城花園與熱帶海灣",
       "geometry_required": false,
+      "geometry_proxy": [],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "兩幅作品分別完整呈現"
       ],
       "status": "PROPOSED"
     },
     {
       "transition_id": "T09",
       "from_shot": "S09",
-      "to_shot": "S10",
-      "type": "展區轉角揭示",
-      "narrative_purpose": "經轉角進入海洋展區",
-      "geometry_proxy": "必要轉角／通道幾何",
+      "to_shot": "S13",
+      "type": "同室沿牆延續",
+      "narrative_purpose": "繼續展示風景與海岸展間中的日落海浪作品",
       "geometry_required": true,
+      "geometry_proxy": [
+        "B展間剩餘展示牆段"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "日落海浪完整出現",
+        "相機運動平順"
       ],
       "status": "PROPOSED"
     },
     {
       "transition_id": "T10",
-      "from_shot": "S10",
-      "to_shot": "S11",
-      "type": "形態匹配／疊化",
-      "narrative_purpose": "魚群形態轉水母形態",
-      "geometry_proxy": "無",
-      "geometry_required": false,
+      "from_shot": "S13",
+      "to_shot": "S10",
+      "type": "退回大廳／進入下一展間",
+      "narrative_purpose": "由B展間回中央大廳，再進入海洋生態與浪潮展間C",
+      "geometry_required": true,
+      "geometry_proxy": [
+        "B展間出口",
+        "回大廳路段",
+        "C展間入口"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "通道連續",
+        "展間入口清楚",
+        "不產生不必要建築"
       ],
       "status": "PROPOSED"
     },
     {
       "transition_id": "T11",
-      "from_shot": "S11",
-      "to_shot": "S12",
-      "type": "動勢剪接",
-      "narrative_purpose": "向上形態轉為鯨魚躍升方向",
-      "geometry_proxy": "無",
+      "from_shot": "S10",
+      "to_shot": "S11",
+      "type": "海洋形態匹配",
+      "narrative_purpose": "由珊瑚魚群轉至水母作品",
       "geometry_required": false,
+      "geometry_proxy": [],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "魚群與水母均可辨識"
       ],
       "status": "PROPOSED"
     },
     {
       "transition_id": "T12",
-      "from_shot": "S12",
-      "to_shot": "S13",
-      "type": "色彩匹配",
-      "narrative_purpose": "海水藍與水花切至夕陽海浪",
-      "geometry_proxy": "無",
+      "from_shot": "S11",
+      "to_shot": "S12",
+      "type": "動勢剪接",
+      "narrative_purpose": "由水母漂浮感轉至鯨魚躍升動勢",
       "geometry_required": false,
+      "geometry_proxy": [],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "剪接方向自然"
       ],
       "status": "PROPOSED"
     },
     {
       "transition_id": "T13",
-      "from_shot": "S13",
+      "from_shot": "S12",
       "to_shot": "S14",
-      "type": "連續牆面追蹤",
-      "narrative_purpose": "沿牆展示四幅海浪系列作品",
-      "geometry_proxy": "連續展示牆與必要地面",
+      "type": "同室沿牆連續追蹤",
+      "narrative_purpose": "由鯨魚作品移向三幅海浪及礁石作品",
       "geometry_required": true,
+      "geometry_proxy": [
+        "C展間連續展示牆與必要地面"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "ART_11、ART_12、ART_14逐一完整停留",
+        "不漏作品"
       ],
       "status": "PROPOSED"
     },
@@ -201,14 +209,17 @@
       "transition_id": "T14",
       "from_shot": "S14",
       "to_shot": "S15",
-      "type": "拉遠揭示",
-      "narrative_purpose": "由作品細節拉遠至主展廳總景",
-      "geometry_proxy": "總景可見的必要展廳幾何",
+      "type": "退出展間／拉遠揭示",
+      "narrative_purpose": "由C展間回到大廳，拉遠呈現整個展覽",
       "geometry_required": true,
+      "geometry_proxy": [
+        "C展間出口",
+        "大廳可見範圍",
+        "必要相機路徑"
+      ],
       "qa_conditions": [
-        "轉場前後主體可辨識",
-        "相機移動方向合理",
-        "不新增未被引用的建築幾何"
+        "出口路徑連續",
+        "大廳總覽中能讀出展覽空間"
       ],
       "status": "PROPOSED"
     }
