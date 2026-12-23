@@ -1,60 +1,72 @@
 # Architecture Review Pack — Beyond the Canvas
 
-- Version: 0.1.0
+- Version: 0.2.0
 - Date: 2026-12-23
 - Status: DRAFT_FOR_OWNER_REVIEW
 - Skill: 3D Forge Director v0.4.0
 - Project ID: beyond-the-canvas-gallery-20261223
+- Branch: feature/three-gallery-architecture-v0.2
 
-## 1. 目的與範圍
-製作一段現代感美術館影片，展示顧客提供的15幅油畫；鏡頭必須帶出每幅畫的主體與適當細節，並保留作品完整觀看的脈絡。交付規格、時長與平台尚未確認。
+## 1. Project goal
+Create a cinematic video in a contemporary art museum, displaying all 15 customer-supplied oil paintings. Camera movement should show each work as a complete image before approaching selected subjects and painted details. The museum should feel like a coherent exhibition visit, not a sequence of disconnected backdrops.
 
-## 2. 素材分析
-15幅素材均可讀取並已計算雜湊，詳見 assets/ARTWORK_MANIFEST.json。5幅直式JPEG為1728×2304；10幅橫式PNG為1536×1024。可見內容可暫分人物肖像／動物、風景海岸、海洋生物與浪潮三組。圖像辨識描述不是正式作品名稱或藝術家資訊。作品權利尚未確認。
+## 2. Confirmed constraints and asset facts
+- 15 raster artworks were supplied and locally inspected; 5 portrait JPEGs (1728×2304) and 10 landscape PNGs (1536×1024). Hashes and stable IDs are recorded in assets/ARTWORK_MANIFEST.json.
+- Owner has specified exactly three exhibition rooms.
+- Original images remain unmodified.
+- Official titles, artists and display/publication rights are unknown.
 
-保留原圖長寬比，不拉伸。細節鏡頭優先以原圖裁切、局部平移或縮放實現，不將畫中內容重建成3D物件。需先評估來源解析度與裁切比例。
+## 3. Museum spatial program
+The museum is one continuous environment and one eventual whitebox scene:
+1. Museum entrance — arrival and architectural introduction.
+2. Central lobby — main orientation space, visible room entrances, and return point between exhibition chapters.
+3. Room A: 人物與生命 — ART_01, ART_04, ART_05, ART_08 (4 works).
+4. Room B: 風景與海岸 — ART_02, ART_06, ART_07, ART_13, ART_15 (5 works).
+5. Room C: 海洋生態與浪潮 — ART_03, ART_09, ART_10, ART_11, ART_12, ART_14 (6 works).
 
-## 3. 敘事與鏡頭
-15個鏡頭提案見 planning/SHOT_MANIFEST.json：入口建立→主展廳揭示→人物／動物作品→海岸風景→海洋生物及海浪→展廳總覽收尾。每幅作品至少安排一次完整呈現；重要作品再以推近或局部特寫呈現。ART_11至ART_14可使用連續橫移，但不可讓其中作品只一閃而過。
+The three rooms branch from the central lobby. Proposed visitor/camera route: Entrance → Lobby → A → Lobby → B → Lobby → C → Lobby closing. This gives each room a clear identity and avoids forcing all rooms into one elongated corridor. This is a design proposal; plan dimensions, exact door locations and coordinates are UNKNOWN.
 
-時長、時間碼均為PENDING；不能據此推定總片長。
+## 4. Art curation and display approach
+Grouping is based on visible thumbnail content, not official labels. Portrait and landscape image ratios must be preserved. Each painting should have a full-image viewing beat. Close-ups should use source-image crops or controlled camera framing, not 3D reconstructions of painted objects. Enlargement must respect source pixel resolution. Do not crop important artwork content without review.
 
-## 4. 轉場
-14個轉場見 planning/TRANSITION_PLAN.json。大部分作品間以剪接、疊化、形態或色彩匹配處理。只有入口揭示、必要牆角擦鏡、展區轉角、沿牆追蹤及拉遠總覽需要實體幾何支援。不得因轉場而建造無關空間。
+## 5. Shot and transition proposal
+STB-v0.2 retains 15 named shots and 14 transitions. Shots are assigned to Entrance, Lobby and one of the three rooms. Room chapters are separated by returns to the central lobby. Room A presents people and animals; Room B presents landscapes and coasts; Room C presents marine life and waves. The shot and transition manifests include semantic anchors, movement intent, geometry dependencies and QA conditions. Durations/timecodes remain PENDING.
 
-## 5. 空間提案
-建議採現代極簡美術館，入口與主展廳作空間核心，作品牆按人物／風景／海洋分段。建議混合明亮主展廳與較沉靜的海洋展區。這是概念，不代表已決定平面、尺寸或座標。牆距、樓高、通道寬度及作品實際展示尺寸皆UNKNOWN。
+## 6. Minimal whitebox scope
+One integrated scene, not multiple disconnected whiteboxes. Proposed spatial components: entrance, lobby, Room A, Room B, Room C, necessary connectors/door openings, and 15 image planes. Only camera-visible/path/transition-dependent surfaces are included. Full unvisited building areas, hidden backsides, unneeded floors, audience crowds, furniture decoration, painting-content reconstruction, final PBR and expensive effects are excluded at this stage. All dimensions are UNKNOWN until derived from approved camera and spatial requirements. See planning/WHITEBOX_SCOPE.json.
 
-## 6. 工具與Solver
-Blender原生幾何及Python可作白模與場景建置候選，但本次未檢查本機安裝與版本（NOT_TESTED）。BlenderProc及CinemaTraj只列候選，不宣稱已安裝或整合。所有外部程式碼需核查來源、授權、版本、依賴並隔離測試。若沒有已驗證Solver，採人工語義錨點與Blender原生相機路徑並明確標註人工配置，不自創Solver。
+## 7. Tools and solver status
+Blender native geometry/Python is a candidate for whitebox construction but local installation/version was not checked (NOT_TESTED). BlenderProc and CinemaTraj remain candidates only; neither is claimed installed or integrated. Verify official source, license, fixed version, dependencies and compatibility before any isolated test. No unverified solver is invented. If no validated solver is available, use semantic anchors and Blender-native camera paths with manual placement clearly labeled.
 
-## 7. 技術架構與資料流
-素材ZIP→只讀驗證／雜湊→ARTWORK_MANIFEST→作品編排→SHOT_MANIFEST／TRANSITION_PLAN→Phase 5整體審查→Gate P→必要的最小白模→相機試走與QA→Gate A→空間基準→作品配置→正式材質燈光與相機→影格渲染→影片合成與交付驗收。
+## 8. Technical data flow
+15-image ZIP → read-only validation/hash → Artwork Manifest → visual curation into 3 rooms → Shot/Transition baseline → integrated architecture review → Gate P → minimal integrated whitebox → camera walkthrough and QA → Gate A → spatial baseline → artwork layout → final materials/lighting/camera → render and delivery QA.
 
-## 8. 白模原則
-如需空間白模，採CAMERA_DRIVEN_PARTIAL_GEOMETRY。僅入口、主展廳入鏡部分、實際展示牆段、畫作代理面及轉場必要幾何可列入。完整建築背面、未入鏡樓層、家具群眾、畫作內容重建與最終美術細節不納入初始白模。詳見planning/WHITEBOX_SCOPE.json。白模範圍仍是DRAFT。
+## 9. Acceptance plan
+- All 15 images are registered, readable and assigned to exactly one of the three rooms.
+- Each painting appears as a complete image at least once; selected details remain legible and preserve the artist's composition.
+- Camera route connects entrance, lobby and all three rooms without discontinuity or wall penetration.
+- Return-to-lobby transitions between room chapters are physically supported where the camera travels.
+- Whitebox includes only approved geometry tied to shots/transitions/QA.
+- Scripted and human visual checks are reported separately.
+- Final delivery verifies duration, aspect ratio, resolution, FPS, encoding, missing frames and playability after specs are confirmed.
 
-## 9. 驗收計畫
-素材15/15可讀且hash完整；所有作品在鏡頭表出現；完整作品可辨識、長寬比正確、特寫不超出來源解析度；轉場幾何依賴明確；白模只含核准範圍；相機路徑、遮擋、碰撞以程式檢查與人工觀看分別記錄；影片交付檢查解析度、FPS、時長、編碼、缺幀及可播放性。
+## 10. Risks and unknowns
+- Artwork rights and public display permissions are not confirmed.
+- Close-up enlargement may exceed raster resolution.
+- Room dimensions, display wall lengths, ceiling heights, door positions and connectors are unknown.
+- Runtime, aspect ratio, resolution, FPS, codec and audio/text direction are unknown.
+- Blender and external solver environment is unverified.
+- Original ZIP (approximately 43.1 MB) is not committed; only manifest metadata/hash is stored at this stage.
 
-## 10. 風險
-- 著作權／展示權尚未確認。
-- 高倍率細節可能超過原圖像素能力。
-- 直式與橫式畫作混排需避免版面不平衡。
-- 時長與輸出格式未知，尚不能鎖時間碼。
-- Blender與Solver環境未知。
-- 原始ZIP約43.1MB，尚未提交至Repository；目前先保存素材Manifest與雜湊。
+## 11. Owner review items
+- Confirm or revise the three proposed room themes and artwork assignments.
+- Review the lobby branching / return route and overall museum mood.
+- Confirm video duration and output format.
+- Confirm whether detail crops/enlargements, captions, narration and music are allowed/wanted.
+- Confirm usage/display rights for all 15 artworks.
 
-## 11. 待業主審查事項
-1. 鏡頭順序與分組是否符合期待。
-2. 美術館採全白極簡、深色沉浸，或建議的混合式（白色主展廳＋較深色海洋展廳）。
-3. 影片輸出規格：建議16:9、1080p或4K、24或30FPS，均為提案。
-4. 片長：建議先以90–150秒作討論起點，尚未定案。
-5. 是否需要作品標題卡、旁白或背景音樂。
-6. 是否允許畫作局部數位裁切／放大，以及是否具備展示與公開使用權。
+## 12. Roadmap
+Owner review → revise package → explicit Gate P approval for v0.2.0 → authorized read-only workstation/Blender/tool preflight → build one integrated minimal whitebox in disposable output → camera walkthrough → Gate A → freeze spatial baseline → artwork placement and final production → render and delivery QA.
 
-## 12. 實施路線
-業主審查→修訂基準→明確Gate P核准→授權後唯讀檢查電腦與Blender→必要時建立獨立白模→相機試走與QA→Gate A→凍結空間基準→正式作品配置及美術製作→分段渲染→交付驗收。
-
-## 13. Gate狀態
-Gate P = PENDING_OWNER_REVIEW。這份文件不是白模核准。未取得針對本版審查包的明確核准前，不得生成白模、.blend正式場景或相機動畫。
+## 13. Gate status
+Gate P = PENDING_OWNER_REVIEW. This document is not whitebox approval. Do not create whitebox geometry, .blend scene, or camera animation until the owner explicitly approves this exact package/version and its scope.
