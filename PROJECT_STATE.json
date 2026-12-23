@@ -12,7 +12,7 @@
   "shot_transition_baseline_id": "STB-v0.4",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "PENDING_READBACK",
+  "last_verified_commit": "3da78d5dd2136ce2487fe1e27fee38070d55ef9b",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -26,7 +26,9 @@
     "Physical room-entry and return transitions specified",
     "Artwork camera rules and movement QA criteria defined",
     "Owner selected cinematic occlusion hidden-cut style B",
-    "STB-v0.4 transition and reduced-geometry proposal prepared"
+    "STB-v0.4 transition and reduced-geometry proposal prepared",
+    "STB-v0.4 hidden-cut specification and reduced whitebox scope written and read back",
+    "All 15 artwork presentation beats and 14 transition definitions validated"
   ],
   "pending_items": [
     "Owner review of STB-v0.4 hidden-cut transition and reduced whitebox scope",
@@ -35,7 +37,7 @@
     "Only after Gate P, authorize whitebox and environment checks"
   ],
   "blockers": [],
-  "next_action": "Owner reviews STB-v0.4 cinematic hidden-cut method and reduced whitebox scope; Gate P remains pending.",
+  "next_action": "Owner reviews STB-v0.4, especially the hidden-cut points T02/T06/T10/T14 and reduced whitebox geometry; Gate P remains pending.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
