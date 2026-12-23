@@ -45,6 +45,24 @@
       "status": "PROPOSED",
       "input": "shot/transition baseline",
       "output": "hidden-cut timing and continuity conditions"
+    },
+    {
+      "module": "TRANSITION_LIBRARY",
+      "status": "PROPOSED",
+      "input": "picture-frame edge and column transitions + editorial artwork matches",
+      "output": "reusable transition definitions and QA rules"
+    },
+    {
+      "module": "ARTWORK_FRAME_SYSTEM",
+      "status": "PROPOSED",
+      "input": "15 artwork planes",
+      "output": "uniform low-polygon frame-side proxies"
+    },
+    {
+      "module": "LOBBY_COLUMN_SYSTEM",
+      "status": "PROPOSED",
+      "input": "lobby camera composition and hidden-cut dependencies",
+      "output": "two reusable lobby column proxies"
     }
   ],
   "museum_spatial_program": {
@@ -60,8 +78,9 @@
     ],
     "circulation": "Central lobby branches to each room; camera returns to lobby between room chapters.",
     "whitebox_status": "DRAFT",
-    "transition_style": "CINEMATIC_OCCLUSION_HIDDEN_CUTS",
-    "geometry_policy": "Camera-visible geometry plus local occluders only; omit unseen return corridors."
+    "transition_style": "MIXED_CINEMATIC_OCCLUSION_AND_EDITORIAL_MATCH_CUTS",
+    "geometry_policy": "Camera-visible geometry plus seven local occlusion points, fifteen slim artwork frame proxies and two lobby columns only; omit unseen return corridors and do not add columns to exhibition rooms.",
+    "baseline_id": "STB-v0.5"
   },
   "gate_p": "PENDING_OWNER_REVIEW"
 }

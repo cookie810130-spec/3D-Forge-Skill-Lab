@@ -210,15 +210,18 @@
     },
     {
       "geometry_id": "G_OCCLUDERS",
-      "semantic_name": "門框側面、牆角、柱面或前景牆等隱藏剪接遮擋幾何",
+      "semantic_name": "大廳主柱、門框側面、畫框側邊、展示牆轉角與必要前景牆的隱藏剪接遮擋幾何",
       "required_by": [
         "T02",
+        "T03",
         "T06",
+        "T07",
+        "T09",
         "T10",
         "T14"
       ],
       "detail_level": "SIMPLE_OCCLUSION_PROXY",
-      "geometry_reason": "在畫面完全遮擋時隱藏剪接，只保留剪接兩側可見表面。"
+      "geometry_reason": "只支援STB-v0.5所列七個100%實體遮擋剪接點；只建攝影機可見的遮擋面。"
     },
     {
       "geometry_id": "G_ARTWORK_PLANES",
@@ -239,6 +242,42 @@
       ],
       "detail_level": "IMAGE_PLANE_PROXY",
       "geometry_reason": "完整作品與細節鏡頭的畫面驗證。"
+    },
+    {
+      "geometry_id": "G_ARTWORK_FRAME_EDGES",
+      "semantic_name": "15幅作品統一極細展示側框及必要側邊回折遮擋面",
+      "required_by": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S13",
+        "S10",
+        "S11",
+        "S12",
+        "S14",
+        "T03",
+        "T07"
+      ],
+      "detail_level": "LOW_POLYGON_FRAME_PROXY",
+      "geometry_reason": "保持所有作品展示語言一致；T03/T07只利用指定作品側框側面作100%遮擋。邊框位於原始圖像外，不改寫或裁切作品。"
+    },
+    {
+      "geometry_id": "G_LOBBY_COLUMNS",
+      "semantic_name": "中央大廳兩根簡潔矩形柱體；一根主要遮擋柱、一根寬景平衡柱",
+      "required_by": [
+        "S02",
+        "S15",
+        "T02",
+        "T06",
+        "T10",
+        "T14"
+      ],
+      "detail_level": "LOW_POLYGON_OCCLUSION_PROXY",
+      "geometry_reason": "重複使用同一大廳主柱作空間識別及剪接後揭示；不在三間展室新增柱體。"
     }
   ],
   "explicit_exclusions": [
@@ -248,15 +287,22 @@
     "畫作內部物件的立體重建",
     "最終PBR材質、複雜燈光與昂貴特效",
     "遮擋剪接後不入鏡的長走廊及連通空間",
-    "不影響剪接前後畫面的門框背面及牆體內部"
+    "不影響剪接前後畫面的門框背面及牆體內部",
+    "三間展室內不新增裝飾性柱體，除非核准鏡頭或QA證明必要。",
+    "不製作高反光玻璃、厚重裝飾畫框或遮蓋原畫內容的框體。",
+    "不把畫框側邊擦鏡誤作穿越畫布或裁切原圖。",
+    "不為第二根大廳平衡柱建立不可見背面或額外結構。"
   ],
   "approval_note": "DRAFT only. Gate P approval is required before generation. One integrated scene; build only visible camera-side geometry and occluders. Hidden-cut connectors are not modeled unless a shot or QA explicitly requires them.",
-  "baseline_id": "STB-v0.4",
+  "baseline_id": "STB-v0.5",
   "camera_path_dependencies": [
     "入口到大廳的短可見路徑",
     "大廳內可見轉向／門洞揭示區",
     "各展間內展示牆前的短距離可見移動",
-    "門框／牆角遮擋點與剪接後揭示位置"
+    "門框／牆角遮擋點與剪接後揭示位置",
+    "畫框側邊擦鏡T03/T07的近距離鏡頭位置與避碰範圍",
+    "大廳主柱COL_LOBBY_01的100%遮擋距離與剪接後揭示方向",
+    "展牆轉角T09的短牆返回面與相機轉向空間"
   ],
   "transition_strategy": "CINEMATIC_OCCLUSION_HIDDEN_CUTS",
   "removed_geometry": [
@@ -265,5 +311,34 @@
     "Room C回大廳的完整隱藏走廊",
     "連接展間之間但不入鏡的長通道",
     "遮擋後不可見的牆體延伸、背面及後勤空間"
+  ],
+  "artwork_frame_system": {
+    "applies_to_all_artworks": true,
+    "style": "極細、低反光、無裝飾的現代展示側框",
+    "side_return_occlusion_targets": [
+      "ART_01",
+      "ART_04",
+      "ART_02",
+      "ART_15"
+    ],
+    "preserve_source_images": true,
+    "image_plane_rule": "完整保留原圖長寬比與可見內容；框體置於圖像外緣，不遮擋、不裁切。",
+    "dimensions": "UNKNOWN; derive after Gate P during approved whitebox calibration."
+  },
+  "lobby_column_system": {
+    "count": 2,
+    "primary_id": "COL_LOBBY_01",
+    "secondary_id": "COL_LOBBY_02",
+    "form": "簡潔方形／矩形低多邊形代理柱體",
+    "rooms": "CENTRAL_LOBBY_ONLY",
+    "dimensions_and_coordinates": "UNKNOWN; no numeric dimensions or coordinates before Gate P.",
+    "camera_rule": "COL_LOBBY_01需在近距離覆蓋100%畫面；COL_LOBBY_02只作寬景構圖平衡，不得遮擋展間門洞。"
+  },
+  "transition_qa": [
+    "T02/T03/T06/T07/T09/T10/T14逐一驗證實體遮擋覆蓋率100%。",
+    "畫框側面與柱面不得有透光縫隙或遮擋不足。",
+    "不得穿越畫作平面、畫框、柱體或展示牆。",
+    "所有柱體與畫框均需相機避碰及揭示視線檢查。",
+    "若白模測試無法100%遮擋，必須改為可見運鏡或編輯匹配，不可降低門檻。"
   ]
 }

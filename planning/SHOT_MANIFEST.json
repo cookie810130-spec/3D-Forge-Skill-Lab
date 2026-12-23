@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.4",
+  "baseline_id": "STB-v0.5",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
   "shots": [
@@ -19,7 +19,7 @@
       "camera_start_anchor": "入口外部接近點",
       "camera_end_anchor": "入口門檻內側",
       "spatial_movement": "沿入口中心軸直線推進，跨越門檻；穿越後緩慢升鏡揭示大廳",
-      "incoming_transition_method": "PHYSICAL_CONTINUOUS"
+      "incoming_transition_method": "PHYSICAL_CONTINUOUS_ENTRY"
     },
     {
       "shot_id": "S02",
@@ -37,7 +37,7 @@
       "camera_start_anchor": "大廳入口內側",
       "camera_end_anchor": "中央大廳視覺中心",
       "spatial_movement": "進入後減速停留，緩慢抬升並以水平搖鏡交代三個展間入口",
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "ENTRY_DOLLY_TILT_REVEAL"
     },
     {
       "shot_id": "S03",
@@ -69,7 +69,7 @@
           "camera_action": "小幅推近／局部平移，保持正視"
         }
       ],
-      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL"
+      "incoming_transition_method": "COLUMN_OCCLUSION_REVEAL (T02)"
     },
     {
       "shot_id": "S04",
@@ -101,7 +101,7 @@
           "camera_action": "正面推近與局部平移"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "PICTURE_FRAME_EDGE_OCCLUSION (T03)"
     },
     {
       "shot_id": "S05",
@@ -133,7 +133,7 @@
           "camera_action": "正面推近，不繞畫作旋轉"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "SUBJECT_MATCH_CUT (T04)"
     },
     {
       "shot_id": "S06",
@@ -165,8 +165,8 @@
           "camera_action": "輕微推近，再拉回全幅"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH",
-      "outgoing_transition_method": "APPROACH_DOORFRAME_OR_FOREGROUND_WALL → FULL_OCCLUSION → HIDDEN CUT → MATCHED REVEAL IN LOBBY / NEXT SPACE"
+      "incoming_transition_method": "VISIBLE_LATERAL_TRACK_REVEAL (T05)",
+      "outgoing_transition_method": "A_EXIT_DOORFRAME_100_PERCENT_OCCLUSION → HIDDEN CUT → RESUME BEHIND COL_LOBBY_01 → LOBBY CUE → ROOM B"
     },
     {
       "shot_id": "S07",
@@ -198,7 +198,7 @@
           "camera_action": "由全幅推近並作小幅平移"
         }
       ],
-      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL"
+      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL (T06)"
     },
     {
       "shot_id": "S08",
@@ -230,7 +230,7 @@
           "camera_action": "在原圖範圍內慢速移動視線"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "PICTURE_FRAME_EDGE_OCCLUSION (T07)"
     },
     {
       "shot_id": "S09",
@@ -273,7 +273,7 @@
           "camera_action": "局部推近後回到完整作品"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "COLOR_MATCH_CUT (T08)"
     },
     {
       "shot_id": "S13",
@@ -305,8 +305,8 @@
           "camera_action": "正面推近／局部平移"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH",
-      "outgoing_transition_method": "APPROACH_DOORFRAME_OR_FOREGROUND_WALL → FULL_OCCLUSION → HIDDEN CUT → MATCHED REVEAL IN LOBBY / NEXT SPACE"
+      "incoming_transition_method": "WALL_CORNER_OCCLUSION (T09)",
+      "outgoing_transition_method": "B_EXIT_WALL_EDGE_100_PERCENT_OCCLUSION → HIDDEN CUT → RESUME BEHIND COL_LOBBY_01 → LOBBY CUE → ROOM C"
     },
     {
       "shot_id": "S10",
@@ -338,7 +338,7 @@
           "camera_action": "正面推近與平移"
         }
       ],
-      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL"
+      "incoming_transition_method": "WALL_EDGE_TO_LOBBY_COLUMN_REVEAL (T10)"
     },
     {
       "shot_id": "S11",
@@ -370,7 +370,7 @@
           "camera_action": "正面推近，不環繞平面畫作"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "SHAPE_MATCH_CUT (T11)"
     },
     {
       "shot_id": "S12",
@@ -402,7 +402,7 @@
           "camera_action": "緩慢推近"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
+      "incoming_transition_method": "SHAPE_MATCH_CUT (T12)"
     },
     {
       "shot_id": "S14",
@@ -456,8 +456,8 @@
           "camera_action": "局部推近後拉回全幅"
         }
       ],
-      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH",
-      "outgoing_transition_method": "APPROACH_DOORFRAME_OR_FOREGROUND_WALL → FULL_OCCLUSION → HIDDEN CUT → MATCHED REVEAL IN LOBBY / NEXT SPACE"
+      "incoming_transition_method": "BRUSHSTROKE_MATCH_CUT (T13)",
+      "outgoing_transition_method": "C_EXIT_DOORFRAME_100_PERCENT_OCCLUSION → HIDDEN CUT → RESUME BEHIND COL_LOBBY_01 → FINAL LOBBY WIDE"
     },
     {
       "shot_id": "S15",
@@ -475,7 +475,7 @@
       "camera_start_anchor": "Room C出口門檻",
       "camera_end_anchor": "中央大廳視覺中心",
       "spatial_movement": "由Room C退回大廳；在大廳中心減速，拉遠並升鏡呈現三個展間入口",
-      "incoming_transition_method": "DOORFRAME_OCCLUSION_TO_LOBBY_WIDE"
+      "incoming_transition_method": "LOBBY_COLUMN_OCCLUSION_REVEAL (T14)"
     }
   ],
   "notes": [

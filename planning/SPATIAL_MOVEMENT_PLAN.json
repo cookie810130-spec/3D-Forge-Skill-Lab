@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.4",
+  "baseline_id": "STB-v0.5",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
   "layout_topology": "CENTRAL_LOBBY_HUB_WITH_CINEMATIC_OCCLUSION_CUTS",
@@ -38,10 +38,11 @@
       "to": "Room A",
       "continuity": "OCCLUSION_HIDDEN_CUT",
       "transition_id": "T02",
-      "method": "大廳內Pan至A門洞，短推近至門框完全遮擋；隱藏剪接至A展間內側同方向鏡頭，移開遮擋揭示作品牆。",
+      "method": "大廳建立三個展間方向後，貼近COL_LOBBY_01主柱寬面；柱體完全覆蓋畫面時剪接至Room A門內側匹配立面，移開遮擋揭示ART_01。",
       "required_geometry": [
         "大廳可見區域",
-        "A入口近側／內側門框遮擋面",
+        "COL_LOBBY_01主柱",
+        "Room A入口內側短牆／門框",
         "A展間第一段展示牆"
       ],
       "omit": [
@@ -54,11 +55,12 @@
       "to": "Room B via lobby visual cue",
       "continuity": "OCCLUSION_HIDDEN_CUT",
       "transition_id": "T06",
-      "method": "沿A展示牆完成作品後靠近出口，門框全遮擋時切至大廳靠B入口的匹配機位；移開遮擋短暫揭示大廳，再Pan至B入口並短推進。",
+      "method": "Room A最後作品完成後靠近出口門框；100%遮擋剪接至大廳B側COL_LOBBY_01後方，移開柱面短暫建立大廳方向，再Pan至Room B。",
       "required_geometry": [
         "A最後入鏡牆段",
-        "A出口門框遮擋面",
-        "大廳靠B入口的可見視角",
+        "A出口門框",
+        "COL_LOBBY_01",
+        "大廳B側可見區域",
         "B入口門框"
       ],
       "omit": [
@@ -72,11 +74,12 @@
       "to": "Room C via lobby visual cue",
       "continuity": "OCCLUSION_HIDDEN_CUT",
       "transition_id": "T10",
-      "method": "B展間最後作品後靠近出口牆角，完全遮擋時切至大廳靠C入口的匹配機位；滑開遮擋揭示大廳方向線索，再Pan至C入口。",
+      "method": "Room B最後作品後靠近出口牆端面；100%遮擋剪接至大廳C側COL_LOBBY_01後方，移開柱面揭示大廳線索，再Pan至Room C。",
       "required_geometry": [
         "B最後入鏡牆段",
-        "B出口遮擋面",
-        "大廳靠C入口的可見視角",
+        "B出口牆端面",
+        "COL_LOBBY_01",
+        "大廳C側可見區域",
         "C入口門框"
       ],
       "omit": [
@@ -89,9 +92,11 @@
       "to": "中央大廳結尾",
       "continuity": "OCCLUSION_HIDDEN_CUT",
       "transition_id": "T14",
-      "method": "ART_14回到全幅後移向C出口，門框完全遮擋時切至大廳結尾廣角機位；移開遮擋後Dolly-out＋Crane-up。",
+      "method": "ART_14回到全幅後移向C出口，門框完全遮擋時剪接至大廳COL_LOBBY_01後方；移開柱面後Dolly-out＋Crane-up展示結尾大廳。",
       "required_geometry": [
-        "C出口近側遮擋面",
+        "C出口近側門框／前景牆",
+        "COL_LOBBY_01",
+        "COL_LOBBY_02",
         "大廳結尾廣角可見地面／牆面",
         "三個展間入口"
       ],
@@ -105,9 +110,12 @@
     "沿展示牆平行移動，只建畫面中可見的牆段與牆前短距離通道。",
     "鏡頭對畫面盡量正視；不對平面畫作環繞或穿越畫布。",
     "展間內部若需跨越較遠距離，優先利用牆角或前景作品邊緣做隱藏剪接。",
-    "未出現在任一鏡頭或剪接兩側的長走廊不建。"
+    "未出現在任一鏡頭或剪接兩側的長走廊不建。",
+    "所有作品使用一致極細展示側框；只在T03/T07使用畫框側邊作全畫面遮擋，不能穿越作品正面。",
+    "Room B的T09只建實際入鏡的短展示牆轉角，不延伸成未入鏡走廊。",
+    "中央大廳兩根簡潔矩形柱體重複出現，主柱用於遮擋，次柱只平衡大廳寬景；展間內不任意加柱。"
   ],
-  "hidden_cut_policy": "Owner-selected B: cinematic occlusion hidden cuts. A cut is permitted only at full occlusion by a motivated doorframe, wall edge, column or foreground wall. Match screen direction, camera height, focal intent, motion speed, exposure and post-cut reveal. Model only the visible occluder surfaces on both sides; no full unseen corridor.",
+  "hidden_cut_policy": "Seven strict hidden cuts: T02/T03/T06/T07/T09/T10/T14. A cut is permitted only at 100% physical occlusion by the lobby column, picture-frame side-return, actual display-wall corner, doorframe or foreground wall. Match direction, camera height, focal intent, speed, exposure and post-cut reveal.",
   "dimensions": "UNKNOWN; no XYZ or room dimensions before Gate P and spatial derivation.",
   "occlusion_cut_protocol": {
     "principle": "剪接點前後都使用真實存在、在鏡頭中可見的遮擋物；遮擋達到全畫面覆蓋後才切換機位。",
@@ -126,23 +134,85 @@
       "剪接後的場景揭示能提供必要空間方向線索"
     ],
     "allowed_occluders": [
-      "門框側面",
-      "牆角",
-      "柱面",
-      "前景牆面",
-      "畫面中自然經過的展牆邊緣"
+      "門框側面／入口牆垛",
+      "畫框側邊回折面（T03/T07）",
+      "中央大廳主柱COL_LOBBY_01",
+      "Room B實際展示牆轉角（T09）",
+      "前景牆面"
     ],
     "not_allowed": [
       "未被遮擋便直接跳位置",
       "以黑畫面硬切掩蓋不合理位置跳躍而仍宣稱連續運鏡",
-      "為未拍到的空間建造完整幾何"
+      "為未拍到的空間建造完整幾何",
+      "使用畫作圖像本身作為遮擋物。",
+      "攝影機穿過畫布、畫框或柱體。",
+      "僅以快速搖鏡、暗部、失焦或光暈代替實體100%遮擋。"
     ],
     "cut_points": [
       "T02",
+      "T03",
       "T06",
+      "T07",
+      "T09",
       "T10",
       "T14"
     ]
   },
-  "camera_route_note": "Camera movement is a narrative route, not a mandate to physically model every meter. T02/T06/T10/T14 use full-frame occlusion cuts; only short visible approach/reveal geometry is required."
+  "camera_route_note": "Camera route is narrative, not a mandate to model every meter. Seven strict cuts use physical full-frame occlusion; other transitions are visible camera moves or editorial artwork matches. COL_LOBBY_01 is reused as the central spatial motif.",
+  "internal_transition_points": [
+    {
+      "id": "T03",
+      "type": "PICTURE_FRAME_EDGE_OCCLUSION",
+      "from": "ART_01",
+      "to": "ART_04"
+    },
+    {
+      "id": "T04",
+      "type": "SUBJECT_MATCH_CUT",
+      "from": "ART_04",
+      "to": "ART_08"
+    },
+    {
+      "id": "T05",
+      "type": "LATERAL_TRACK_REVEAL",
+      "from": "ART_08",
+      "to": "ART_05"
+    },
+    {
+      "id": "T07",
+      "type": "PICTURE_FRAME_EDGE_OCCLUSION",
+      "from": "ART_02",
+      "to": "ART_15"
+    },
+    {
+      "id": "T08",
+      "type": "COLOR_MATCH_CUT",
+      "from": "ART_15",
+      "to": "ART_07/ART_13"
+    },
+    {
+      "id": "T09",
+      "type": "WALL_CORNER_OCCLUSION",
+      "from": "ART_13",
+      "to": "ART_06"
+    },
+    {
+      "id": "T11",
+      "type": "SHAPE_MATCH_CUT",
+      "from": "ART_03",
+      "to": "ART_10"
+    },
+    {
+      "id": "T12",
+      "type": "SHAPE_MATCH_CUT",
+      "from": "ART_10",
+      "to": "ART_09"
+    },
+    {
+      "id": "T13",
+      "type": "BRUSHSTROKE_MATCH_CUT",
+      "from": "ART_09",
+      "to": "ART_11/ART_12/ART_14"
+    }
+  ]
 }
