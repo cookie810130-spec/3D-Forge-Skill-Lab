@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.1",
+  "baseline_id": "STB-v0.2",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
   "shots": [
@@ -14,7 +14,8 @@
       "framing_and_intent": "建立建築尺度與入口吸引力",
       "duration_seconds": "PENDING",
       "status": "PROPOSED",
-      "required_artworks": []
+      "required_artworks": [],
+      "gallery_zone": "ENTRY"
     },
     {
       "shot_id": "S02",
@@ -27,7 +28,8 @@
       "framing_and_intent": "由入口揭示展覽整體空間",
       "duration_seconds": "PENDING",
       "status": "PROPOSED",
-      "required_artworks": []
+      "required_artworks": [],
+      "gallery_zone": "CENTRAL_LOBBY"
     },
     {
       "shot_id": "S03",
@@ -42,7 +44,8 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_01"
-      ]
+      ],
+      "gallery_zone": "ROOM_A"
     },
     {
       "shot_id": "S04",
@@ -57,7 +60,8 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_04"
-      ]
+      ],
+      "gallery_zone": "ROOM_A"
     },
     {
       "shot_id": "S05",
@@ -72,7 +76,8 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_08"
-      ]
+      ],
+      "gallery_zone": "ROOM_A"
     },
     {
       "shot_id": "S06",
@@ -87,7 +92,8 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_05"
-      ]
+      ],
+      "gallery_zone": "ROOM_A"
     },
     {
       "shot_id": "S07",
@@ -102,7 +108,8 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_02"
-      ]
+      ],
+      "gallery_zone": "ROOM_B"
     },
     {
       "shot_id": "S08",
@@ -117,72 +124,30 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_15"
-      ]
+      ],
+      "gallery_zone": "ROOM_B"
     },
     {
       "shot_id": "S09",
       "order": 9,
       "section": "COASTAL",
-      "subject": "ART_07 山城花園",
+      "subject": "ART_07 山城花園、ART_13 熱帶海灣",
       "semantic_start": "ART_07",
       "semantic_target": "ART_07",
       "camera_movement": "斜向推近",
-      "framing_and_intent": "花朵→石階→遠景建築",
+      "framing_and_intent": "先完整呈現山城花園，再沿同一展間展示熱帶海灣，分別給予主體與細節觀看",
       "duration_seconds": "PENDING",
       "status": "PROPOSED",
       "required_artworks": [
-        "ART_07"
-      ]
-    },
-    {
-      "shot_id": "S10",
-      "order": 10,
-      "section": "OCEAN",
-      "subject": "ART_03 海底珊瑚魚群",
-      "semantic_start": "OCEAN_ZONE",
-      "semantic_target": "ART_03",
-      "camera_movement": "緩慢推近＋平移",
-      "framing_and_intent": "珊瑚前景、魚群中景、光束遠景",
-      "duration_seconds": "PENDING",
-      "status": "PROPOSED",
-      "required_artworks": [
-        "ART_03"
-      ]
-    },
-    {
-      "shot_id": "S11",
-      "order": 11,
-      "section": "OCEAN",
-      "subject": "ART_10 水母",
-      "semantic_start": "ART_10",
-      "semantic_target": "ART_10",
-      "camera_movement": "小幅環繞",
-      "framing_and_intent": "全畫→傘體紋理→觸手細節",
-      "duration_seconds": "PENDING",
-      "status": "PROPOSED",
-      "required_artworks": [
-        "ART_10"
-      ]
-    },
-    {
-      "shot_id": "S12",
-      "order": 12,
-      "section": "OCEAN",
-      "subject": "ART_09 鯨魚",
-      "semantic_start": "ART_09",
-      "semantic_target": "ART_09",
-      "camera_movement": "由低向高仰拍＋推近",
-      "framing_and_intent": "海面→鯨魚主體→水花",
-      "duration_seconds": "PENDING",
-      "status": "PROPOSED",
-      "required_artworks": [
-        "ART_09"
-      ]
+        "ART_07",
+        "ART_13"
+      ],
+      "gallery_zone": "ROOM_B"
     },
     {
       "shot_id": "S13",
-      "order": 13,
-      "section": "OCEAN",
+      "order": 10,
+      "section": "SCENIC_AND_COASTAL",
       "subject": "ART_06 日落海浪",
       "semantic_start": "ART_06",
       "semantic_target": "ART_06",
@@ -192,22 +157,74 @@
       "status": "PROPOSED",
       "required_artworks": [
         "ART_06"
-      ]
+      ],
+      "gallery_zone": "ROOM_B"
+    },
+    {
+      "shot_id": "S10",
+      "order": 11,
+      "section": "OCEAN_LIFE_AND_WAVES",
+      "subject": "ART_03 海底珊瑚魚群",
+      "semantic_start": "OCEAN_ZONE",
+      "semantic_target": "ART_03",
+      "camera_movement": "緩慢推近＋平移",
+      "framing_and_intent": "珊瑚前景、魚群中景、光束遠景",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_03"
+      ],
+      "gallery_zone": "ROOM_C"
+    },
+    {
+      "shot_id": "S11",
+      "order": 12,
+      "section": "OCEAN_LIFE_AND_WAVES",
+      "subject": "ART_10 水母",
+      "semantic_start": "ART_10",
+      "semantic_target": "ART_10",
+      "camera_movement": "小幅環繞",
+      "framing_and_intent": "全畫→傘體紋理→觸手細節",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_10"
+      ],
+      "gallery_zone": "ROOM_C"
+    },
+    {
+      "shot_id": "S12",
+      "order": 13,
+      "section": "OCEAN_LIFE_AND_WAVES",
+      "subject": "ART_09 鯨魚",
+      "semantic_start": "ART_09",
+      "semantic_target": "ART_09",
+      "camera_movement": "由低向高仰拍＋推近",
+      "framing_and_intent": "海面→鯨魚主體→水花",
+      "duration_seconds": "PENDING",
+      "status": "PROPOSED",
+      "required_artworks": [
+        "ART_09"
+      ],
+      "gallery_zone": "ROOM_C"
     },
     {
       "shot_id": "S14",
       "order": 14,
-      "section": "OCEAN",
-      "subject": "ART_11、12、13、14 海浪組畫",
+      "section": "OCEAN_LIFE_AND_WAVES",
+      "subject": "ART_11 風暴海浪、ART_12 岩岸夕陽、ART_14 海浪礁石",
       "semantic_start": "ART_11",
       "semantic_target": "ART_14",
       "camera_movement": "沿牆連續平移＋個別停留",
-      "framing_and_intent": "四幅畫依序全幅呈現，再穿插浪花細節",
+      "framing_and_intent": "沿同一展間的展示牆移動，三幅作品逐幅完整停留，再選取浪花與岩岸細節",
       "duration_seconds": "PENDING",
       "status": "PROPOSED",
       "required_artworks": [
-        "ART_11"
-      ]
+        "ART_11",
+        "ART_12",
+        "ART_14"
+      ],
+      "gallery_zone": "ROOM_C"
     },
     {
       "shot_id": "S15",
@@ -220,13 +237,58 @@
       "framing_and_intent": "由海浪組畫回到美術館總景",
       "duration_seconds": "PENDING",
       "status": "PROPOSED",
-      "required_artworks": []
+      "required_artworks": [],
+      "gallery_zone": "CENTRAL_LOBBY"
     }
   ],
   "notes": [
     "鏡頭內容依素材縮圖辨識，並非正式作品標題。",
     "所有時長待定，不得推算為已鎖定片長。",
     "藝術品需保留原始長寬比；細節鏡頭先使用來源圖像裁切，不將畫中物件立體化。",
-    "ART_11–14可連續運鏡，但每幅作品都必須有可辨識的完整呈現。"
-  ]
+    "ART_11–14可連續運鏡，但每幅作品都必須有可辨識的完整呈現。",
+    "依業主要求固定為三間展室；入口及中央大廳另列為公共空間，不計入展室數量。",
+    "鏡頭以中央大廳作為分流節點：入口→大廳→A→大廳→B→大廳→C→大廳收尾；同一個整合場景，不建立多個分離的美術館檔案。"
+  ],
+  "museum_route": [
+    "ENTRY",
+    "CENTRAL_LOBBY",
+    "ROOM_A",
+    "CENTRAL_LOBBY",
+    "ROOM_B",
+    "CENTRAL_LOBBY",
+    "ROOM_C",
+    "CENTRAL_LOBBY"
+  ],
+  "room_assignment": {
+    "ROOM_A": {
+      "name": "人物與生命",
+      "artworks": [
+        "ART_01",
+        "ART_04",
+        "ART_05",
+        "ART_08"
+      ]
+    },
+    "ROOM_B": {
+      "name": "風景與海岸",
+      "artworks": [
+        "ART_02",
+        "ART_06",
+        "ART_07",
+        "ART_13",
+        "ART_15"
+      ]
+    },
+    "ROOM_C": {
+      "name": "海洋生態與浪潮",
+      "artworks": [
+        "ART_03",
+        "ART_09",
+        "ART_10",
+        "ART_11",
+        "ART_12",
+        "ART_14"
+      ]
+    }
+  }
 }
