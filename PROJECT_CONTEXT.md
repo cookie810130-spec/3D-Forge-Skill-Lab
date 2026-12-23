@@ -6,27 +6,36 @@
 - Phase/stage: ARCHITECTURE_REVIEW / PHASE_5_OWNER_REVIEW_PACKAGE
 - Working mode: PLAN
 - Gate P: PENDING_OWNER_REVIEW
-- Camera/transition baseline: STB-v0.1 / REVIEW_READY (proposed only)
-- Active branch: main
+- Camera/transition baseline: STB-v0.2 / REVIEW_READY (proposed only)
+- Active branch: feature/three-gallery-architecture-v0.2
 
 ## Goal
-A cinematic modern art museum video presenting all 15 customer-supplied oil paintings, with camera work that reveals each work's main subject and selected painted details.
+Create a cinematic modern museum video for all 15 supplied oil paintings, using camera movement to reveal each painting's main subject and selected details.
 
 ## Confirmed
-- 15 source files supplied; 5 JPEG 1728×2304 portrait and 10 PNG 1536×1024 landscape.
-- All 15 were readable and SHA-256 hashed; see assets/ARTWORK_MANIFEST.json.
+- 15 supplied images were readable and SHA-256 hashed; details are in assets/ARTWORK_MANIFEST.json.
+- User explicitly requested the museum layout to contain exactly three exhibition rooms.
 - User requires strict adherence to Skill v0.4.0.
-- Repository was empty at start; initial project foundation is being added.
 
-## Proposed
-- Contemporary minimalist museum; bright arrival/main gallery, warmer portrait zone, cooler/darker ocean zone.
-- 15-shot concept and 14 transitions are recorded in planning manifests.
-- Film-style slow dolly, lateral tracking, selective push-ins and detail inserts.
+## Proposed museum structure
+One integrated spatial scene: museum entrance → central lobby → three themed exhibition rooms → return to lobby for closing. The three rooms branch from the lobby; the camera returns through the lobby between room chapters rather than treating all rooms as one long corridor.
+- Room A — 人物與生命: ART_01, ART_04, ART_05, ART_08 (4 works).
+- Room B — 風景與海岸: ART_02, ART_06, ART_07, ART_13, ART_15 (5 works).
+- Room C — 海洋生態與浪潮: ART_03, ART_09, ART_10, ART_11, ART_12, ART_14 (6 works).
 
-## Unknown
-- Runtime, aspect ratio, resolution, FPS, delivery format, narration/music/text.
-- Official artwork titles/artists, rights, final display order and crop permission.
-- Exact artwork/display dimensions, gallery dimensions, Blender and solver availability.
+See planning/EXHIBITION_ROOM_MANIFEST.json. Classification is a visual curation proposal, not official artwork metadata.
+
+## Camera baseline
+STB-v0.2 has 15 camera shots and 14 transitions, updated to route through Entrance, Lobby, Room A, Lobby, Room B, Lobby, Room C, Lobby. See SHOT_MANIFEST and TRANSITION_PLAN. Times and dimensions remain PENDING/UNKNOWN.
+
+## Whitebox scope proposal
+One integrated whitebox scene, not separate scenes per room. Logical spatial components: entrance, lobby, Room A, Room B, Room C, necessary circulation connectors and 15 artwork image planes. Exact sizes and coordinates remain UNKNOWN. See WHITEBOX_SCOPE.json.
+
+## Unknown / pending
+Runtime, aspect ratio, resolution, FPS, codec, narration/music/title cards, artwork titles/artists, usage rights, permission to crop/enlarge, final architectural dimensions, Blender and solver availability.
 
 ## Stop conditions
-No whitebox, .blend, camera animation or external tool execution before explicit relevant authorization. Original art source files are not modified. See AI_READ_INSTRUCTIONS.md for recovery.
+Gate P remains PENDING_OWNER_REVIEW. No whitebox, .blend scene, camera animation or external tool execution until explicit relevant authorization. Do not push to main; this revised package is on a feature branch pending review.
+
+## Recovery
+Read AI_READ_INSTRUCTIONS.md, README.md, this file, PROJECT_STATE.json, DECISION_LOG.md, then the room/shot/transition/whitebox manifests and architecture review pack. Resume at architecture review; do not restart Phase 0.
