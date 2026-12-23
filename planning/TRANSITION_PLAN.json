@@ -1,8 +1,8 @@
 {
-  "baseline_id": "STB-v0.3",
+  "baseline_id": "STB-v0.4",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
-  "spatial_rule": "One physical museum scene. The camera physically enters and exits each exhibition room via the central lobby; no unexplained teleport cuts between rooms.",
+  "spatial_rule": "Cinematic occlusion hidden cuts are permitted and preferred for transitions that would otherwise require unshown connectors. Every cut must be motivated by a real doorframe, wall edge, column or foreground occluder; the edit is hidden only at full-frame occlusion, then resumes with matched direction, speed, framing and exposure. No unnecessary travel corridor geometry.",
   "transitions": [
     {
       "transition_id": "T01",
@@ -23,8 +23,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T02",
@@ -45,7 +49,21 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "OCCLUSION_HIDDEN_CUT",
+      "modeling_rule": "Build only the occluder and visible geometry on each side of the cut; omit unshown connector space.",
+      "occlusion_source": "Room A doorframe / near-side wall edge",
+      "pre_cut": "從大廳中心Pan向A門洞，短距離Dolly-in；門框或前景牆完全遮滿畫面。",
+      "cut_point": "畫面全黑／全被門框或牆面遮擋的瞬間。",
+      "post_cut": "在Room A門內側以相同遮擋狀態接續同方向移動，門框退出畫面後揭示第一面作品牆。",
+      "modeling": "只建大廳可見門洞、門框遮擋面、Room A內側入口牆片；不建完整連接走廊。",
+      "matching": [
+        "遮擋色彩／亮度接近",
+        "屏幕移動方向一致",
+        "剪接前後鏡頭高度與焦段意圖一致"
       ]
     },
     {
@@ -54,7 +72,7 @@
       "to_shot": "S04",
       "type": "Room A同牆橫移",
       "geometry_required": true,
-      "movement_sequence": "與展示牆平行Lateral-track，由ART_01移向ART_04；作品前各自減速停留。",
+      "movement_sequence": "與展示牆平行Lateral-track，由ART_01移向ART_04；作品前各自減速停留。 只沿畫作展示牆前可見的短距離移動。",
       "visual_continuity": "全畫建立後才推近；移動時維持牆面連續。",
       "required_geometry": [
         "Room A展示牆",
@@ -66,8 +84,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T04",
@@ -75,7 +97,7 @@
       "to_shot": "S05",
       "type": "人物至動物主體匹配",
       "geometry_required": false,
-      "movement_sequence": "可採短切或Match-cut；若採連續鏡頭，使用Room A內小幅Pan／短距離滑行。",
+      "movement_sequence": "以畫作主體／色彩匹配構圖剪接；不要求攝影機實際走完整展牆距離。",
       "visual_continuity": "不可為了剪接新增牆或隔間。",
       "required_geometry": [],
       "status": "PROPOSED",
@@ -84,8 +106,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "EDITORIAL_MATCH_CUT",
+      "modeling_rule": "不為純剪輯新增空間幾何。"
     },
     {
       "transition_id": "T05",
@@ -105,8 +131,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T06",
@@ -128,7 +158,22 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "OCCLUSION_HIDDEN_CUT",
+      "modeling_rule": "Build only the occluder and visible geometry on each side of the cut; omit unshown connector space.",
+      "occlusion_source": "Room A exit doorframe or foreground wall return",
+      "pre_cut": "Room A最後作品全幅→鏡頭沿展示牆方向移向出口→門框／近景牆面逐漸覆蓋畫面。",
+      "cut_point": "遮擋達100%時藏剪。",
+      "post_cut": "切至中央大廳靠近Room B入口的匹配遮擋面，沿相同方向移開遮擋，短暫揭示大廳與Room B門洞，再短推進Room B。",
+      "modeling": "只需Room A出口內側、中央大廳可見區域／Room B入口附近的遮擋面與門框；省略A到B的完整走廊與不可見回程路段。",
+      "matching": [
+        "遮擋畫面完全覆蓋",
+        "平移方向與速度匹配",
+        "剪接後大廳辨識元素清楚",
+        "不讓觀眾誤以為瞬移到室外"
       ]
     },
     {
@@ -137,7 +182,7 @@
       "to_shot": "S08",
       "type": "Room B同牆橫移",
       "geometry_required": true,
-      "movement_sequence": "沿Room B展示牆平行Lateral-track，由ART_02移向ART_15。",
+      "movement_sequence": "沿Room B展示牆平行Lateral-track，由ART_02移向ART_15。 只沿畫作展示牆前可見的短距離移動。",
       "visual_continuity": "每件作品完整停留；鏡頭不斜切穿牆。",
       "required_geometry": [
         "Room B展示牆",
@@ -149,8 +194,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T08",
@@ -158,7 +207,7 @@
       "to_shot": "S09",
       "type": "Room B沿牆移動",
       "geometry_required": true,
-      "movement_sequence": "沿牆從ART_15移向ART_07，再接續至ART_13；作品邊緣可用短暫構圖匹配。",
+      "movement_sequence": "以畫作主體／色彩匹配構圖剪接；不要求攝影機實際走完整展牆距離。",
       "visual_continuity": "ART_07與ART_13各有獨立全幅停留與細節段落。",
       "required_geometry": [
         "Room B必要展示牆段",
@@ -170,8 +219,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "EDITORIAL_MATCH_CUT",
+      "modeling_rule": "不為純剪輯新增空間幾何。"
     },
     {
       "transition_id": "T09",
@@ -179,7 +232,7 @@
       "to_shot": "S13",
       "type": "Room B展示牆延續",
       "geometry_required": true,
-      "movement_sequence": "繼續沿Room B牆面平行滑行至ART_06，先全幅停留再推近。",
+      "movement_sequence": "繼續沿Room B牆面平行滑行至ART_06，先全幅停留再推近。 只沿畫作展示牆前可見的短距離移動。",
       "visual_continuity": "如需轉過牆角，須在平面規劃標記牆角與轉彎空間；尺寸未知。",
       "required_geometry": [
         "Room B後續展示牆段",
@@ -191,8 +244,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T10",
@@ -214,7 +271,21 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "OCCLUSION_HIDDEN_CUT",
+      "modeling_rule": "Build only the occluder and visible geometry on each side of the cut; omit unshown connector space.",
+      "occlusion_source": "Room B exit doorway / foreground wall edge",
+      "pre_cut": "Room B最後畫作回到全幅，沿牆滑向出口；利用門框或牆角覆蓋鏡頭。",
+      "cut_point": "全畫面被門框／牆面遮擋。",
+      "post_cut": "在大廳靠近Room C入口的對應遮擋面接續，滑開遮擋露出大廳，再Pan至C入口並短距離進入。",
+      "modeling": "只建Room B出口可見門框、大廳一側可見牆面及Room C門框；不建完整B至C走廊。",
+      "matching": [
+        "方向與速度連續",
+        "曝光／色溫相近",
+        "剪接後清楚讀出是同一中央大廳"
       ]
     },
     {
@@ -223,7 +294,7 @@
       "to_shot": "S11",
       "type": "Room C同室轉移",
       "geometry_required": true,
-      "movement_sequence": "沿Room C展示牆平行滑行，由ART_03到ART_10；正面停留並推近水母細節。",
+      "movement_sequence": "沿Room C展示牆平行滑行，由ART_03到ART_10；正面停留並推近水母細節。 只沿畫作展示牆前可見的短距離移動。",
       "visual_continuity": "不可對平面畫作環繞；保持觀看面完整。",
       "required_geometry": [
         "Room C展示牆",
@@ -235,8 +306,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T12",
@@ -244,7 +319,7 @@
       "to_shot": "S12",
       "type": "Room C同室轉移",
       "geometry_required": true,
-      "movement_sequence": "沿牆滑行至ART_09；可用海洋形態匹配輔助，但空間位置保持連續。",
+      "movement_sequence": "沿牆滑行至ART_09；可用海洋形態匹配輔助，但空間位置保持連續。 只沿畫作展示牆前可見的短距離移動。",
       "visual_continuity": "先全幅建立，再推近鯨魚主體；不可穿過畫布。",
       "required_geometry": [
         "Room C必要展示牆段",
@@ -256,8 +331,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T13",
@@ -265,7 +344,7 @@
       "to_shot": "S14",
       "type": "Room C海浪系列連續追蹤",
       "geometry_required": true,
-      "movement_sequence": "沿展示路徑前進，依序停在ART_11、ART_12、ART_14；每幅全幅→細節→全幅。",
+      "movement_sequence": "沿展示路徑前進，依序停在ART_11、ART_12、ART_14；每幅全幅→細節→全幅。 只沿畫作展示牆前可見的短距離移動。",
       "visual_continuity": "三幅不得只以遠景掠過；可在畫作邊緣藏剪。",
       "required_geometry": [
         "Room C連續展示牆",
@@ -278,8 +357,12 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
-      ]
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "CAMERA_VISIBLE_LOCAL_MOVE",
+      "modeling_rule": "Only build geometry visible to the camera or necessary for the local movement; no unneeded corridor."
     },
     {
       "transition_id": "T14",
@@ -300,8 +383,23 @@
         "路徑連續、不穿牆",
         "轉場前後相機朝向與速度合理",
         "門洞及房間入口在需要時可見",
-        "作品主體不被門框或牆面遮擋"
+        "作品主體不被門框或牆面遮擋",
+        "不建造遮擋後不可見的走廊或房間",
+        "隱藏剪接需在完整遮擋時發生，剪接前後運動方向匹配"
+      ],
+      "transition_style": "OCCLUSION_HIDDEN_CUT",
+      "modeling_rule": "Build only the occluder and visible geometry on each side of the cut; omit unshown connector space.",
+      "occlusion_source": "Room C exit doorframe / foreground wall",
+      "pre_cut": "ART_14特寫回全幅，鏡頭轉向C出口，讓門框或前景牆完整遮擋。",
+      "cut_point": "完全遮擋時切換。",
+      "post_cut": "接到中央大廳預設廣角機位，從相同遮擋邊緣拉開，Dolly-out＋Crane-up展示大廳及三個展間入口。",
+      "modeling": "只需C出口近側遮擋幾何與結尾大廳可見區域；不需建完整回程走廊。",
+      "matching": [
+        "遮擋狀態吻合",
+        "切後鏡頭運動平順",
+        "結尾廣角確實呈現三個展間入口"
       ]
     }
-  ]
+  ],
+  "selected_transition_style": "B_CINEMATIC_OCCLUSION_HIDDEN_CUTS"
 }
