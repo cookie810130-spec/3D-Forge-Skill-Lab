@@ -1,0 +1,75 @@
+{
+  "baseline_id": "STB-v0.2",
+  "status": "PROPOSED",
+  "scene_count": 1,
+  "public_spaces": [
+    {
+      "space_id": "SP_ENTRY",
+      "name": "美術館入口"
+    },
+    {
+      "space_id": "SP_LOBBY",
+      "name": "中央大廳"
+    }
+  ],
+  "exhibition_rooms": [
+    {
+      "room_id": "ROOM_A",
+      "name": "人物與生命",
+      "theme": "人物肖像及動物生命",
+      "artwork_ids": [
+        "ART_01",
+        "ART_04",
+        "ART_05",
+        "ART_08"
+      ],
+      "count": 4,
+      "design_intent": "較溫暖、中性、安靜的觀看環境；人物與動物作品各自保留完整觀看距離。"
+    },
+    {
+      "room_id": "ROOM_B",
+      "name": "風景與海岸",
+      "theme": "山城、花園、燈塔、湖畔與熱帶海灣",
+      "artwork_ids": [
+        "ART_02",
+        "ART_06",
+        "ART_07",
+        "ART_13",
+        "ART_15"
+      ],
+      "count": 5,
+      "design_intent": "較開闊的展示節奏，利用橫幅畫作與視覺層次展現地景。"
+    },
+    {
+      "room_id": "ROOM_C",
+      "name": "海洋生態與浪潮",
+      "theme": "珊瑚魚群、水母、鯨魚及海浪礁石",
+      "artwork_ids": [
+        "ART_03",
+        "ART_09",
+        "ART_10",
+        "ART_11",
+        "ART_12",
+        "ART_14"
+      ],
+      "count": 6,
+      "design_intent": "可採較沉靜的深色或低彩度氛圍，但照明仍須確保油畫色彩與細節忠實。"
+    }
+  ],
+  "visitor_camera_route": [
+    "SP_ENTRY",
+    "SP_LOBBY",
+    "ROOM_A",
+    "SP_LOBBY",
+    "ROOM_B",
+    "SP_LOBBY",
+    "ROOM_C",
+    "SP_LOBBY"
+  ],
+  "notes": [
+    "三間展室為業主指定的設計限制。",
+    "三間展室均從中央大廳分流；相機在各章節間返回大廳，不把三間展室硬串成狹長走廊。",
+    "各房尺寸、門洞、牆距及展示高度皆UNKNOWN，須在核准鏡頭基準後推導。",
+    "展品分類是依縮圖內容作出的策展提案，並非正式作品分類標籤。"
+  ]
+}
