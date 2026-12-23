@@ -9,10 +9,10 @@
     "gate_p": "PENDING_OWNER_REVIEW",
     "gate_a": "NOT_STARTED"
   },
-  "shot_transition_baseline_id": "STB-v0.4",
+  "shot_transition_baseline_id": "STB-v0.5",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "3da78d5dd2136ce2487fe1e27fee38070d55ef9b",
+  "last_verified_commit": "b6db0a00fbeca8225194884623c73695548490a5",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -28,16 +28,20 @@
     "Owner selected cinematic occlusion hidden-cut style B",
     "STB-v0.4 transition and reduced-geometry proposal prepared",
     "STB-v0.4 hidden-cut specification and reduced whitebox scope written and read back",
-    "All 15 artwork presentation beats and 14 transition definitions validated"
+    "All 15 artwork presentation beats and 14 transition definitions validated",
+    "Owner-requested picture-frame edge and column transitions integrated into STB-v0.5 proposal",
+    "14 transitions reclassified into seven strict physical occlusion cuts, five editorial matches and two visible camera moves",
+    "Nine whitebox geometry groups specified, including artwork frame edges and lobby columns"
   ],
   "pending_items": [
-    "Owner review of STB-v0.4 hidden-cut transition and reduced whitebox scope",
-    "Confirm room grouping and camera transition details",
-    "Confirm delivery specifications and artwork crop rights",
+    "Owner review of STB-v0.5 14-transition rhythm and seven strict 100% occlusion points",
+    "Owner review of ultra-thin frame-side system and T03/T07 usage",
+    "Owner review of two central-lobby columns and repeated COL_LOBBY_01 motif",
+    "Confirm output specifications and artwork rights / crop permission",
     "Only after Gate P, authorize whitebox and environment checks"
   ],
   "blockers": [],
-  "next_action": "Owner reviews STB-v0.4, especially the hidden-cut points T02/T06/T10/T14 and reduced whitebox geometry; Gate P remains pending.",
+  "next_action": "Owner reviews STB-v0.5 architecture package: picture-frame side edges, two lobby columns, T02/T03/T06/T07/T09/T10/T14 full-occlusion cuts, and reduced geometry scope. Gate P remains pending.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
@@ -59,6 +63,17 @@
     "planning/SPATIAL_MOVEMENT_PLAN.json",
     "planning/CAMERA_CONCEPT.json",
     "planning/CAMERA_REQUIREMENTS.json",
-    "planning/OCCLUSION_TRANSITION_SPEC.json"
-  ]
+    "planning/OCCLUSION_TRANSITION_SPEC.json",
+    "planning/TRANSITION_LIBRARY.json"
+  ],
+  "revision_notes": {
+    "baseline_revision": "STB-v0.4 → STB-v0.5",
+    "owner_requested_additions": [
+      "PICTURE_FRAME_EDGE_TRANSITIONS",
+      "COLUMN_TRANSITIONS"
+    ],
+    "no_whitebox_created": true,
+    "gate_p": "PENDING_OWNER_REVIEW",
+    "verified_parent_commit": "b6db0a00fbeca8225194884623c73695548490a5"
+  }
 }

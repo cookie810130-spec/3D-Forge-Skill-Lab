@@ -11,8 +11,11 @@
 4. `DECISION_LOG.md`
 5. `planning/EXHIBITION_ROOM_MANIFEST.json`
 6. `planning/SPATIAL_MOVEMENT_PLAN.json`
-7. `planning/OCCLUSION_TRANSITION_SPEC.json`
-8. `planning/CAMERA_CONCEPT.json`
-9. `planning/SHOT_MANIFEST.json`、`TRANSITION_PLAN.json`、`WHITEBOX_SCOPE.json`
+7. `planning/TRANSITION_LIBRARY.json`
+8. `planning/OCCLUSION_TRANSITION_SPEC.json`
+9. `planning/CAMERA_CONCEPT.json`
+10. `planning/SHOT_MANIFEST.json`、`TRANSITION_PLAN.json`、`WHITEBOX_SCOPE.json`
 
-目前設計基準：`STB-v0.4`。空間結構為入口、中央大廳、三間主題展室及局部可見動線；採電影式隱藏轉場，避免建造不入鏡的長走廊。整合為一個白模場景。Gate P 尚未核准；禁止生成白模、正式場景或相機動畫。
+目前設計基準：`STB-v0.5`。一個整合場景、入口、中央大廳及三間主題展室。加入15幅作品共用的極細展示側框與中央大廳兩根柱體；14段轉場混合可見運鏡、實體遮擋與藝術內容匹配。七個實體隱藏剪接點必須達到100%畫面遮擋。
+
+Gate P 尚未核准；禁止生成白模、正式場景或相機動畫。所有新幾何仍是提案，待業主審查。
