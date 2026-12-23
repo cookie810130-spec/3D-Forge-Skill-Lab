@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.3",
+  "baseline_id": "STB-v0.4",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
   "story_route": [
@@ -15,18 +15,28 @@
   "camera_language": {
     "entry": "慢速Dolly-in；跨入口門檻後輕微Crane-up。",
     "lobby": "穩定廣角建立；緩慢Pan展示三個展間入口；大廳中心作轉向節點。",
-    "room_entry": "朝向指定展間門洞，Dolly-through穿越門檻；門框可作自然擦鏡。",
+    "room_entry": "在大廳內轉向房間入口，推近門框；門框全遮擋時切至展間內側相同運動方向，移開遮擋揭示展示牆。",
     "artwork_full": "接近正面、保持原圖比例，先完整呈現作品。",
     "artwork_detail": "正面緩慢Push-in；必要時在原圖範圍內Pan/Tilt；特寫後回到全幅。",
     "within_room": "與展示牆平行Lateral-track；必要時小幅轉向，不穿越牆面。",
-    "room_exit": "由作品拉回全幅，轉向出口，沿可見通道退出至大廳。",
-    "closing": "回到大廳中心，Dolly-out與Crane-up揭示大廳和三展間入口。"
+    "room_exit": "沿展示牆拍完後靠近出口門框／牆角，讓前景完全遮擋；切至大廳下一個構圖位置，從遮擋邊緣接續移動。",
+    "closing": "Room C出口門框遮擋後，隱藏剪接至大廳結尾廣角，Dolly-out＋Crane-up展示三個展間入口。",
+    "between_rooms": "不建完整回程走廊。以門框／牆角遮擋剪接到中央大廳可見區域或下一個展間入口附近，保留短暫大廳揭示作為方向線索。"
   },
   "forbidden": [
-    "不可無交代地從一間展室瞬間跳到另一間",
+    "不可無遮擋地突然跳到另一個空間",
     "不可穿牆或穿越畫布",
+    "不可為隱藏剪接建造未入鏡長走廊",
     "不可繞著平面畫作環拍造成透視扭曲",
     "不可用過度數位放大取代真實細節"
   ],
-  "timing": "ALL_SHOT_DURATIONS_PENDING"
+  "timing": "ALL_SHOT_DURATIONS_PENDING",
+  "transition_style": "B_CINEMATIC_OCCLUSION_HIDDEN_CUTS",
+  "occlusion_cut_matching": [
+    "遮擋需達全畫面覆蓋",
+    "剪接前後屏幕移動方向一致",
+    "鏡頭高度與焦段意圖相容",
+    "運動速度、曝光與色溫相容",
+    "切後揭示大廳或下一展間的空間方向"
+  ]
 }
