@@ -1,0 +1,105 @@
+{
+  "status": "DRAFT",
+  "strategy": "CAMERA_DRIVEN_PARTIAL_GEOMETRY",
+  "include": [
+    {
+      "geometry_id": "G_ENTRY",
+      "semantic_name": "入口門廊與可見立面",
+      "classes": [
+        "G1_CAMERA_VISIBLE",
+        "G2_CAMERA_PATH_AND_CONTINUITY",
+        "G4_TRANSITION_DEPENDENCY"
+      ],
+      "shots": [
+        "S01",
+        "S02"
+      ],
+      "transitions": [
+        "T01"
+      ],
+      "dimension_status": "UNKNOWN",
+      "detail": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_MAIN",
+      "semantic_name": "主展廳入鏡牆面、地面、局部天花",
+      "classes": [
+        "G1_CAMERA_VISIBLE",
+        "G2_CAMERA_PATH_AND_CONTINUITY"
+      ],
+      "shots": [
+        "S02",
+        "S15"
+      ],
+      "transitions": [
+        "T14"
+      ],
+      "dimension_status": "UNKNOWN",
+      "detail": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_EXHIBITION_WALLS",
+      "semantic_name": "鏡頭實際經過或作品所在的展牆區段",
+      "classes": [
+        "G1_CAMERA_VISIBLE",
+        "G2_CAMERA_PATH_AND_CONTINUITY",
+        "G4_TRANSITION_DEPENDENCY"
+      ],
+      "shots": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "transitions": [
+        "T03",
+        "T04",
+        "T07",
+        "T09",
+        "T13"
+      ],
+      "dimension_status": "UNKNOWN",
+      "detail": "LOW_POLYGON_PROXY"
+    },
+    {
+      "geometry_id": "G_ARTWORK_PLANES",
+      "semantic_name": "ART_01至ART_15原始比例圖像代理面",
+      "classes": [
+        "G1_CAMERA_VISIBLE"
+      ],
+      "shots": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "transitions": [],
+      "dimension_status": "IMAGE_RATIO_KNOWN_PHYSICAL_SIZE_UNKNOWN",
+      "detail": "IMAGE_PLANE_PROXY"
+    }
+  ],
+  "explicit_exclusions": [
+    "鏡頭不會看到的建築背面、樓層及後勤空間",
+    "不影響鏡頭的施工細節及展牆背面",
+    "未被分鏡引用的家具、群眾與裝飾",
+    "畫作內部物件的3D重建",
+    "最終PBR材質、複雜燈光與昂貴特效"
+  ],
+  "approval_note": "Gate P 核准前不得生成任何白模；未知尺寸不得填造。"
+}
