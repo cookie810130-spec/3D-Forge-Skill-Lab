@@ -12,7 +12,7 @@
   "shot_transition_baseline_id": "STB-v0.5",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "b6db0a00fbeca8225194884623c73695548490a5",
+  "last_verified_commit": "01c4589da5affd756b861c3b6e16bce3d2022350",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -74,6 +74,7 @@
     ],
     "no_whitebox_created": true,
     "gate_p": "PENDING_OWNER_REVIEW",
-    "verified_parent_commit": "b6db0a00fbeca8225194884623c73695548490a5"
+    "verified_parent_commit": "b6db0a00fbeca8225194884623c73695548490a5",
+    "verified_branch_head_before_state_refresh": "01c4589da5affd756b861c3b6e16bce3d2022350"
   }
 }
