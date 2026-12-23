@@ -39,6 +39,12 @@
     {
       "module": "RENDER_DELIVERY",
       "status": "NOT_TESTED"
+    },
+    {
+      "module": "OCCLUSION_TRANSITION_SPEC",
+      "status": "PROPOSED",
+      "input": "shot/transition baseline",
+      "output": "hidden-cut timing and continuity conditions"
     }
   ],
   "museum_spatial_program": {
@@ -53,7 +59,9 @@
       "ROOM_C"
     ],
     "circulation": "Central lobby branches to each room; camera returns to lobby between room chapters.",
-    "whitebox_status": "DRAFT"
+    "whitebox_status": "DRAFT",
+    "transition_style": "CINEMATIC_OCCLUSION_HIDDEN_CUTS",
+    "geometry_policy": "Camera-visible geometry plus local occluders only; omit unseen return corridors."
   },
   "gate_p": "PENDING_OWNER_REVIEW"
 }
