@@ -9,6 +9,7 @@
 2. `PROJECT_CONTEXT.md`
 3. `PROJECT_STATE.json`
 4. `DECISION_LOG.md`
-5. 依階段讀取 `planning/` 中 Manifest 與審查文件。
+5. `planning/EXHIBITION_ROOM_MANIFEST.json`
+6. `planning/SHOT_MANIFEST.json`、`planning/TRANSITION_PLAN.json`、`planning/WHITEBOX_SCOPE.json`
 
-目前階段：`ARCHITECTURE_REVIEW`。Gate P 尚未核准；禁止生成白模、正式場景或相機動畫。
+目前架構：1個入口、1個中央大廳、3間主題展室及必要連接動線；整合為1個白模場景。Gate P 尚未核准；禁止生成白模、正式場景或相機動畫。
