@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-23",
+  "status": "PENDING_OWNER_REVIEW",
+  "gate_p": "PENDING_OWNER_REVIEW",
+  "shot_transition_baseline": "STB-v0.1",
+  "approved_scope": null,
+  "owner_feedback": [],
+  "approval_rule": "Only explicit approval of this exact review package to enter whitebox phase changes Gate P to APPROVED."
+}
