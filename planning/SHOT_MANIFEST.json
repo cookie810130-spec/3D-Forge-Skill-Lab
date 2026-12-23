@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.3",
+  "baseline_id": "STB-v0.4",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
   "shots": [
@@ -18,7 +18,8 @@
       "gallery_zone": "ENTRY",
       "camera_start_anchor": "入口外部接近點",
       "camera_end_anchor": "入口門檻內側",
-      "spatial_movement": "沿入口中心軸直線推進，跨越門檻；穿越後緩慢升鏡揭示大廳"
+      "spatial_movement": "沿入口中心軸直線推進，跨越門檻；穿越後緩慢升鏡揭示大廳",
+      "incoming_transition_method": "PHYSICAL_CONTINUOUS"
     },
     {
       "shot_id": "S02",
@@ -35,7 +36,8 @@
       "gallery_zone": "CENTRAL_LOBBY",
       "camera_start_anchor": "大廳入口內側",
       "camera_end_anchor": "中央大廳視覺中心",
-      "spatial_movement": "進入後減速停留，緩慢抬升並以水平搖鏡交代三個展間入口"
+      "spatial_movement": "進入後減速停留，緩慢抬升並以水平搖鏡交代三個展間入口",
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S03",
@@ -66,7 +68,8 @@
           "beat": "面部與服飾細節",
           "camera_action": "小幅推近／局部平移，保持正視"
         }
-      ]
+      ],
+      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL"
     },
     {
       "shot_id": "S04",
@@ -97,7 +100,8 @@
           "beat": "臉部、手部、畫具細節",
           "camera_action": "正面推近與局部平移"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S05",
@@ -128,7 +132,8 @@
           "beat": "眼睛與羽毛細節",
           "camera_action": "正面推近，不繞畫作旋轉"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S06",
@@ -159,7 +164,9 @@
           "beat": "企鵝羽毛與極地環境",
           "camera_action": "輕微推近，再拉回全幅"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH",
+      "outgoing_transition_method": "APPROACH_DOORFRAME_OR_FOREGROUND_WALL → FULL_OCCLUSION → HIDDEN CUT → MATCHED REVEAL IN LOBBY / NEXT SPACE"
     },
     {
       "shot_id": "S07",
@@ -190,7 +197,8 @@
           "beat": "燈塔、岩岸、浪花",
           "camera_action": "由全幅推近並作小幅平移"
         }
-      ]
+      ],
+      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL"
     },
     {
       "shot_id": "S08",
@@ -221,7 +229,8 @@
           "beat": "花屋、湖面與黃昏",
           "camera_action": "在原圖範圍內慢速移動視線"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S09",
@@ -263,7 +272,8 @@
           "beat": "熱帶海灣與棕櫚樹",
           "camera_action": "局部推近後回到完整作品"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S13",
@@ -294,7 +304,9 @@
           "beat": "夕陽光帶與浪尖筆觸",
           "camera_action": "正面推近／局部平移"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH",
+      "outgoing_transition_method": "APPROACH_DOORFRAME_OR_FOREGROUND_WALL → FULL_OCCLUSION → HIDDEN CUT → MATCHED REVEAL IN LOBBY / NEXT SPACE"
     },
     {
       "shot_id": "S10",
@@ -325,7 +337,8 @@
           "beat": "珊瑚、魚群、光束細節",
           "camera_action": "正面推近與平移"
         }
-      ]
+      ],
+      "incoming_transition_method": "DOORFRAME_OCCLUSION_REVEAL"
     },
     {
       "shot_id": "S11",
@@ -356,7 +369,8 @@
           "beat": "水母傘體與觸手細節",
           "camera_action": "正面推近，不環繞平面畫作"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S12",
@@ -387,7 +401,8 @@
           "beat": "鯨魚主體與水花",
           "camera_action": "緩慢推近"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH"
     },
     {
       "shot_id": "S14",
@@ -440,7 +455,9 @@
           "beat": "浪花撞擊礁石細節",
           "camera_action": "局部推近後拉回全幅"
         }
-      ]
+      ],
+      "incoming_transition_method": "IN_ROOM_CAMERA_MOVE_OR_EDITORIAL_MATCH",
+      "outgoing_transition_method": "APPROACH_DOORFRAME_OR_FOREGROUND_WALL → FULL_OCCLUSION → HIDDEN CUT → MATCHED REVEAL IN LOBBY / NEXT SPACE"
     },
     {
       "shot_id": "S15",
@@ -457,7 +474,8 @@
       "gallery_zone": "CENTRAL_LOBBY",
       "camera_start_anchor": "Room C出口門檻",
       "camera_end_anchor": "中央大廳視覺中心",
-      "spatial_movement": "由Room C退回大廳；在大廳中心減速，拉遠並升鏡呈現三個展間入口"
+      "spatial_movement": "由Room C退回大廳；在大廳中心減速，拉遠並升鏡呈現三個展間入口",
+      "incoming_transition_method": "DOORFRAME_OCCLUSION_TO_LOBBY_WIDE"
     }
   ],
   "notes": [
@@ -465,7 +483,9 @@
     "展間間移動不得以無交代的瞬間跳切取代；需拍到相機退出房間、進入大廳、轉向下一展間並穿越門檻。",
     "畫作鏡頭保持近乎正面，優先使用牆前平行滑行、正面推近及原圖內局部平移；不得繞著平面畫作環拍或穿過畫布。",
     "S09分別完整呈現ART_07與ART_13；S14分別完整呈現ART_11、ART_12與ART_14。",
-    "所有時長、尺寸、精確座標仍為PENDING/UNKNOWN。"
+    "所有時長、尺寸、精確座標仍為PENDING/UNKNOWN。",
+    "業主選定 B：電影式隱藏轉場。跨展間以門框／牆角／前景牆面完全遮擋鏡頭後藏剪，保留方向、速度、構圖與曝光連續性。",
+    "STB-v0.4 不再要求建模完整回程走廊；只需建立入鏡展間、可見大廳、門框遮擋面與下一鏡頭揭示所需幾何。"
   ],
   "museum_route": [
     "SP_ENTRY",
@@ -509,5 +529,7 @@
       ]
     }
   },
-  "route_rule": "Every inter-room change uses a physical return to the central lobby and a physical entry through the next room threshold; no unexplained teleport cut."
+  "route_rule": "Every inter-room change uses a physical return to the central lobby and a physical entry through the next room threshold; no unexplained teleport cut.",
+  "transition_style": "CINEMATIC_OCCLUSION_HIDDEN_CUTS",
+  "modeling_optimization": "Do not model unshown travel corridors; use motivated, fully occluded edit points at doorframes or foreground wall edges, then resume with matched screen direction and motion."
 }
