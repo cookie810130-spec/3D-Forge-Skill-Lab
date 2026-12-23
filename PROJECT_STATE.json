@@ -3,16 +3,16 @@
   "skill_version": "0.4.0",
   "updated_at": "2026-12-23",
   "current_phase": "ARCHITECTURE_REVIEW",
-  "current_stage": "PHASE_5_OWNER_REVIEW_PACKAGE",
+  "current_stage": "PHASE_5_SPATIAL_MOVEMENT_REVIEW",
   "working_mode": "PLAN",
   "gate_status": {
     "gate_p": "PENDING_OWNER_REVIEW",
     "gate_a": "NOT_STARTED"
   },
-  "shot_transition_baseline_id": "STB-v0.2",
+  "shot_transition_baseline_id": "STB-v0.3",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "49c3c66cf60e81e16801b70700c7ce4f179dee91",
+  "last_verified_commit": "PENDING_READBACK",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -21,16 +21,19 @@
     "Shot and transition proposal prepared",
     "Architecture review package prepared",
     "Owner specified exactly three exhibition rooms",
-    "Three-room artwork grouping and central-lobby circulation concept prepared"
+    "Three-room artwork grouping and central-lobby circulation concept prepared",
+    "Detailed hub-and-spoke spatial circulation proposal prepared",
+    "Physical room-entry and return transitions specified",
+    "Artwork camera rules and movement QA criteria defined"
   ],
   "pending_items": [
-    "Owner review of revised three-room architecture",
-    "Approve or revise STB-v0.2",
-    "Confirm delivery specs and artwork rights",
-    "Verify workstation and Blender tools when authorized"
+    "Owner review of spatial movement method",
+    "Approve/revise STB-v0.3 camera and transition baseline",
+    "Confirm video delivery specifications and artwork crop permissions",
+    "Only after Gate P, authorize whitebox and environment checks"
   ],
   "blockers": [],
-  "next_action": "Owner reviews the revised three-room architecture package; Gate P remains pending.",
+  "next_action": "Owner reviews spatial circulation, room transition method and camera movement baseline STB-v0.3.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
@@ -48,6 +51,9 @@
     "planning/DECISION_REGISTER.md",
     "planning/RISK_REGISTER.md",
     "planning/IMPLEMENTATION_ROADMAP.md",
-    "planning/OWNER_REVIEW_RECORD.json"
+    "planning/OWNER_REVIEW_RECORD.json",
+    "planning/SPATIAL_MOVEMENT_PLAN.json",
+    "planning/CAMERA_CONCEPT.json",
+    "planning/CAMERA_REQUIREMENTS.json"
   ]
 }
