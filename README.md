@@ -15,6 +15,7 @@
 8. `planning/OCCLUSION_TRANSITION_SPEC.json`
 9. `planning/CAMERA_CONCEPT.json`
 10. `planning/SHOT_MANIFEST.json`、`TRANSITION_PLAN.json`、`WHITEBOX_SCOPE.json`
+11. `planning/GATE_P_REVIEW_CHECKLIST.md`、`planning/ARCHITECTURE_CONSISTENCY_AUDIT.md`
 
 目前設計基準：`STB-v0.5`。一個整合場景、入口、中央大廳及三間主題展室。加入15幅作品共用的極細展示側框與中央大廳兩根柱體；14段轉場混合可見運鏡、實體遮擋與藝術內容匹配。七個實體隱藏剪接點必須達到100%畫面遮擋。
 
