@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.3",
+  "baseline_id": "STB-v0.4",
   "status": "DRAFT",
   "semantic_anchors": [
     "MUSEUM_APPROACH",
@@ -18,37 +18,42 @@
   "constraints": [
     {
       "id": "CR01",
-      "rule": "Cross each real doorway when entering or exiting a room",
-      "verification": "Walkthrough shows threshold crossing"
+      "rule": "Hidden edits must occur only after a real occluder covers 100% of frame",
+      "verification": "Review cut boundary frames"
     },
     {
       "id": "CR02",
-      "rule": "Return through central lobby between Room A, B and C",
-      "verification": "Continuous route segments are present in camera walkthrough"
+      "rule": "Match screen movement direction, camera height, focal intent, motion speed and exposure across hidden cut",
+      "verification": "Compare pre/post cut frames and motion curves"
     },
     {
       "id": "CR03",
-      "rule": "Keep camera parallel to artwork wall during lateral tracking",
-      "verification": "Artwork edges do not skew or clip unexpectedly"
+      "rule": "Do not model unseen room-to-room corridors",
+      "verification": "Whitebox geometry traceability audit"
     },
     {
       "id": "CR04",
-      "rule": "Keep artwork detail views near front-on",
-      "verification": "Review perspective distortion and image readability"
+      "rule": "Keep central lobby recognizable at transition points where needed for orientation",
+      "verification": "Human review of lobby reveal"
     },
     {
       "id": "CR05",
-      "rule": "Never move camera through artwork image plane",
-      "verification": "Camera-to-artwork plane clearance check and human review"
+      "rule": "Keep camera parallel to artwork wall during lateral tracking",
+      "verification": "Artwork edges remain readable without unintended clipping"
     },
     {
       "id": "CR06",
-      "rule": "Show each painting full-frame before its detail insert",
-      "verification": "Shot beat checklist across all 15 artwork IDs"
+      "rule": "Keep artwork detail views near front-on and never pass through image plane",
+      "verification": "Perspective and camera clearance review"
     },
     {
       "id": "CR07",
-      "rule": "Lobby closing view reveals all three room entrances",
+      "rule": "Show each painting full-frame before detail inserts",
+      "verification": "Artwork beat checklist across all 15 IDs"
+    },
+    {
+      "id": "CR08",
+      "rule": "Closing wide view reveals the lobby and all three room entrances",
       "verification": "Human visual composition review"
     }
   ],
