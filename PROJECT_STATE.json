@@ -35,7 +35,7 @@
     "Only after Gate P, authorize whitebox and environment checks"
   ],
   "blockers": [],
-  "next_action": "Owner reviews the v0.4 cinematic hidden-cut and reduced whitebox architecture package; Gate P remains pending.",
+  "next_action": "Owner reviews STB-v0.4 cinematic hidden-cut method and reduced whitebox scope; Gate P remains pending.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
