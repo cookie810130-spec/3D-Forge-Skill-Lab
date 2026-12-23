@@ -104,3 +104,11 @@
 - Decision: Keep 14 transition slots but classify seven as strict 100% physical occlusion cuts, five as editorial artwork matches and two as visible camera moves.
 - Source: Integrated camera/transition proposal.
 - Status: PROPOSED; owner review pending.
+
+
+## D-018 — Owner approved STB-v0.5 for public experimental whitebox preview
+- Date: 2026-12-23
+- Decision: Approve the complete STB-v0.5 Gate P scope for one disposable integrated whitebox and a 1280×720, 16:9, 24fps, H.264 MP4 preview with no audio. All 15 AI-generated paintings may appear in the preview MP4 and low-resolution preview inputs may reside in this public experimental repository.
+- Source: Owner explicit instruction: 「核准,並且油畫自由運用,可以放入MP4中」 and clarification that the repository is public experimental and the paintings are AI-generated.
+- Limits: This is project-preview authorization only. Original artwork files remain immutable; Gate A remains NOT_STARTED; coordinates and dimensions remain PROTOTYPE_ONLY; no production scene or main-branch merge is authorized.
+- Status: APPROVED_FOR_PREVIEW_ONLY.

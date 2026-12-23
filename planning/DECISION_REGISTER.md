@@ -19,3 +19,5 @@
 | D-015 | 畫框側邊擦鏡：統一側框系統，T03/T07使用 | CONFIRMED REQUEST / PROPOSED IMPLEMENTATION |
 | D-016 | 中央大廳柱體轉場：主柱＋次柱，重複使用 | CONFIRMED REQUEST / PROPOSED IMPLEMENTATION |
 | D-017 | STB-v0.5混合節奏：7個實體遮擋、5個藝術匹配、2個可見運鏡 | PROPOSED |
+
+| D-018 | Owner approves STB-v0.5 disposable whitebox and public 720p MP4 preview with all 15 AI-generated paintings | APPROVED_FOR_PREVIEW_ONLY |

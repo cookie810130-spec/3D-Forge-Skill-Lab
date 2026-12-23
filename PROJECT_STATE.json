@@ -2,18 +2,18 @@
   "project_id": "beyond-the-canvas-gallery-20261223",
   "skill_version": "0.4.0",
   "updated_at": "2026-12-23",
-  "current_phase": "ARCHITECTURE_REVIEW",
-  "current_stage": "PHASE_5_OCCLUSION_TRANSITION_REVIEW",
-  "working_mode": "PLAN",
+  "current_phase": "CLOUD_WHITEBOX_PREVIEW",
+  "current_stage": "PHASE_6_APPROVED_CLOUD_720P_WHITEBOX_RENDER",
+  "working_mode": "EXECUTE_PREVIEW",
   "gate_status": {
-    "gate_p": "PENDING_OWNER_REVIEW",
+    "gate_p": "APPROVED",
     "gate_a": "NOT_STARTED"
   },
   "shot_transition_baseline_id": "STB-v0.5",
-  "shot_transition_baseline_status": "REVIEW_READY",
+  "shot_transition_baseline_status": "APPROVED_FOR_PREVIEW_ONLY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
   "last_verified_commit": "b102d0738bfea10fa287d44ed5c1600abf1779d6",
-  "approved_baseline": null,
+  "approved_baseline": "STB-v0.5",
   "completed_items": [
     "Repository empty state verified",
     "15 source images validated and hashed",
@@ -32,18 +32,17 @@
     "Owner-requested picture-frame edge and column transitions integrated into STB-v0.5 proposal",
     "14 transitions reclassified into seven strict physical occlusion cuts, five editorial matches and two visible camera moves",
     "Nine whitebox geometry groups specified, including artwork frame edges and lobby columns",
-    "STB-v0.5 cross-file consistency audit completed: all 15 artworks, 15 shots, 14 transitions and seven strict cuts are internally aligned"
+    "STB-v0.5 cross-file consistency audit completed: all 15 artworks, 15 shots, 14 transitions and seven strict cuts are internally aligned",
+    "Owner explicitly approved complete STB-v0.5 Gate P scope for disposable whitebox and 720p preview",
+    "Owner authorized all 15 AI-generated paintings in the public experimental project's preview MP4"
   ],
   "pending_items": [
-    "Owner review of STB-v0.5 transition rhythm and seven strict 100% occlusion points",
-    "Owner review of frame-side profile feasibility at T03/T07; whitebox test required",
-    "Owner review of central-lobby main column sightlines and optional second column",
-    "Owner review of Room B wall-corner transition T09; fallback to visible tracking if 100% occlusion is not feasible",
-    "Confirm output specifications and artwork rights / crop permission",
-    "Only after explicit Gate P approval, authorize whitebox and environment checks"
+    "Render 720p H.264 whitebox preview and inspect actual output",
+    "Human playback review of seven strict occlusion cuts",
+    "Gate A spatial baseline and production scene remain unstarted"
   ],
   "blockers": [],
-  "next_action": "Owner reviews GATE_P_REVIEW_CHECKLIST.md and ARCHITECTURE_REVIEW_PACK.md. If the entire STB-v0.5 package and whitebox scope are approved explicitly, proceed to authorized preflight and minimal integrated whitebox. Until then no scene generation.",
+  "next_action": "Run the approved cloud workflow on the feature branch, inspect the MP4, .blend and QA artifact; keep Gate A NOT_STARTED.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
@@ -77,9 +76,11 @@
       "COLUMN_TRANSITIONS"
     ],
     "no_whitebox_created": true,
-    "gate_p": "PENDING_OWNER_REVIEW",
+    "gate_p": "APPROVED_FOR_PREVIEW_ONLY",
     "verified_parent_commit": "b6db0a00fbeca8225194884623c73695548490a5",
     "verified_branch_head_before_state_refresh": "01c4589da5affd756b861c3b6e16bce3d2022350",
-    "audit_status": "DOCUMENT_CONSISTENCY_PASS_VISUAL_FEASIBILITY_PENDING"
+    "audit_status": "DOCUMENT_CONSISTENCY_PASS_VISUAL_FEASIBILITY_PENDING",
+    "approved_scope": "STB-v0.5 disposable 720p whitebox preview only",
+    "main_branch_untouched": true
   }
 }

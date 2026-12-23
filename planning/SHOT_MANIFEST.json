@@ -1,7 +1,7 @@
 {
   "baseline_id": "STB-v0.5",
-  "status": "REVIEW_READY",
-  "approval_status": "PENDING_OWNER_REVIEW",
+  "status": "APPROVED",
+  "approval_status": "APPROVED",
   "shots": [
     {
       "shot_id": "S01",
@@ -531,5 +531,6 @@
   },
   "route_rule": "Every inter-room change uses a physical return to the central lobby and a physical entry through the next room threshold; no unexplained teleport cut.",
   "transition_style": "CINEMATIC_OCCLUSION_HIDDEN_CUTS",
-  "modeling_optimization": "Do not model unshown travel corridors; use motivated, fully occluded edit points at doorframes or foreground wall edges, then resume with matched screen direction and motion."
+  "modeling_optimization": "Do not model unshown travel corridors; use motivated, fully occluded edit points at doorframes or foreground wall edges, then resume with matched screen direction and motion.",
+  "approval_scope": "STB-v0.5 disposable whitebox / preview only"
 }

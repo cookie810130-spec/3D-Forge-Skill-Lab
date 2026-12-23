@@ -5,7 +5,7 @@
   "artwork_count": 15,
   "inspection_status": "READABLE_AND_HASHED",
   "originals_modified": false,
-  "rights_status": "RIGHTS_UNCONFIRMED",
+  "rights_status": "OWNER_CONFIRMED_AI_GENERATED_FOR_THIS_PUBLIC_EXPERIMENT_PREVIEW",
   "artworks": [
     {
       "artwork_id": "ART_01",
@@ -187,5 +187,6 @@
       "artist": "UNKNOWN",
       "rights_status": "RIGHTS_UNCONFIRMED"
     }
-  ]
+  ],
+  "owner_usage_authorization": "All 15 AI-generated paintings authorized for inclusion in this project's public experimental 720p whitebox preview MP4; this does not grant general unrelated reuse."
 }

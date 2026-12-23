@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT",
+  "status": "APPROVED_FOR_BLOCKOUT",
   "strategy": "CAMERA_DRIVEN_PARTIAL_GEOMETRY",
   "scene_count": 1,
   "space_program": [
@@ -293,7 +293,7 @@
     "不把畫框側邊擦鏡誤作穿越畫布或裁切原圖。",
     "不為第二根大廳平衡柱建立不可見背面或額外結構。"
   ],
-  "approval_note": "DRAFT only. Gate P approval is required before generation. One integrated scene; build only visible camera-side geometry and occluders. Hidden-cut connectors are not modeled unless a shot or QA explicitly requires them.",
+  "approval_note": "Owner approved Gate P STB-v0.5 for a disposable integrated whitebox and cloud 720p preview only. All dimensions/coordinates stay PROTOTYPE_ONLY; Gate A and production scene remain unapproved.",
   "baseline_id": "STB-v0.5",
   "camera_path_dependencies": [
     "入口到大廳的短可見路徑",
@@ -340,5 +340,7 @@
     "不得穿越畫作平面、畫框、柱體或展示牆。",
     "所有柱體與畫框均需相機避碰及揭示視線檢查。",
     "若白模測試無法100%遮擋，必須改為可見運鏡或編輯匹配，不可降低門檻。"
-  ]
+  ],
+  "scope_mode": "CLOUD_720P_WHITEBOX_PREVIEW_PROTOTYPE_ONLY",
+  "geometry_dimension_status": "PROTOTYPE_ONLY"
 }

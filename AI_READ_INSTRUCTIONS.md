@@ -23,7 +23,7 @@
 - Build only visible surfaces on both sides of edits, occluders, local room display walls/floor patches, lobby composition, 15 artwork planes, thin frame edges and two lobby columns.
 - Artwork shots: full image first; near-front-facing push-in and controlled pan/tilt within source image for details; wall-parallel local tracking; never orbit around flat artwork planes or pass through the canvas.
 - Editorial subject/color/shape/brushstroke matches are not physical hidden cuts and do not require transition geometry.
-- Gate P is mandatory; no whitebox until explicit approval of the exact STB-v0.5 architecture review package and its scope.
+- Gate P is APPROVED for the exact STB-v0.5 disposable integrated whitebox and cloud 720p preview only. Gate A remains NOT_STARTED; no production baseline is approved.
 - Do not invent dimensions, coordinates, timecodes or solver capabilities.
 - Camera-driven partial geometry only after Gate P approval.
 - Do not overwrite approved baselines or push main without explicit authorization.
@@ -32,4 +32,4 @@
 - Update state/context/decision log on meaningful changes.
 
 ## Current state
-Architecture and spatial movement baseline STB-v0.5 is REVIEW_READY but not approved. Gate P is PENDING_OWNER_REVIEW. No whitebox exists. Original image bytes are not committed; artwork manifest and hashes are stored. Active review branch: feature/three-gallery-architecture-v0.2. Resume here; do not restart Phase 0.
+STB-v0.5 Gate P is APPROVED for a disposable integrated whitebox and public experimental 720p preview MP4 only. All 15 paintings are owner-confirmed AI-generated and may appear in this project's preview. Gate A is NOT_STARTED; all spatial values remain PROTOTYPE_ONLY. Keep the work on feature/three-gallery-architecture-v0.2 and do not touch main.

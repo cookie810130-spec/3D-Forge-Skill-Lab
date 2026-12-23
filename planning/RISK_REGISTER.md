@@ -17,3 +17,6 @@
 | Lobby column blocks portal or camera route | Spatial confusion / collision | Put columns only in lobby; test line of sight and camera clearance; COL_LOBBY_02 is optional if not needed | OPEN |
 | Repeated column reveal feels repetitive | Reduced visual variety | Vary pre-cut occluder and camera direction while reusing COL_LOBBY_01; alternate with frame-edge and editorial matches | OPEN |
 | Room B wall-corner cut cannot fully occlude | Failed strict transition | Verify real wall return; if coverage is under 100%, replace T09 with visible local tracking | OPEN |
+
+| Preview derivative quality | Painting thumbnails may be soft in the camera preview | Use a verified quality-40 atlas derivative rather than the initial low-quality draft; final production source textures remain separate | CONTROLLED_FOR_PREVIEW |
+| Gate scope expansion | Prototype may be mistaken for a production-approved design | Keep Gate A NOT_STARTED and all coordinates PROTOTYPE_ONLY in every report | CONTROLLED |

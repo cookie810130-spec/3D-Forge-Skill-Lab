@@ -3,10 +3,10 @@
 - Project ID: beyond-the-canvas-gallery-20261223
 - Skill: 3D Forge Director v0.4.0
 - Updated: 2026-12-23
-- Phase/stage: ARCHITECTURE_REVIEW / PHASE_5_OCCLUSION_TRANSITION_REVIEW
-- Working mode: PLAN
-- Gate P: PENDING_OWNER_REVIEW
-- Camera/transition baseline: STB-v0.5 / REVIEW_READY (proposed, not approved)
+- Phase/stage: CLOUD_WHITEBOX_PREVIEW / PHASE_6_APPROVED_CLOUD_720P_WHITEBOX_RENDER
+- Working mode: EXECUTE_PREVIEW
+- Gate P: APPROVED_FOR_PREVIEW_ONLY
+- Camera/transition baseline: STB-v0.5 / APPROVED_FOR_PREVIEW_ONLY
 - Active branch: feature/three-gallery-architecture-v0.2
 
 ## Goal
@@ -50,11 +50,17 @@ A uniform ultra-thin, low-reflection external 3D display-side frame is proposed 
 ## Whitebox strategy
 One integrated whitebox, nine logical geometry groups: entry visible, lobby visible, Room A/B/C visible, occluders, artwork planes, artwork frame edges, and lobby columns. Geometry remains camera-driven and partial. Two columns are proposed in the lobby only. No full unseen return corridors, hidden backsides or unvisited rooms. Exact sizes and coordinates remain UNKNOWN.
 
+## Gate P authorization
+- Owner explicitly approved the complete STB-v0.5 package for a disposable integrated whitebox and a public experimental 720p MP4 preview.
+- All 15 artworks are owner-confirmed AI-generated and authorized for this project's preview MP4.
+- No general reuse license is inferred. Original source files remain immutable.
+- Gate A remains NOT_STARTED; dimensions and coordinates stay PROTOTYPE_ONLY; no merge to main.
+
 ## Unknown / pending
 Runtime, aspect ratio, resolution, FPS, codec, narration/music/title cards, official artwork titles/artists, usage rights, permission to crop/enlarge, final architectural dimensions, frame profiles, column positions, Blender and solver availability.
 
 ## Stop conditions
-Gate P remains PENDING_OWNER_REVIEW. No whitebox, .blend scene, camera animation or external tool execution until explicit relevant authorization. Do not push to main; this revision is on the feature branch pending review.
+Gate P is APPROVED for the disposable whitebox and 720p preview only. Gate A remains NOT_STARTED. No final spatial baseline or production scene is authorized. Do not push to main; this revision is on the feature branch pending review.
 
 ## Recovery
 Read AI_READ_INSTRUCTIONS.md, README.md, this file, PROJECT_STATE.json, DECISION_LOG.md, then the room/shot/transition-library/transition/whitebox and spatial manifests. Resume at architecture review; do not restart Phase 0.

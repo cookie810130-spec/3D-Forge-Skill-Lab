@@ -1,7 +1,7 @@
 {
   "baseline_id": "STB-v0.5",
-  "status": "REVIEW_READY",
-  "approval_status": "PENDING_OWNER_REVIEW",
+  "status": "APPROVED",
+  "approval_status": "APPROVED",
   "library_ref": "planning/TRANSITION_LIBRARY.json",
   "transition_count": 14,
   "strict_hidden_cut_count": 7,
@@ -280,5 +280,6 @@
       "cut_condition": "C出口遮擋物覆蓋畫面100%。",
       "post_cut": "從柱面後移開，Dolly-out＋Crane-up呈現大廳與三個展間入口。"
     }
-  ]
+  ],
+  "approval_scope": "STB-v0.5 disposable whitebox / preview only"
 }

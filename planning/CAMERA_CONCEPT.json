@@ -1,7 +1,7 @@
 {
-  "baseline_id": "STB-v0.4",
-  "status": "REVIEW_READY",
-  "approval_status": "PENDING_OWNER_REVIEW",
+  "baseline_id": "STB-v0.5",
+  "status": "APPROVED_FOR_PREVIEW",
+  "approval_status": "APPROVED_FOR_PREVIEW_ONLY",
   "story_route": [
     "入口建立",
     "大廳揭示",
@@ -30,7 +30,7 @@
     "不可繞著平面畫作環拍造成透視扭曲",
     "不可用過度數位放大取代真實細節"
   ],
-  "timing": "ALL_SHOT_DURATIONS_PENDING",
+  "timing": "BUILDER_GENERATED_PREVIEW_TIMING_NOT_FINAL_BASELINE",
   "transition_style": "B_CINEMATIC_OCCLUSION_HIDDEN_CUTS",
   "occlusion_cut_matching": [
     "遮擋需達全畫面覆蓋",

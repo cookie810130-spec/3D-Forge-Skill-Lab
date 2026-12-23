@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "date": "2026-12-23",
-  "status": "PENDING_OWNER_REVIEW",
-  "gate_p": "PENDING_OWNER_REVIEW",
+  "status": "APPROVED",
+  "gate_p": "APPROVED",
   "shot_transition_baseline": "STB-v0.5",
   "owner_confirmed_constraints": [
     "Exactly three exhibition rooms",
@@ -21,9 +21,53 @@
     "SP_LOBBY"
   ],
   "proposed_transition_method": "STB-v0.5 mixes seven strict 100% physical occlusion cuts, five editorial artwork matches and two visible camera moves. Physical occluders include picture-frame side-returns, central-lobby column, doorframes and a real Room B wall corner.",
-  "approved_scope": null,
-  "owner_feedback": [],
-  "approval_rule": "Owner's requests to include picture-frame edges and columns confirm those elements only. Gate P remains pending until the owner explicitly approves the complete STB-v0.5 architecture package and whitebox scope.",
+  "approved_scope": {
+    "baseline_id": "STB-v0.5",
+    "permitted_execution": "DISPOSABLE_INTEGRATED_WHITEBOX_AND_CLOUD_720P_PREVIEW_ONLY",
+    "scene_count": 1,
+    "exhibition_room_count": 3,
+    "artwork_count": 15,
+    "geometry_groups": [
+      "G_ENTRY_VISIBLE",
+      "G_LOBBY_VISIBLE",
+      "G_ROOM_A_VISIBLE",
+      "G_ROOM_B_VISIBLE",
+      "G_ROOM_C_VISIBLE",
+      "G_OCCLUDERS",
+      "G_ARTWORK_PLANES",
+      "G_ARTWORK_FRAME_EDGES",
+      "G_LOBBY_COLUMNS"
+    ],
+    "output": {
+      "width": 1280,
+      "height": 720,
+      "aspect_ratio": "16:9",
+      "fps": 24,
+      "container": "MP4",
+      "video_codec": "H.264",
+      "audio": "NONE"
+    },
+    "artwork_use": {
+      "all_15_ai_generated_artworks_in_preview_mp4": true,
+      "public_experimental_repository": true,
+      "source_files_immutable": true
+    },
+    "limits": [
+      "Gate A remains NOT_STARTED",
+      "all dimensions and coordinates are PROTOTYPE_ONLY",
+      "no production scene approval",
+      "do not merge or push main"
+    ]
+  },
+  "owner_feedback": [
+    {
+      "date": "2026-12-23",
+      "source": "Owner explicit approval in conversation",
+      "statement": "核准,並且油畫自由運用,可以放入MP4中；這是實驗的公開 GitHub,油畫也是AI生成的。",
+      "interpretation": "Approve complete STB-v0.5 and disposable 720p whitebox rendering in this public experimental repository, including all 15 AI-generated paintings in this project's preview MP4."
+    }
+  ],
+  "approval_rule": "Gate P approved for STB-v0.5 disposable whitebox and 720p preview only. Gate A and production spatial baseline remain NOT_STARTED.",
   "proposed_whitebox_reduction": "One integrated scene, camera-visible room/lobby surfaces, artwork planes, 15 thin frame-side proxies, two lobby columns and local occluders only; no unseen long connectors or exhibition-room columns.",
   "owner_requested_additions": {
     "picture_frame_edge": true,
