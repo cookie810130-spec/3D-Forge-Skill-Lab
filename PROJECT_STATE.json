@@ -12,7 +12,7 @@
   "shot_transition_baseline_id": "STB-v0.2",
   "shot_transition_baseline_status": "REVIEW_READY",
   "active_branch": "feature/three-gallery-architecture-v0.2",
-  "last_verified_commit": "PENDING_READBACK",
+  "last_verified_commit": "49c3c66cf60e81e16801b70700c7ce4f179dee91",
   "approved_baseline": null,
   "completed_items": [
     "Repository empty state verified",
@@ -38,10 +38,16 @@
     "PROJECT_STATE.json",
     "DECISION_LOG.md",
     "assets/ARTWORK_MANIFEST.json",
+    "planning/EXHIBITION_ROOM_MANIFEST.json",
     "planning/ARCHITECTURE_REVIEW_PACK.md",
     "planning/SHOT_MANIFEST.json",
     "planning/TRANSITION_PLAN.json",
     "planning/WHITEBOX_SCOPE.json",
-    "planning/EXHIBITION_ROOM_MANIFEST.json"
+    "planning/SYSTEM_ARCHITECTURE.json",
+    "planning/REQUIREMENT_TRACEABILITY_MATRIX.csv",
+    "planning/DECISION_REGISTER.md",
+    "planning/RISK_REGISTER.md",
+    "planning/IMPLEMENTATION_ROADMAP.md",
+    "planning/OWNER_REVIEW_RECORD.json"
   ]
 }
