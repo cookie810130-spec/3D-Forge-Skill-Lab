@@ -1,130 +1,150 @@
 {
-  "baseline_id": "STB-v0.3",
+  "baseline_id": "STB-v0.4",
   "status": "REVIEW_READY",
   "approval_status": "PENDING_OWNER_REVIEW",
-  "layout_topology": "HUB_AND_SPOKE",
+  "layout_topology": "CENTRAL_LOBBY_HUB_WITH_CINEMATIC_OCCLUSION_CUTS",
   "conceptual_layout_not_to_scale": "                 [ROOM C]\n                    |\n[ROOM A] ---- [CENTRAL LOBBY] ---- [ROOM B]\n                    |\n                [ENTRANCE]",
   "route": [
     "SP_ENTRY",
     "SP_LOBBY",
     "SP_ROOM_A",
-    "SP_LOBBY",
+    "SP_LOBBY_VISUAL_CUE",
     "SP_ROOM_B",
-    "SP_LOBBY",
+    "SP_LOBBY_VISUAL_CUE",
     "SP_ROOM_C",
-    "SP_LOBBY"
+    "SP_LOBBY_CLOSING"
   ],
   "movement_segments": [
     {
       "id": "MOVE_01",
       "from": "入口外側",
       "to": "中央大廳",
-      "method": "Forward dolly through entry threshold + slight crane-up",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "由外部進入美術館。",
+      "continuity": "PHYSICAL_CONTINUOUS_SHORT",
+      "method": "慢速Dolly-in穿越入口門檻，短距離推入大廳並Crane-up揭示空間",
       "required_geometry": [
-        "entry portal",
-        "threshold",
-        "entry-to-lobby floor"
+        "入口可見立面",
+        "門框",
+        "門檻",
+        "大廳入口側地面"
+      ],
+      "omit": [
+        "入口後不可見的長通道"
       ]
     },
     {
       "id": "MOVE_02",
       "from": "中央大廳",
       "to": "Room A",
-      "method": "Lobby pause → pan to A doorway → forward dolly through doorway",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "建立大廳與第一展間的空間關係。",
+      "continuity": "OCCLUSION_HIDDEN_CUT",
+      "method": "大廳內Pan至A門洞，短推近至門框完全遮擋；隱藏剪接至A展間內側同方向鏡頭，移開遮擋揭示作品牆",
       "required_geometry": [
-        "lobby turning zone",
-        "Room A doorway",
-        "short connector"
+        "大廳可見區域",
+        "A入口門框近側／內側遮擋面",
+        "A展間第一段展示牆"
+      ],
+      "omit": [
+        "大廳至A展間不可見的長連接走廊"
       ]
     },
     {
       "id": "MOVE_03",
       "from": "Room A",
-      "to": "中央大廳",
-      "method": "Pull back from final artwork → turn to exit → track along return aisle → cross threshold",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "離開人物與生命展間。",
+      "to": "中央大廳／Room B",
+      "continuity": "OCCLUSION_HIDDEN_CUT",
+      "method": "沿A展間展示牆拍完作品，靠近出口門框或前景牆，完全遮擋時切至大廳靠近B入口的匹配機位；移開遮擋揭示大廳與B入口",
       "required_geometry": [
-        "Room A return aisle",
-        "Room A exit portal",
-        "connector to lobby"
+        "A展間最後入鏡牆段",
+        "A出口可見門框遮擋面",
+        "大廳靠B入口的可見牆面／地面",
+        "B入口揭示面"
+      ],
+      "omit": [
+        "A至大廳的完整回程走廊",
+        "大廳內不入鏡的移動路段"
       ]
     },
     {
       "id": "MOVE_04",
-      "from": "中央大廳",
-      "to": "Room B",
-      "method": "Pan from lobby center to B doorway → dolly through threshold",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "進入風景與海岸展間。",
+      "from": "Room B",
+      "to": "中央大廳／Room C",
+      "continuity": "OCCLUSION_HIDDEN_CUT",
+      "method": "B展間最後畫作與門框作擦鏡；全遮擋剪接至大廳靠C入口的對應遮擋面，向外滑開並Pan至C入口",
       "required_geometry": [
-        "lobby turning zone",
-        "Room B doorway",
-        "short connector"
+        "B展間最後入鏡牆段",
+        "B出口門框遮擋面",
+        "大廳靠C入口的可見區域",
+        "C入口門框"
+      ],
+      "omit": [
+        "B至C的完整回程走廊與不可見轉角"
       ]
     },
     {
       "id": "MOVE_05",
-      "from": "Room B",
-      "to": "中央大廳",
-      "method": "Pull back → orient to B exit → return along room aisle → cross threshold",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "離開風景與海岸展間。",
+      "from": "中央大廳／Room C",
+      "to": "Room C展品",
+      "continuity": "OCCLUSION_HIDDEN_CUT",
+      "method": "由大廳對準C門框，以門框遮擋作剪接，切至C展間內側並揭示海洋生態作品",
       "required_geometry": [
-        "Room B return aisle",
-        "Room B exit portal",
-        "connector to lobby"
+        "大廳靠C入口的可見面",
+        "C門框遮擋面",
+        "Room C第一段展示牆"
+      ],
+      "omit": [
+        "不入鏡的長門廊"
       ]
     },
     {
       "id": "MOVE_06",
-      "from": "中央大廳",
-      "to": "Room C",
-      "method": "Pan from lobby center to C doorway → forward dolly through threshold",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "進入海洋生態與浪潮展間。",
-      "required_geometry": [
-        "lobby turning zone",
-        "Room C doorway",
-        "short connector"
-      ]
-    },
-    {
-      "id": "MOVE_07",
       "from": "Room C",
-      "to": "中央大廳",
-      "method": "Pull back from final wave painting → turn to exit → track through threshold → settle at lobby center",
-      "continuity": "PHYSICAL_CONTINUOUS",
-      "purpose": "回到大廳建立結尾空間。",
+      "to": "中央大廳結尾",
+      "continuity": "OCCLUSION_HIDDEN_CUT",
+      "method": "ART_14全幅後轉向C出口，門框完全遮擋時切至大廳結尾廣角機位，再Dolly-out＋Crane-up",
       "required_geometry": [
-        "Room C return aisle",
-        "Room C exit portal",
-        "connector to lobby"
-      ]
-    },
-    {
-      "id": "MOVE_08",
-      "from": "中央大廳中心",
-      "to": "大廳總覽構圖",
-      "method": "Slow dolly-out + crane-up; final editorial fade only after composed hold",
-      "continuity": "PHYSICAL_CAMERA_MOVE_THEN_EDIT",
-      "purpose": "以完整空間總覽結束。",
-      "required_geometry": [
-        "lobby visible floor/walls/room entrances"
+        "C出口近側門框／遮擋面",
+        "大廳結尾廣角可見地面、牆面及三個入口"
+      ],
+      "omit": [
+        "C至大廳完整回程通道"
       ]
     }
   ],
   "within_room_rules": [
     "作品先完整呈現，再靠近細節；特寫後回到全幅。",
-    "沿牆平行移動，不斜向穿越展示牆。",
-    "鏡頭對畫面盡量保持正視；不對平面畫作環繞。",
-    "只有鏡頭會經過的牆角、轉彎區及通道才納入白模。",
-    "退出路線需在鏡頭走位中可理解，門洞不是傳送點。"
+    "沿展示牆平行移動，只建畫面中可見的牆段與牆前短距離通道。",
+    "鏡頭對畫面盡量正視；不對平面畫作環繞或穿越畫布。",
+    "展間內部若需跨越較遠距離，優先利用牆角或前景作品邊緣做隱藏剪接。",
+    "未出現在任一鏡頭或剪接兩側的長走廊不建。"
   ],
-  "hidden_cut_policy": "可在門框／牆邊自然遮擋時藏剪，但剪接前後相機位置、朝向、方向及速度需匹配；不可藉此取消空間路線需求。",
-  "dimensions": "UNKNOWN; no XYZ or room dimensions before Gate P and spatial derivation."
+  "hidden_cut_policy": "Owner-selected B: cinematic occlusion hidden cuts. A cut is permitted only at full occlusion by a motivated doorframe, wall edge, column or foreground wall. Match screen direction, camera height, focal intent, motion speed, exposure and post-cut reveal. Model only the visible occluder surfaces on both sides; no full unseen corridor.",
+  "dimensions": "UNKNOWN; no XYZ or room dimensions before Gate P and spatial derivation.",
+  "occlusion_cut_protocol": {
+    "principle": "剪接點前後都使用真實存在、在鏡頭中可見的遮擋物；遮擋達到全畫面覆蓋後才切換機位。",
+    "sequence": [
+      "PRE_CUT_CAMERA_APPROACHES_OCCLUDER",
+      "OCCLUDER_COVERS_100_PERCENT_FRAME",
+      "HIDDEN_EDIT_TO_MATCHED_CAMERA",
+      "POST_CUT_CAMERA_CONTINUES_SAME_SCREEN_DIRECTION",
+      "OCCLUDER_MOVES_AWAY_AND_REVEALS_NEXT_SPACE"
+    ],
+    "match_requirements": [
+      "遮擋期間的亮度／色彩相容",
+      "相機高度與焦段意圖相容",
+      "屏幕運動方向一致",
+      "剪接前後平移／推進速度接近",
+      "剪接後的場景揭示能提供必要空間方向線索"
+    ],
+    "allowed_occluders": [
+      "門框側面",
+      "牆角",
+      "柱面",
+      "前景牆面",
+      "畫面中自然經過的展牆邊緣"
+    ],
+    "not_allowed": [
+      "未被遮擋便直接跳位置",
+      "以黑畫面硬切掩蓋不合理位置跳躍而仍宣稱連續運鏡",
+      "為未拍到的空間建造完整幾何"
+    ]
+  }
 }
