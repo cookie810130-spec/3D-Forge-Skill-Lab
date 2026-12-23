@@ -1,0 +1,32 @@
+{
+  "baseline_id": "STB-v0.3",
+  "status": "REVIEW_READY",
+  "approval_status": "PENDING_OWNER_REVIEW",
+  "story_route": [
+    "入口建立",
+    "大廳揭示",
+    "Room A 人物與生命",
+    "回到大廳",
+    "Room B 風景與海岸",
+    "回到大廳",
+    "Room C 海洋生態與浪潮",
+    "回到大廳收尾"
+  ],
+  "camera_language": {
+    "entry": "慢速Dolly-in；跨入口門檻後輕微Crane-up。",
+    "lobby": "穩定廣角建立；緩慢Pan展示三個展間入口；大廳中心作轉向節點。",
+    "room_entry": "朝向指定展間門洞，Dolly-through穿越門檻；門框可作自然擦鏡。",
+    "artwork_full": "接近正面、保持原圖比例，先完整呈現作品。",
+    "artwork_detail": "正面緩慢Push-in；必要時在原圖範圍內Pan/Tilt；特寫後回到全幅。",
+    "within_room": "與展示牆平行Lateral-track；必要時小幅轉向，不穿越牆面。",
+    "room_exit": "由作品拉回全幅，轉向出口，沿可見通道退出至大廳。",
+    "closing": "回到大廳中心，Dolly-out與Crane-up揭示大廳和三展間入口。"
+  },
+  "forbidden": [
+    "不可無交代地從一間展室瞬間跳到另一間",
+    "不可穿牆或穿越畫布",
+    "不可繞著平面畫作環拍造成透視扭曲",
+    "不可用過度數位放大取代真實細節"
+  ],
+  "timing": "ALL_SHOT_DURATIONS_PENDING"
+}
