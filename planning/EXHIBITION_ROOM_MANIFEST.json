@@ -1,5 +1,5 @@
 {
-  "baseline_id": "STB-v0.2",
+  "baseline_id": "STB-v0.3",
   "status": "PROPOSED",
   "scene_count": 1,
   "public_spaces": [
@@ -71,5 +71,31 @@
     "三間展室均從中央大廳分流；相機在各章節間返回大廳，不把三間展室硬串成狹長走廊。",
     "各房尺寸、門洞、牆距及展示高度皆UNKNOWN，須在核准鏡頭基準後推導。",
     "展品分類是依縮圖內容作出的策展提案，並非正式作品分類標籤。"
-  ]
+  ],
+  "spatial_layout_proposal": {
+    "type": "CENTRAL_LOBBY_HUB_AND_THREE_WINGS",
+    "status": "PROPOSED",
+    "not_to_scale": true,
+    "relative_arrangement": "入口位於前側，中央大廳緊接入口；Room A、Room B、Room C各有獨立門洞直接連接中央大廳。概念上A可在左翼、B在右翼、C在後側；實際方位及尺寸仍待推導。",
+    "layout_text": "                 [ROOM C]\n                    |\n[ROOM A] ---- [CENTRAL LOBBY] ---- [ROOM B]\n                    |\n                [ENTRANCE]\n\nTopology only; not to scale."
+  },
+  "camera_circulation": {
+    "principle": "HUB_AND_SPOKE_RETURN_TO_LOBBY",
+    "route": [
+      "SP_ENTRY",
+      "SP_LOBBY",
+      "SP_ROOM_A",
+      "SP_LOBBY",
+      "SP_ROOM_B",
+      "SP_LOBBY",
+      "SP_ROOM_C",
+      "SP_LOBBY"
+    ],
+    "rules": [
+      "每間展室由中央大廳進入。",
+      "離開展室時沿同一出口或核准的室內回程路線回到大廳。",
+      "大廳是跨展間轉場的可見空間節點。",
+      "禁止沒有空間交代的跨展間瞬間跳切。"
+    ]
+  }
 }
