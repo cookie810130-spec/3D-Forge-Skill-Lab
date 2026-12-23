@@ -9,9 +9,9 @@
     "gate_p": "PENDING_OWNER_REVIEW",
     "gate_a": "NOT_STARTED"
   },
-  "shot_transition_baseline_id": "STB-v0.1",
+  "shot_transition_baseline_id": "STB-v0.2",
   "shot_transition_baseline_status": "REVIEW_READY",
-  "active_branch": "main",
+  "active_branch": "feature/three-gallery-architecture-v0.2",
   "last_verified_commit": "PENDING_READBACK",
   "approved_baseline": null,
   "completed_items": [
@@ -19,17 +19,18 @@
     "15 source images validated and hashed",
     "Artwork manifest prepared",
     "Shot and transition proposal prepared",
-    "Architecture review package prepared"
+    "Architecture review package prepared",
+    "Owner specified exactly three exhibition rooms",
+    "Three-room artwork grouping and central-lobby circulation concept prepared"
   ],
   "pending_items": [
-    "Owner review",
-    "Approve or revise shot/transition baseline",
-    "Confirm video delivery specifications",
-    "Confirm artwork rights and crop permission",
-    "Verify Blender/tools when authorized"
+    "Owner review of revised three-room architecture",
+    "Approve or revise STB-v0.2",
+    "Confirm delivery specs and artwork rights",
+    "Verify workstation and Blender tools when authorized"
   ],
   "blockers": [],
-  "next_action": "Owner reviews architecture package and explicitly approves Gate P or requests changes.",
+  "next_action": "Owner reviews the revised three-room architecture package; Gate P remains pending.",
   "authoritative_files": [
     "README.md",
     "AI_READ_INSTRUCTIONS.md",
@@ -40,6 +41,7 @@
     "planning/ARCHITECTURE_REVIEW_PACK.md",
     "planning/SHOT_MANIFEST.json",
     "planning/TRANSITION_PLAN.json",
-    "planning/WHITEBOX_SCOPE.json"
+    "planning/WHITEBOX_SCOPE.json",
+    "planning/EXHIBITION_ROOM_MANIFEST.json"
   ]
 }
