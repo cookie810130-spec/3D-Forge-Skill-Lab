@@ -85,3 +85,22 @@
 - Decision: Hide edits only at 100% frame occlusion; match screen direction, camera height, focal intent, motion speed and exposure. The post-cut reveal must provide coherent spatial orientation.
 - Source: AI camera continuity specification.
 - Status: PROPOSED; pending Gate P review.
+
+
+## D-015 — Picture-frame side-edge transitions
+- Date: 2026-12-23
+- Decision: Add picture-frame edge wiping to the overall transition plan. The proposal uses a uniform ultra-thin external display-side frame on all 15 works; ART_01/ART_04 and ART_02/ART_15 are selected for T03/T07 physical side-edge wipes.
+- Source: Owner explicit request to include picture-frame edges.
+- Status: Requirement CONFIRMED; frame profile and exact geometry PROPOSED, Gate P pending.
+
+## D-016 — Lobby column transition motif
+- Date: 2026-12-23
+- Decision: Add column-based transitions and reuse a central-lobby hero column as the recurring occlusion/reveal motif. The proposal includes two simple rectangular columns in the lobby only; COL_LOBBY_01 is the main transition column and COL_LOBBY_02 balances the lobby wide composition.
+- Source: Owner explicit request to include columns.
+- Status: Requirement CONFIRMED; count, form and placement PROPOSED, Gate P pending.
+
+## D-017 — STB-v0.5 mixed transition rhythm
+- Date: 2026-12-23
+- Decision: Keep 14 transition slots but classify seven as strict 100% physical occlusion cuts, five as editorial artwork matches and two as visible camera moves.
+- Source: Integrated camera/transition proposal.
+- Status: PROPOSED; owner review pending.

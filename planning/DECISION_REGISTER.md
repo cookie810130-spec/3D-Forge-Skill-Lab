@@ -16,3 +16,6 @@
 | D-012 | 業主選定B：電影式隱藏轉場 | CONFIRMED |
 | D-013 | 以遮擋剪接省略未入鏡長走廊 | PROPOSED |
 | D-014 | 隱藏剪接需全畫面遮擋並匹配運動條件 | PROPOSED |
+| D-015 | 畫框側邊擦鏡：統一側框系統，T03/T07使用 | CONFIRMED REQUEST / PROPOSED IMPLEMENTATION |
+| D-016 | 中央大廳柱體轉場：主柱＋次柱，重複使用 | CONFIRMED REQUEST / PROPOSED IMPLEMENTATION |
+| D-017 | STB-v0.5混合節奏：7個實體遮擋、5個藝術匹配、2個可見運鏡 | PROPOSED |

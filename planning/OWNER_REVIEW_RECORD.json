@@ -1,12 +1,14 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "date": "2026-12-23",
   "status": "PENDING_OWNER_REVIEW",
   "gate_p": "PENDING_OWNER_REVIEW",
-  "shot_transition_baseline": "STB-v0.4",
+  "shot_transition_baseline": "STB-v0.5",
   "owner_confirmed_constraints": [
     "Exactly three exhibition rooms",
-    "Transition style B: cinematic occlusion hidden cuts"
+    "Transition style B: cinematic occlusion hidden cuts",
+    "Include picture-frame edge transitions in the overall plan",
+    "Include column-based transitions in the overall plan"
   ],
   "proposed_camera_route": [
     "SP_ENTRY",
@@ -18,9 +20,19 @@
     "SP_ROOM_C",
     "SP_LOBBY"
   ],
-  "proposed_transition_method": "Use motivated full-frame occlusion at doorframes/wall edges/columns; match movement direction, speed, camera height, focal intent and exposure; avoid modeling unseen return corridors.",
+  "proposed_transition_method": "STB-v0.5 mixes seven strict 100% physical occlusion cuts, five editorial artwork matches and two visible camera moves. Physical occluders include picture-frame side-returns, central-lobby column, doorframes and a real Room B wall corner.",
   "approved_scope": null,
   "owner_feedback": [],
-  "approval_rule": "Owner's selection of transition style B confirms the style only. Gate P remains pending until the owner explicitly approves the complete v0.4.0 architecture package and whitebox scope.",
-  "proposed_whitebox_reduction": "One integrated scene, camera-visible room/lobby surfaces, artwork planes and local occluders only; no unseen long connectors."
+  "approval_rule": "Owner's requests to include picture-frame edges and columns confirm those elements only. Gate P remains pending until the owner explicitly approves the complete STB-v0.5 architecture package and whitebox scope.",
+  "proposed_whitebox_reduction": "One integrated scene, camera-visible room/lobby surfaces, artwork planes, 15 thin frame-side proxies, two lobby columns and local occluders only; no unseen long connectors or exhibition-room columns.",
+  "owner_requested_additions": {
+    "picture_frame_edge": true,
+    "columns": true,
+    "implementation_status": "PROPOSED_FOR_REVIEW",
+    "proposed_details": {
+      "artwork_frames": "Uniform ultra-thin external side-frame profile on all 15 artworks; side-edge occlusion used at T03/T07.",
+      "lobby_columns": "Two simple rectangular lobby columns; COL_LOBBY_01 is the main transition column; COL_LOBBY_02 is secondary wide-shot balance.",
+      "no_room_columns": true
+    }
+  }
 }
