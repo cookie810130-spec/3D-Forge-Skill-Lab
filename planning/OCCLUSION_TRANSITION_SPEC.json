@@ -1,109 +1,124 @@
 {
-  "baseline_id": "STB-v0.4",
+  "baseline_id": "STB-v0.5",
   "owner_selected_style": "B_CINEMATIC_OCCLUSION_HIDDEN_CUTS",
   "status": "REVIEW_READY",
-  "goal": "Reduce unnecessary modeling by concealing camera relocation at motivated architectural occluders while preserving cinematic continuity.",
+  "goal": "以少量真實可見的門框、畫框側邊、展示牆轉角與中央大廳柱體遮蔽剪接，降低未入鏡空間建模。",
   "global_protocol": [
-    "Pre-cut camera approaches a real doorframe, wall edge, column or foreground wall.",
-    "The occluder moves across the frame until coverage is 100 percent.",
-    "The hidden edit occurs only at full-frame occlusion.",
-    "Post-cut camera starts with a visually matched occluder and continues in the same screen direction.",
-    "Camera height, focal intent, motion speed, exposure and color continuity must match.",
-    "Move the occluder out of frame to reveal the lobby cue or next exhibition room.",
-    "Do not model unseen corridors, connector paths or building backsides merely to justify the hidden movement."
+    "剪接前鏡頭接近在該鏡頭中可見的實體遮擋物：門框、畫框側邊、展示牆轉角、中央大廳主柱或前景牆。",
+    "遮擋物必須覆蓋畫面100%後才可剪接。",
+    "剪接後從匹配遮擋面後接續相同屏幕方向；匹配相機高度、焦段意圖、速度、曝光及白平衡。",
+    "移開遮擋後必須揭示大廳線索、展間入口或下一幅完整作品。",
+    "不能建造未入鏡的回程走廊或連接空間。"
   ],
   "match_conditions": {
     "frame_occlusion": "100_PERCENT_REQUIRED",
     "screen_direction": "MATCH_REQUIRED",
-    "camera_height": "MATCH_OR_SMOOTHLY_COMPENSATE",
+    "camera_height": "MATCH_REQUIRED",
     "focal_intent": "MATCH_REQUIRED",
-    "motion_speed": "MATCH_OR_SMOOTHLY_COMPENSATE",
+    "motion_speed": "MATCH_REQUIRED",
     "exposure_and_white_balance": "MATCH_REQUIRED",
     "reveal_orientation": "NEXT_SPACE_MUST_BE_READABLE"
   },
   "allowed_occluders": [
-    "doorframe side",
-    "wall edge/corner",
-    "column",
-    "foreground wall",
-    "gallery partition edge"
+    "doorframe side / portal wall return",
+    "picture-frame side-return (T03,T07)",
+    "central lobby column COL_LOBBY_01",
+    "actual Room B display-wall corner (T09)",
+    "foreground wall"
   ],
   "prohibited_shortcuts": [
-    "Cut before the image is fully occluded.",
-    "Use an arbitrary black frame without a motivated in-scene occluder and call it a hidden cut.",
-    "Leave a visible position jump, reverse screen motion or exposure flash.",
-    "Claim physical continuous travel through a corridor that was skipped by the edit.",
-    "Build unseen geometry that does not affect the shot, occlusion, lighting/reflection or QA."
+    "Cut before image is fully occluded.",
+    "Use dark frame, shadow, defocus, motion blur or whip-pan alone and call it physical hidden cut.",
+    "Use the face of an artwork or source image itself as an occluder.",
+    "Move the camera through a canvas plane, frame, column or wall.",
+    "Add columns inside exhibition rooms without a shot or QA dependency.",
+    "Build unseen connector geometry that does not affect shot, occlusion, lighting, reflection or QA."
   ],
   "transition_points": [
     {
       "transition_id": "T02",
       "from": "Central Lobby",
       "to": "Room A",
-      "occluder": "Room A doorframe / near-side wall edge",
-      "pre_cut": "Pan from lobby to A entrance, dolly until frame fully occluded.",
-      "post_cut": "Resume just inside Room A with same movement direction; clear the frame edge to reveal first artwork wall.",
-      "geometry_needed": [
-        "visible part of lobby",
-        "near-side and room-side doorframe surfaces",
-        "first visible Room A wall segment"
-      ],
+      "pre_occluder": "COL_LOBBY_01",
+      "post_occluder": "Room A inside portal return",
+      "pre_cut": "Approach the lobby hero column until its broad face fully covers the view.",
+      "post_cut": "Resume behind a matched vertical surface at Room A portal and reveal ART_01.",
       "omit": [
-        "unseen full lobby-to-room corridor"
+        "unseen lobby-to-A corridor"
+      ]
+    },
+    {
+      "transition_id": "T03",
+      "from": "ART_01",
+      "to": "ART_04",
+      "pre_occluder": "ART_01 frame side-return",
+      "post_occluder": "ART_04 frame side-return",
+      "pre_cut": "Track parallel to Room A wall and approach ART_01 side profile.",
+      "post_cut": "Continue from corresponding ART_04 frame side and reveal full artwork.",
+      "omit": [
+        "unseen wall backsides"
       ]
     },
     {
       "transition_id": "T06",
       "from": "Room A",
-      "to": "Room B",
-      "occluder": "Room A exit frame / foreground wall",
-      "pre_cut": "Finish Room A works, move toward exit until frame fully occluded.",
-      "post_cut": "Resume near the Room B-side lobby view with matched wipe; reveal a recognizable portion of lobby, pan to B portal, then enter with a short doorway move.",
-      "geometry_needed": [
-        "Room A final visible wall",
-        "A-side occluder",
-        "lobby area visible in transition composition",
-        "B portal reveal surface"
-      ],
+      "to": "Room B via lobby cue",
+      "pre_occluder": "A exit doorframe",
+      "post_occluder": "COL_LOBBY_01",
+      "pre_cut": "Approach A exit until fully occluded.",
+      "post_cut": "Resume behind the lobby column on B-facing composition; reveal lobby cue then B portal.",
       "omit": [
-        "full A return corridor",
-        "unseen lobby travel path"
+        "full A return corridor"
+      ]
+    },
+    {
+      "transition_id": "T07",
+      "from": "ART_02",
+      "to": "ART_15",
+      "pre_occluder": "ART_02 frame side-return",
+      "post_occluder": "ART_15 frame side-return",
+      "pre_cut": "Approach ART_02 frame side after its full and detail beats.",
+      "post_cut": "Resume beside ART_15 frame edge in matched direction and reveal full image.",
+      "omit": [
+        "unseen connector"
+      ]
+    },
+    {
+      "transition_id": "T09",
+      "from": "Room B ART_13 area",
+      "to": "Room B ART_06 area",
+      "pre_occluder": "actual display-wall corner",
+      "post_occluder": "matched next wall return",
+      "pre_cut": "Track to real Room B display-wall corner until it fills frame.",
+      "post_cut": "Resume at corresponding wall segment and continue same direction.",
+      "omit": [
+        "full hidden connector behind display wall"
       ]
     },
     {
       "transition_id": "T10",
       "from": "Room B",
-      "to": "Room C",
-      "occluder": "Room B exit frame / wall edge",
-      "pre_cut": "Move toward B exit until frame is fully occluded.",
-      "post_cut": "Resume near the C-side lobby view, move occluder away to reveal lobby cue, pan to C portal and reveal Room C.",
-      "geometry_needed": [
-        "Room B final visible wall",
-        "B-side occluder",
-        "lobby area visible in transition composition",
-        "C portal reveal surface"
-      ],
+      "to": "Room C via lobby cue",
+      "pre_occluder": "B exit wall edge",
+      "post_occluder": "COL_LOBBY_01",
+      "pre_cut": "Approach B exit wall end until fully occluded.",
+      "post_cut": "Resume behind lobby column on C-facing view; reveal lobby cue then C portal.",
       "omit": [
-        "full B-to-lobby connector",
-        "unseen connector to Room C"
+        "full B-to-C corridor"
       ]
     },
     {
       "transition_id": "T14",
       "from": "Room C",
       "to": "Closing Lobby",
-      "occluder": "Room C exit doorframe / foreground wall",
-      "pre_cut": "Finish ART_14 full and detail views, return to full composition, turn toward exit until fully occluded.",
-      "post_cut": "Resume behind a matched lobby-side occluder and pull away into final lobby-wide dolly-out/crane-up.",
-      "geometry_needed": [
-        "Room C exit-side occluder",
-        "lobby surfaces in final wide view",
-        "three visible room portals"
-      ],
+      "pre_occluder": "C exit doorframe / foreground wall",
+      "post_occluder": "COL_LOBBY_01",
+      "pre_cut": "After ART_14 returns to full frame, approach C exit until fully occluded.",
+      "post_cut": "Resume behind lobby column, move away and pull back to show lobby and three portals.",
       "omit": [
         "full C return corridor"
       ]
     }
   ],
-  "whitebox_scope_rule": "Only build the camera-visible surfaces on both sides of each cut, the occluder itself, local display wall/floor patches, necessary lobby composition and artwork planes. No unseen connector corridor unless another approved shot or QA explicitly depends on it."
+  "whitebox_scope_rule": "只建七個嚴格剪接點兩側可見遮擋面、15個極細展示側框、兩根大廳柱體、局部牆地面與必要大廳構圖；不建未入鏡連接走廊，也不在展間新增柱體。"
 }

@@ -1,0 +1,190 @@
+{
+  "baseline_id": "STB-v0.5",
+  "library_id": "TL-BTC-v0.5",
+  "status": "PROPOSAL_LIBRARY",
+  "intent": "以少量真實可見的建築遮擋，配合作品內容匹配剪接，建立有節奏變化的美術館運鏡；不為轉場建造未入鏡空間。",
+  "global_rules": [
+    "實體隱藏剪接只能在遮擋物覆蓋畫面100%時發生。",
+    "剪接前後匹配屏幕方向、速度、相機高度、焦段意圖、曝光與白平衡。",
+    "畫框轉場只能使用畫框側邊／側翼，不穿越畫作正面，不裁切或修改原圖。",
+    "柱體必須合理融入大廳構圖；不在展間任意新增柱子。",
+    "Whip pan、暗部、失焦、光暈與動態模糊本身不等於實體100%遮擋。",
+    "每個新增幾何必須對應鏡頭、遮擋、光影或QA依賴。"
+  ],
+  "transition_types": [
+    {
+      "id": "PICTURE_FRAME_EDGE_WIPE",
+      "name": "畫框側邊擦鏡",
+      "category": "PHYSICAL_OCCLUSION",
+      "strict_hidden_cut": true,
+      "selected": true,
+      "method": "沿牆平移接近畫框側邊／側翼，側面覆蓋100%後剪接至下一幅作品的對應側框，再沿同方向移開。",
+      "geometry": "統一極細、低反光的3D展示側框；框置於原始圖像外，不遮蓋畫作內容。",
+      "limitations": [
+        "不能使用畫作正面或原圖本身作遮擋。",
+        "框側未能覆蓋100%就改為可見沿牆移動。",
+        "不可穿越畫框或畫布。"
+      ]
+    },
+    {
+      "id": "COLUMN_WIPE",
+      "name": "柱體擦鏡",
+      "category": "PHYSICAL_OCCLUSION",
+      "strict_hidden_cut": true,
+      "selected": true,
+      "method": "鏡頭貼近中央大廳主柱寬面，柱面覆蓋整個畫面後剪接；從匹配門框／柱面後移開揭示下一空間。",
+      "geometry": "中央大廳兩根簡潔矩形柱；COL_LOBBY_01主遮擋柱、COL_LOBBY_02次要構圖平衡柱。",
+      "limitations": [
+        "柱體不得遮住作品或展間入口。",
+        "本基準不在三間展室內新增柱體。"
+      ]
+    },
+    {
+      "id": "DOORFRAME_WIPE",
+      "name": "門框擦鏡",
+      "category": "PHYSICAL_OCCLUSION",
+      "strict_hidden_cut": true,
+      "selected": true,
+      "method": "靠近門框側面／門洞牆垛，完全遮滿畫面後切到門內側或大廳對應遮擋面。",
+      "geometry": "只建門框可見側面、必要內側面及短牆片。"
+    },
+    {
+      "id": "WALL_CORNER_WIPE",
+      "name": "展牆轉角擦鏡",
+      "category": "PHYSICAL_OCCLUSION",
+      "strict_hidden_cut": true,
+      "selected": true,
+      "method": "沿牆移動至真實展示牆轉角，牆角側面覆蓋100%後切至另一段牆面。",
+      "geometry": "只建轉角兩側可見牆面、短返回面及局部地面。"
+    },
+    {
+      "id": "FOREGROUND_WALL_WIPE",
+      "name": "前景牆面擦鏡",
+      "category": "PHYSICAL_OCCLUSION",
+      "strict_hidden_cut": true,
+      "selected": false,
+      "method": "靠近具有空間功能的前景牆端面，以完整牆面遮擋後剪接。",
+      "geometry": "只有鏡頭可見的短牆端面。"
+    },
+    {
+      "id": "PARTITION_EDGE_WIPE",
+      "name": "展區隔牆邊緣擦鏡",
+      "category": "PHYSICAL_OCCLUSION",
+      "strict_hidden_cut": true,
+      "selected": false,
+      "method": "利用已存在的隔牆側邊完全遮擋後剪接。",
+      "geometry": "只建鏡頭已需要的隔牆端面；不得為轉場新增不合理隔牆。"
+    },
+    {
+      "id": "LATERAL_TRACK_REVEAL",
+      "name": "沿牆橫移揭示",
+      "category": "CAMERA_MOVE",
+      "strict_hidden_cut": false,
+      "selected": true,
+      "method": "沿作品牆平行滑行，經過作品間距後減速並正面揭示下一幅作品。",
+      "geometry": "局部可見牆段與地面。"
+    },
+    {
+      "id": "DOLLY_TILT_REVEAL",
+      "name": "推進升鏡揭示",
+      "category": "CAMERA_MOVE",
+      "strict_hidden_cut": false,
+      "selected": true,
+      "method": "慢速Dolly建立入口或空間，再小幅升鏡揭示大廳層次。",
+      "geometry": "只建實際入鏡的入口與大廳表面。"
+    },
+    {
+      "id": "SUBJECT_MATCH_CUT",
+      "name": "主體匹配剪接",
+      "category": "EDITORIAL_MATCH",
+      "strict_hidden_cut": false,
+      "selected": true,
+      "method": "以人物眼神、動物眼睛或主體位置相似的構圖剪接。",
+      "geometry": "無新增幾何。"
+    },
+    {
+      "id": "COLOR_MATCH_CUT",
+      "name": "色彩匹配剪接",
+      "category": "EDITORIAL_MATCH",
+      "strict_hidden_cut": false,
+      "selected": true,
+      "method": "以相近色溫、色塊或地平線位置銜接下一作品；不強制更改原畫色彩。",
+      "geometry": "無新增幾何。"
+    },
+    {
+      "id": "SHAPE_MATCH_CUT",
+      "name": "形狀匹配剪接",
+      "category": "EDITORIAL_MATCH",
+      "strict_hidden_cut": false,
+      "selected": true,
+      "method": "以珊瑚分枝、水母輪廓、鯨背或浪峰曲線呼應。",
+      "geometry": "無新增幾何；不立體重建畫作內容。"
+    },
+    {
+      "id": "BRUSHSTROKE_MATCH_CUT",
+      "name": "筆觸／動勢匹配剪接",
+      "category": "EDITORIAL_MATCH",
+      "strict_hidden_cut": false,
+      "selected": true,
+      "method": "以海面筆觸、浪峰方向或弧線動勢銜接下一幅作品。",
+      "geometry": "無新增幾何。"
+    },
+    {
+      "id": "WHIP_PAN_MATCH_CUT",
+      "name": "快速搖鏡匹配剪接",
+      "category": "EDITORIAL_MATCH",
+      "strict_hidden_cut": false,
+      "selected": false,
+      "method": "快速Pan形成方向性模糊後剪接。",
+      "limitation": "動態模糊不是100%實體遮擋。"
+    },
+    {
+      "id": "RACK_FOCUS",
+      "name": "焦點轉移",
+      "category": "OPTICAL",
+      "strict_hidden_cut": false,
+      "selected": false,
+      "method": "前景與作品主體之間轉移焦點。",
+      "limitation": "失焦不等於遮擋。"
+    },
+    {
+      "id": "LIGHT_BLOOM",
+      "name": "光暈轉場",
+      "category": "OPTICAL",
+      "strict_hidden_cut": false,
+      "selected": false,
+      "method": "短暫光暈作情緒剪接點。",
+      "limitation": "不能代替實體遮擋或沖淡油畫色彩。"
+    },
+    {
+      "id": "LIGHT_SWEEP",
+      "name": "掠光轉場",
+      "category": "OPTICAL",
+      "strict_hidden_cut": false,
+      "selected": false,
+      "method": "細微光帶掃過牆面或畫作邊緣。",
+      "limitation": "不得遮住作品重要內容；不屬於隱藏剪接。"
+    }
+  ],
+  "selected_hidden_cut_ids": [
+    "T02",
+    "T03",
+    "T06",
+    "T07",
+    "T09",
+    "T10",
+    "T14"
+  ],
+  "selected_editorial_cut_ids": [
+    "T04",
+    "T08",
+    "T11",
+    "T12",
+    "T13"
+  ],
+  "selected_visible_move_ids": [
+    "T01",
+    "T05"
+  ],
+  "modeling_savings_policy": "優先復用大廳主柱、統一作品側框、已需要的門框及展示牆轉角；不為未入鏡空間增加幾何。"
+}
