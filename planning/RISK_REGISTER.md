@@ -1,12 +1,14 @@
 # Risk Register
 
-| 風險 | 影響 | 緩解 |
-|---|---|---|
-| 作品權利未確認 | 可能無法公開發表 | 取得權利確認 |
-| 局部特寫解析度不足 | 畫面模糊 | 檢查原圖像素，限制放大倍率 |
-| 直橫式混排 | 展牆配置失衡 | 保持比例並設計不同展示尺度 |
-| 片長規格未知 | 無法鎖定時間碼 | 業主確認交付規格 |
-| Blender/Solver未驗證 | 執行可能受阻 | 授權後唯讀盤點與Smoke Test |
-| 原始ZIP尚未入庫 | 新工作階段需要外部素材 | 保留Manifest/hash並決定LFS或外部儲存 |
-| 三間展室與大廳的相機連通性 | 可能出現路徑斷裂或遮擋 | 以大廳作為分流／返回節點，白模後逐段試走 |
-| 作品分類邊界可能重疊 | 分組不符合策展意圖 | 分類先列提案，Gate P前確認作品分配 |
+| Risk | Impact | Mitigation | Status |
+|---|---|---|---|
+| Artwork rights unclear | Public exhibition may be unauthorized | Obtain rights confirmation | OPEN |
+| Detail crop exceeds raster resolution | Pixelation / loss of brush detail | Check source pixels and cap enlargement | OPEN |
+| Portrait/landscape mix | Uneven display rhythm | Preserve native aspect ratio and adjust layout | OPEN |
+| Runtime/output specs unknown | Cannot lock timing/render settings | Confirm before final camera timing | OPEN |
+| Blender/solver not verified | Execution may be blocked | Authorized read-only preflight and isolated smoke tests | OPEN |
+| Source ZIP not committed | Future sessions may lack source bytes | Decide Git LFS or durable asset store | OPEN |
+| Hidden-cut mismatch | Visible jump, motion reversal or exposure flash | Cut at 100% occlusion; match direction, speed, camera height, focal intent and exposure | OPEN |
+| Lobby orientation unclear after cut | Viewer may feel teleported or lose museum geography | Reveal a recognizable lobby cue after T06/T10; keep lobby visible in opening/closing | OPEN |
+| Under-modeled visible doorway | Cut occluder may not cover full frame or camera may clip | Include both near-side and post-cut occluder surfaces; inspect frame edges in walkthrough | OPEN |
+| Whitebox scope expands unnecessarily | Wasted modeling/render budget | Every geometry item must cite a shot, transition or QA need | OPEN |
